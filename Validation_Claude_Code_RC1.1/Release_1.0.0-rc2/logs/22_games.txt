@@ -1,0 +1,121 @@
+== Opera
+'opera_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'opera_names' depends on axioms: [propext]
+== SpecialMoves
+'specialMoves_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'specialMoves_names' depends on axioms: [propext]
+== LoydStalemate
+'loydStalemate_stalemate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'loydStalemate_names' depends on axioms: [propext]
+== GameCheckNegative
+'king_jump_illegal' depends on axioms: [propext, Classical.choice, Quot.sound]
+== GameHistoryNegative
+== article9/OperaHistory
+'operaHistory_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'operaHistory_names' depends on axioms: [propext]
+== article9/LoydHistory
+'loydHistory_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'loydHistory_names' depends on axioms: [propext]
+== article9/Threefold
+'threefold_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'threefold_names' depends on axioms: [propext]
+== article9/Fivefold
+'fivefold_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fivefold_names' depends on axioms: [propext]
+== article9/EpNotRepetition
+'epNotRepetition_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'epNotRepetition_names' depends on axioms: [propext]
+== article9/FiftyRandom
+'fiftyRandom_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fiftyRandom_names' depends on axioms: [propext]
+== article9/SeventyFiveRandom
+'seventyFiveRandom_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seventyFiveRandom_names' depends on axioms: [propext]
+== article9/DeadRandom
+'deadRandom_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'deadRandom_names' depends on axioms: [propext]
+== FenCheckTests
+== fen/BackRank
+'backRank_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'backRank_names' depends on axioms: [propext]
+== fen/QueenStalemate
+'queenStalemate_stalemate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'queenStalemate_names' depends on axioms: [propext]
+== fen/BishopDead
+'bishopDead_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bishopDead_names' depends on axioms: [propext]
+== fen/EnPassant
+'enPassant_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'enPassant_names' depends on axioms: [propext]
+== fen/OperaReach
+'operaReach_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'operaReach_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'operaReach_names' depends on axioms: [propext]
+== fen/FenNegative
+== Fen960CheckTests
+== chess960/Chess960Negative
+== chess960/CastleMatePlay
+'castleMate960Play_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'castleMate960Play_names' depends on axioms: [propext]
+'castleMate960Play_rank' depends on axioms: [propext]
+== chess960/FenMate
+'fenMate960_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'fenMate960_names' depends on axioms: [propext]
+== chess960/CastleMate
+'castleMate960_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'castleMate960_names' depends on axioms: [propext]
+'castleMate960_rank' depends on axioms: [propext]
+== chess960/CastleMateReach
+'castleMate960Reach_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'castleMate960Reach_reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'castleMate960Reach_names' depends on axioms: [propext]
+'castleMate960Reach_rank' depends on axioms: [propext]
+== chess960/Threefold
+'threefold960_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'threefold960_names' depends on axioms: [propext]
+'threefold960_rank' depends on axioms: [propext]
+== chess960/StalemateRandom
+'stalemate960_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'stalemate960_names' depends on axioms: [propext]
+'stalemate960_rank' depends on axioms: [propext]
+== chess960/DeadRandom
+'dead960_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'dead960_names' depends on axioms: [propext]
+'dead960_rank' depends on axioms: [propext]
+== chess960/SeventyFiveRandom
+'seventyFive960_history' depends on axioms: [propext, Classical.choice, Quot.sound]
+'seventyFive960_names' depends on axioms: [propext]
+'seventyFive960_rank' depends on axioms: [propext]
+== stockfish/ForcedMateNegative
+== stockfish/Mates
+'line0_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line0_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'forced0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line1_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line1_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'forced1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line2_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line2_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'forced2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line3_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line3_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'forced3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line4_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line4_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'forced4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line5_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line5_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'forced5' depends on axioms: [propext, Classical.choice, Quot.sound]
+== stockfish/Lines960
+'line0_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line0_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line1_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line1_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line2_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line2_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line3_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line3_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line4_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line4_possible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line5_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'line5_possible' depends on axioms: [propext, Classical.choice, Quot.sound]

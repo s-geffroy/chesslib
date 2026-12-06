@@ -1,0 +1,12 @@
+NEGATIVE_CONTROL exit=1 errors=1 (attendu : exit≠0, 1 erreur)
+REPLAY AxiomCheck.lean exit=0 errors=0 warnings=0 axiom_audits=251 violations=0 sorryAx=0
+REPLAY TemporalTests.lean exit=0 errors=0 warnings=0 axiom_audits=0 violations=0 sorryAx=0
+REPLAY TerminalTests.lean exit=0 errors=0 warnings=0 axiom_audits=9 violations=0 sorryAx=0
+REPLAY PublicAPITest.lean exit=0 errors=0 warnings=0 axiom_audits=4 violations=0 sorryAx=0
+REPLAY Quickstart.lean exit=0 errors=0 warnings=0 axiom_audits=0 violations=0 sorryAx=0
+REPLAY controls (OracleGenerated.lean) exit=0 produced=43 reference=43 identical=true missing=0 extra=0 errors=0
+COMPARATOR_NEGATIVE_CONTROL detected=true (attendu : true)
+REPLAY moves (MoveOracleGenerated.lean) exit=0 produced=198 reference=198 identical=true missing=0 extra=0 errors=0
+REPLAY counter (HistoryCounterGenerated.lean) exit=0 produced=13 reference=13 identical=true missing=0 extra=0 errors=0
+REPLAY castle (CastleOracleGenerated.lean) exit=0 produced=742 reference=742 identical=true missing=0 extra=0 errors=0
+REPLAY_RC11_OK

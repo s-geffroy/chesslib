@@ -1,0 +1,16 @@
+{
+  "python_chess": "1.11.2",
+  "castle_positions": 742,
+  "orthodox": 30,
+  "chess960": 712,
+  "castle_decisions": 1484,
+  "allowed": 798,
+  "divergences": [],
+  "wall_region": {
+    "positions": 2304,
+    "transitions": 12480,
+    "check_positions": 0,
+    "no_legal_move": 0,
+    "insufficient_material": 0
+  }
+}

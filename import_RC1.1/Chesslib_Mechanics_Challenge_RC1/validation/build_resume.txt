@@ -1,0 +1,298 @@
+Closure: 550
+Mathlib.Data.FunLike.Basic exit=0 1.88s completed=354
+Mathlib.Data.FunLike.Embedding exit=0 0.40s completed=355
+Mathlib.Tactic.CC exit=0 2.33s completed=356
+Mathlib.Data.Option.Basic exit=0 2.49s completed=357
+Mathlib.Util.MemoFix exit=0 0.25s completed=358
+Mathlib.Data.FunLike.Equiv exit=0 0.53s completed=359
+Mathlib.Lean.Expr.ReplaceRec exit=0 0.21s completed=360
+Mathlib.Util.Tactic exit=0 0.24s completed=361
+Mathlib.Tactic.Choose exit=0 1.18s completed=362
+Mathlib.Tactic.RenameBVar exit=0 0.31s completed=363
+Mathlib.Tactic.SwapVar exit=0 0.35s completed=364
+Mathlib.Util.Delaborators exit=0 2.78s completed=365
+Mathlib.Util.TransImports exit=0 0.33s completed=366
+Mathlib.Util.WithWeakNamespace exit=0 0.28s completed=367
+Mathlib.Util.WhatsNew exit=0 0.51s completed=368
+Mathlib.Tactic.ToExpr exit=0 0.62s completed=369
+Mathlib.Tactic.ScopedNS exit=0 1.62s completed=370
+Mathlib.Data.Nat.Defs exit=0 7.36s completed=371
+Mathlib.Tactic.FBinop exit=0 1.71s completed=372
+Mathlib.Tactic.ToAdditive.Frontend exit=0 5.61s completed=373
+Mathlib.Data.Nat.Find exit=0 0.98s completed=374
+Mathlib.Data.SProd exit=0 0.31s completed=375
+Mathlib.Data.Nat.Sqrt exit=0 1.34s completed=376
+Mathlib.Data.List.Defs exit=0 1.04s completed=377
+Mathlib.Data.Int.Defs exit=0 2.92s completed=378
+Mathlib.Tactic.ToAdditive exit=0 0.36s completed=379
+Mathlib.Data.Set.Operations exit=0 0.95s completed=380
+Mathlib.Algebra.Group.ZeroOne exit=0 0.34s completed=381
+Mathlib.Algebra.Group.Operations exit=0 0.91s completed=382
+Mathlib.Algebra.NeZero exit=0 0.49s completed=383
+Plausible.Testable exit=0 1.83s completed=384
+Mathlib.Algebra.Group.Defs exit=0 3.20s completed=385
+Mathlib.Order.Basic exit=0 3.87s completed=386
+Mathlib.Util.Notation3 exit=0 8.53s completed=387
+pending 162 failed set()
+DONE 388 FAIL 0 TOTAL 550
+Closure: 550
+Mathlib.Algebra.Group.Nat.Basic exit=0 0.43s completed=388
+Mathlib.Algebra.Group.Semiconj.Defs exit=0 0.72s completed=389
+Mathlib.Data.Nat.Cast.Defs exit=0 1.01s completed=390
+Mathlib.Algebra.Group.Commute.Defs exit=0 0.94s completed=391
+Mathlib.Data.Int.Cast.Defs exit=0 0.41s completed=392
+Mathlib.Algebra.Group.Pi.Basic exit=0 2.33s completed=393
+Mathlib.Data.Quot exit=0 1.88s completed=394
+Mathlib.Algebra.Group.Units.Defs exit=0 2.94s completed=395
+Mathlib.Algebra.Group.Nat.Units exit=0 0.43s completed=396
+Mathlib.Logic.Equiv.Defs exit=0 2.31s completed=397
+Mathlib.Algebra.Group.Basic exit=0 6.34s completed=398
+Mathlib.Algebra.Group.Hom.Defs exit=0 4.25s completed=399
+Mathlib.Order.RelClasses exit=0 1.82s completed=400
+Mathlib.Control.EquivFunctor exit=0 0.58s completed=401
+Mathlib.Algebra.Group.TypeTags.Basic exit=0 1.46s completed=402
+Mathlib.Algebra.Opposites exit=0 1.16s completed=403
+Mathlib.Data.Finite.Defs exit=0 0.67s completed=404
+Mathlib.Algebra.Group.Hom.Basic exit=0 1.77s completed=405
+Mathlib.Data.Int.Cast.Basic exit=0 0.89s completed=406
+Mathlib.Logic.Equiv.Option exit=0 1.39s completed=407
+Mathlib.Order.Synonym exit=0 0.60s completed=408
+Mathlib.Order.Compare exit=0 0.85s completed=409
+Mathlib.Algebra.Group.InjSurj exit=0 3.35s completed=410
+Mathlib.Order.Max exit=0 1.26s completed=411
+Mathlib.Order.SetNotation exit=0 4.02s completed=412
+Mathlib.Order.ULift exit=0 0.64s completed=413
+Mathlib.Logic.Equiv.Basic exit=0 5.84s completed=414
+pending 135 failed set()
+DONE 415 FAIL 0 TOTAL 550
+Closure: 550
+Mathlib.Order.BoundedOrder.Basic exit=0 1.72s completed=415
+Mathlib.Logic.Embedding.Basic exit=0 1.84s completed=416
+Plausible.Functions exit=0 0.48s completed=417
+Mathlib.Algebra.Group.Embedding exit=0 0.60s completed=418
+Plausible.Tactic exit=0 0.68s completed=419
+Plausible exit=0 0.23s completed=420
+Mathlib.Order.Monotone.Basic exit=0 3.42s completed=421
+Mathlib.Algebra.Group.Equiv.Basic exit=0 3.73s completed=422
+ProofWidgets.Component.Basic exit=0 0.43s completed=423
+Mathlib.Order.RelIso.Basic exit=0 2.50s completed=424
+Mathlib.Algebra.Order.Monoid.Unbundled.Defs exit=0 1.34s completed=425
+ProofWidgets.Component.MakeEditLink exit=0 0.39s completed=426
+Qq.ForLean.Do exit=0 0.41s completed=427
+Qq.ForLean.ReduceEval exit=0 0.67s completed=428
+Qq.ForLean.ToExpr exit=0 0.47s completed=429
+Qq.SortLocalDecls exit=0 0.34s completed=430
+Mathlib.Algebra.Group.Opposite exit=0 3.32s completed=431
+Qq.Typ exit=0 0.47s completed=432
+Mathlib.Order.Lattice exit=0 3.68s completed=433
+Mathlib.Algebra.Group.Even exit=0 1.02s completed=434
+ProofWidgets.Data.Html exit=0 3.36s completed=435
+Mathlib.Order.BoundedOrder.Lattice exit=0 0.73s completed=436
+Mathlib.Algebra.Group.Nat.Even exit=0 0.89s completed=437
+Mathlib.Order.MinMax exit=0 1.23s completed=438
+Mathlib.Order.Disjoint exit=0 2.49s completed=439
+Mathlib.Order.PropInstances exit=0 0.71s completed=440
+Mathlib.Algebra.Order.Monoid.Unbundled.Basic exit=0 4.22s completed=441
+Mathlib.Order.WithBot exit=0 4.71s completed=442
+Qq.Macro exit=0 7.70s completed=443
+Mathlib.Order.Heyting.Basic exit=0 6.02s completed=444
+pending 105 failed set()
+DONE 445 FAIL 0 TOTAL 550
+Closure: 550
+Mathlib.Algebra.Order.Monoid.Unbundled.ExistsOfLE exit=0 0.86s completed=445
+ProofWidgets.Component.OfRpcMethod exit=0 0.56s completed=446
+Mathlib.Algebra.Order.Sub.Defs exit=0 1.72s completed=447
+Mathlib.Tactic.Widget.SelectPanelUtils exit=0 0.78s completed=448
+Mathlib.Algebra.Order.Sub.Unbundled.Basic exit=0 1.41s completed=449
+Mathlib.Tactic.Widget.Calc exit=0 1.25s completed=450
+Mathlib.Tactic.Widget.CongrM exit=0 0.78s completed=451
+Mathlib.Tactic.Widget.Conv exit=0 1.08s completed=452
+Mathlib.Order.BooleanAlgebra exit=0 5.14s completed=453
+Mathlib.Order.Hom.Basic exit=0 5.19s completed=454
+Qq.Delab exit=0 1.45s completed=455
+Qq.MetaM exit=0 0.48s completed=456
+Mathlib.Tactic.Nontriviality.Core exit=0 0.93s completed=457
+Qq.AssertInstancesCommute exit=0 1.11s completed=458
+Mathlib.Tactic.Nontriviality exit=0 0.47s completed=459
+Mathlib.Order.SymmDiff exit=0 3.60s completed=460
+Mathlib.Algebra.Group.Units.Basic exit=0 2.59s completed=461
+Qq.Match exit=0 5.10s completed=462
+Mathlib.Algebra.Group.Units.Hom exit=0 1.41s completed=463
+Qq exit=0 0.32s completed=464
+Mathlib.Data.Finset.Attr exit=0 0.50s completed=465
+Mathlib.Tactic.Says exit=0 0.97s completed=466
+Mathlib.Tactic.Tauto exit=0 2.08s completed=467
+Mathlib.Algebra.Group.Prod exit=0 4.07s completed=468
+pending 81 failed set()
+DONE 469 FAIL 0 TOTAL 550
+Closure: 550
+Mathlib.Tactic.Common exit=0 0.62s completed=469
+Mathlib.Data.Int.Sqrt exit=0 0.72s completed=470
+Mathlib.Algebra.Divisibility.Basic exit=0 1.24s completed=471
+Mathlib.Logic.Pairwise exit=0 0.70s completed=472
+Mathlib.Data.List.Pairwise exit=0 0.59s completed=473
+Mathlib.Algebra.Group.Int exit=0 2.11s completed=474
+Mathlib.Data.Set.Basic exit=0 8.60s completed=475
+Mathlib.Data.List.Basic exit=0 8.18s completed=476
+Mathlib.Data.Set.SymmDiff exit=0 0.56s completed=477
+Mathlib.Data.List.Flatten exit=0 0.80s completed=478
+Mathlib.Data.Set.Subsingleton exit=0 1.23s completed=479
+Mathlib.Data.List.InsertIdx exit=0 0.89s completed=480
+Mathlib.Data.List.Infix exit=0 1.65s completed=481
+Mathlib.Data.List.Lattice exit=0 1.16s completed=482
+Mathlib.Data.List.Forall2 exit=0 2.40s completed=483
+Mathlib.Data.List.Perm.Subperm exit=0 0.66s completed=484
+Mathlib.Data.List.ProdSigma exit=0 0.92s completed=485
+Mathlib.Data.List.Lex exit=0 1.47s completed=486
+Mathlib.Data.List.Perm.Basic exit=0 1.71s completed=487
+Mathlib.Data.List.Chain exit=0 3.82s completed=488
+Mathlib.Data.Set.Image exit=0 4.93s completed=489
+pending 60 failed set()
+DONE 490 FAIL 0 TOTAL 550
+Closure: 550
+Mathlib.Data.Set.List exit=0 0.81s completed=490
+Mathlib.Data.List.Range exit=0 0.93s completed=491
+Mathlib.Data.List.Lemmas exit=0 1.09s completed=492
+Mathlib.Order.Directed exit=0 1.37s completed=493
+Mathlib.Data.Set.Prod exit=0 4.75s completed=494
+Mathlib.Data.Set.Function exit=0 6.60s completed=495
+Mathlib.Order.WellFounded exit=0 1.29s completed=496
+Mathlib.Data.Set.Monotone exit=0 1.37s completed=497
+Mathlib.Logic.Equiv.Set exit=0 3.00s completed=498
+Mathlib.Data.Set.Pairwise.Basic exit=0 4.66s completed=499
+pending 50 failed set()
+DONE 500 FAIL 0 TOTAL 550
+Closure: 550
+Mathlib.Order.Hom.Set exit=0 1.63s completed=500
+Mathlib.Data.List.Nodup exit=0 2.25s completed=501
+Mathlib.Data.List.Perm.Lattice exit=0 0.86s completed=502
+Mathlib.Data.List.Duplicate exit=0 0.98s completed=503
+Mathlib.Data.List.Dedup exit=0 1.04s completed=504
+Mathlib.Data.List.Rotate exit=0 2.39s completed=505
+Mathlib.Data.Fin.Basic exit=0 5.76s completed=506
+Mathlib.Order.Fin.Basic exit=0 1.45s completed=507
+Mathlib.Algebra.BigOperators.Group.List exit=0 4.81s completed=508
+Mathlib.Data.Fin.Tuple.Basic exit=0 4.92s completed=509
+Mathlib.Data.List.OfFn exit=0 1.51s completed=510
+Mathlib.Data.Multiset.Basic exit=0 11.26s completed=511
+pending 38 failed set()
+DONE 512 FAIL 0 TOTAL 550
+Closure: 550
+Mathlib.Data.Multiset.Range exit=0 0.98s completed=512
+Mathlib.Data.List.FinRange exit=0 1.17s completed=513
+Mathlib.Algebra.BigOperators.Group.Multiset exit=0 2.58s completed=514
+Mathlib.Data.List.Sort exit=0 2.59s completed=515
+Mathlib.Data.Multiset.Nodup exit=0 1.62s completed=516
+Mathlib.Data.Multiset.Dedup exit=0 0.95s completed=517
+Mathlib.Data.List.NodupEquivFin exit=0 1.61s completed=518
+Mathlib.Data.Finset.Defs exit=0 1.62s completed=519
+Mathlib.Data.Finset.Attach exit=0 0.62s completed=520
+Mathlib.Data.Finset.Dedup exit=0 0.85s completed=521
+Mathlib.Data.Multiset.FinsetOps exit=0 1.61s completed=522
+Mathlib.Data.Finset.Empty exit=0 1.08s completed=523
+Mathlib.Data.Finset.Erase exit=0 0.84s completed=524
+Mathlib.Data.Multiset.Bind exit=0 2.39s completed=525
+Mathlib.Data.Finset.Lattice.Basic exit=0 1.64s completed=526
+Mathlib.Data.Finset.Filter exit=0 1.22s completed=527
+Mathlib.Data.Finset.Insert exit=0 2.15s completed=528
+Mathlib.Data.Finset.Disjoint exit=0 0.96s completed=529
+Mathlib.Data.Finset.Lattice.Lemmas exit=0 0.98s completed=530
+Mathlib.Data.Finset.Range exit=0 0.98s completed=531
+Mathlib.Data.Finset.SDiff exit=0 1.14s completed=532
+Mathlib.Data.Finset.SymmDiff exit=0 0.78s completed=533
+Mathlib.Data.Finset.Basic exit=0 3.18s completed=534
+pending 15 failed set()
+DONE 535 FAIL 0 TOTAL 550
+Closure: 550
+Mathlib.Data.Finset.Union exit=0 1.67s completed=535
+Mathlib.Data.Finset.Image exit=0 3.58s completed=536
+Mathlib.Data.Finset.Card exit=0 3.72s completed=537
+Mathlib.Data.Fintype.Basic exit=0 5.08s completed=538
+Mathlib.Data.Finset.Prod exit=0 2.21s completed=539
+Mathlib.Data.Fintype.Card exit=0 2.63s completed=540
+pending 9 failed set()
+DONE 541 FAIL 0 TOTAL 550
+Closure: 550
+Mathlib.Data.Fintype.Prod exit=0 0.83s completed=541
+FoundationsCandidate exit=0 0.81s completed=542
+'Chesslib.M00.square_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.fromRaw_toRaw' depends on axioms: [propext]
+'Chesslib.M00.fromChessCoords_toChessCoords' depends on axioms: [propext]
+'Chesslib.M00.toRaw_injective' depends on axioms: [propext]
+'Chesslib.M00.put_same' depends on axioms: [propext]
+'Chesslib.M00.put_other' depends on axioms: [propext]
+'Chesslib.M00.nonvacuous_empty' does not depend on any axioms
+
+Article3Candidate exit=0 1.08s completed=543
+'Chesslib.M00.Article3.rights_monotone' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_preserves_king_safety' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_requires_unique_kings' depends on axioms: [propext]
+
+ArticleOneTwoCandidate exit=1 0.74s completed=544
+/tmp/chesslib_offline/mechanics/Lean/ArticleOneTwoCandidate.lean:19:40: error: failed to synthesize
+  Decidable (LightSquare h1)
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+/tmp/chesslib_offline/mechanics/Lean/ArticleOneTwoCandidate.lean:20:40: error: failed to synthesize
+  Decidable (LightSquare a8)
+Additional diagnostic information may be available using the `set_option diagnostics true` command.
+
+Article5Candidate exit=0 0.75s completed=544
+'Chesslib.M00.Article5.closed_reachable' depends on axioms: [propext]
+'Chesslib.M00.Article5.certificate_no_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_not_pat' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_possible_refl' depends on axioms: [propext]
+'Chesslib.M00.Article5.dead_excludes_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.no_vacuous_opponent_branch' depends on axioms: [propext]
+
+ArticleOneThreeAudit_v026 exit=0 0.81s completed=545
+'Chesslib.M00.ArticleOneThreeV026.domain_step_is_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ArticleOneThreeV026.enemy_attack_controls' does not depend on any axioms
+
+Article9Candidate exit=0 0.68s completed=546
+'Chesslib.M00.Article9.mate_excludes_automatic_draw' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Chess960Candidate exit=0 0.86s completed=547
+'Chesslib.M00.Chess960.repetition960_refl' depends on axioms: [propext]
+
+pending 1 failed {'ArticleOneTwoCandidate'}
+DONE 548 FAIL 1 TOTAL 550
+Closure: 550
+ArticleOneTwoCandidate exit=0 0.73s completed=548
+Mechanics exit=0 0.61s completed=549
+DONE 550 FAIL 0 TOTAL 550
+Closure: 550
+FoundationsCandidate exit=0 1.13s completed=542
+'Chesslib.M00.square_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.fromRaw_toRaw' depends on axioms: [propext]
+'Chesslib.M00.fromChessCoords_toChessCoords' depends on axioms: [propext]
+'Chesslib.M00.toRaw_injective' depends on axioms: [propext]
+'Chesslib.M00.put_same' depends on axioms: [propext]
+'Chesslib.M00.put_other' depends on axioms: [propext]
+'Chesslib.M00.nonvacuous_empty' does not depend on any axioms
+
+Article3Candidate exit=0 1.13s completed=543
+'Chesslib.M00.Article3.rights_monotone' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_preserves_king_safety' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_requires_unique_kings' depends on axioms: [propext]
+
+ArticleOneTwoCandidate exit=0 0.75s completed=544
+Article5Candidate exit=0 0.82s completed=545
+'Chesslib.M00.Article5.closed_reachable' depends on axioms: [propext]
+'Chesslib.M00.Article5.certificate_no_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_not_pat' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_possible_refl' depends on axioms: [propext]
+'Chesslib.M00.Article5.dead_excludes_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.no_vacuous_opponent_branch' depends on axioms: [propext]
+
+ArticleOneThreeAudit_v026 exit=0 0.91s completed=546
+'Chesslib.M00.ArticleOneThreeV026.domain_step_is_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ArticleOneThreeV026.enemy_attack_controls' does not depend on any axioms
+
+Article9Candidate exit=0 0.78s completed=547
+'Chesslib.M00.Article9.mate_excludes_automatic_draw' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Chess960Candidate exit=0 0.90s completed=548
+'Chesslib.M00.Chess960.repetition960_refl' depends on axioms: [propext]
+
+Mechanics exit=0 0.55s completed=549
+DONE 550 FAIL 0 TOTAL 550

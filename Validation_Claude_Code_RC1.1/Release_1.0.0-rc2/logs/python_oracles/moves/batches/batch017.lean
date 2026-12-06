@@ -1,0 +1,20 @@
+import Chesslib.Validation.OracleMoves
+open Chesslib Chesslib.Article3 Chesslib.Oracle Chesslib.OracleMoves Chesslib.Chess960
+set_option maxRecDepth 10000
+set_option maxHeartbeats 0
+def input136 : Input := ⟨ofPieces [((7,1), ⟨.white, .king⟩), ((4,5), ⟨.white, .rook⟩), ((0,0), ⟨.black, .rook⟩), ((0,2), ⟨.black, .king⟩), ((0,7), ⟨.black, .rook⟩)], .black, (fun c w => match c, w with | .white, .short => false | .white, .long => false | .black, .short => true | .black, .long => true), none, (fun c => match c with | .white => ⟨4,0,7⟩ | .black => ⟨2,0,7⟩), true⟩
+#eval IO.println ("CASE 136 " ++ toString (inCheck input136) ++ " " ++ String.intercalate "," (records input136))
+def input137 : Input := ⟨ofPieces [((7,0), ⟨.white, .king⟩), ((0,1), ⟨.black, .rook⟩), ((0,2), ⟨.black, .king⟩), ((0,3), ⟨.black, .rook⟩)], .black, (fun c w => match c, w with | .white, .short => false | .white, .long => false | .black, .short => true | .black, .long => true), none, (fun c => match c with | .white => ⟨4,0,7⟩ | .black => ⟨2,1,3⟩), true⟩
+#eval IO.println ("CASE 137 " ++ toString (inCheck input137) ++ " " ++ String.intercalate "," (records input137))
+def input138 : Input := ⟨ofPieces [((7,0), ⟨.white, .king⟩), ((4,5), ⟨.white, .rook⟩), ((0,1), ⟨.black, .rook⟩), ((0,2), ⟨.black, .king⟩), ((0,3), ⟨.black, .rook⟩)], .black, (fun c w => match c, w with | .white, .short => false | .white, .long => false | .black, .short => true | .black, .long => true), none, (fun c => match c with | .white => ⟨4,0,7⟩ | .black => ⟨2,1,3⟩), true⟩
+#eval IO.println ("CASE 138 " ++ toString (inCheck input138) ++ " " ++ String.intercalate "," (records input138))
+def input139 : Input := ⟨ofPieces [((7,0), ⟨.white, .king⟩), ((0,1), ⟨.black, .rook⟩), ((0,2), ⟨.black, .king⟩), ((0,4), ⟨.black, .rook⟩)], .black, (fun c w => match c, w with | .white, .short => false | .white, .long => false | .black, .short => true | .black, .long => true), none, (fun c => match c with | .white => ⟨4,0,7⟩ | .black => ⟨2,1,4⟩), true⟩
+#eval IO.println ("CASE 139 " ++ toString (inCheck input139) ++ " " ++ String.intercalate "," (records input139))
+def input140 : Input := ⟨ofPieces [((7,0), ⟨.white, .king⟩), ((0,1), ⟨.black, .rook⟩), ((0,2), ⟨.black, .king⟩), ((0,5), ⟨.black, .rook⟩)], .black, (fun c w => match c, w with | .white, .short => false | .white, .long => false | .black, .short => true | .black, .long => true), none, (fun c => match c with | .white => ⟨4,0,7⟩ | .black => ⟨2,1,5⟩), true⟩
+#eval IO.println ("CASE 140 " ++ toString (inCheck input140) ++ " " ++ String.intercalate "," (records input140))
+def input141 : Input := ⟨ofPieces [((7,0), ⟨.white, .king⟩), ((0,1), ⟨.black, .rook⟩), ((0,2), ⟨.black, .king⟩), ((0,6), ⟨.black, .rook⟩)], .black, (fun c w => match c, w with | .white, .short => false | .white, .long => false | .black, .short => true | .black, .long => true), none, (fun c => match c with | .white => ⟨4,0,7⟩ | .black => ⟨2,1,6⟩), true⟩
+#eval IO.println ("CASE 141 " ++ toString (inCheck input141) ++ " " ++ String.intercalate "," (records input141))
+def input142 : Input := ⟨ofPieces [((7,0), ⟨.white, .king⟩), ((4,5), ⟨.white, .rook⟩), ((0,1), ⟨.black, .rook⟩), ((0,2), ⟨.black, .king⟩), ((0,6), ⟨.black, .rook⟩)], .black, (fun c w => match c, w with | .white, .short => false | .white, .long => false | .black, .short => true | .black, .long => true), none, (fun c => match c with | .white => ⟨4,0,7⟩ | .black => ⟨2,1,6⟩), true⟩
+#eval IO.println ("CASE 142 " ++ toString (inCheck input142) ++ " " ++ String.intercalate "," (records input142))
+def input143 : Input := ⟨ofPieces [((7,0), ⟨.white, .king⟩), ((0,1), ⟨.black, .rook⟩), ((0,2), ⟨.black, .king⟩), ((0,7), ⟨.black, .rook⟩)], .black, (fun c w => match c, w with | .white, .short => false | .white, .long => false | .black, .short => true | .black, .long => true), none, (fun c => match c with | .white => ⟨4,0,7⟩ | .black => ⟨2,1,7⟩), true⟩
+#eval IO.println ("CASE 143 " ++ toString (inCheck input143) ++ " " ++ String.intercalate "," (records input143))

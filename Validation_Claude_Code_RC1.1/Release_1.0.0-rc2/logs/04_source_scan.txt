@@ -1,0 +1,16 @@
+validation/EnvironmentAxiomAudit.lean:8: [unsafe] la liste autorisée. Les constantes unsafe/partial sont comptées séparément :
+validation/EnvironmentAxiomAudit.lean:72: [unsafe] logInfo m!"AUDIT_MODULE {mod} {names.size} {nThms} excluded_unsafe_partial={skipped} axioms={axs.toL
+validation/EnvironmentAxiomAudit.lean:73: [unsafe] logInfo m!"ENVIRONMENT_AUDIT_OK modules={modules.length} declarations={total} theorems={thms} exclud
+validation/SourceScan.lean:7: [sorry] ["sorry", "admit", "native_decide", "decide +native", "ofReduceBool", "axiom ",
+validation/SourceScan.lean:7: [admit] ["sorry", "admit", "native_decide", "decide +native", "ofReduceBool", "axiom ",
+validation/SourceScan.lean:7: [native_decide] ["sorry", "admit", "native_decide", "decide +native", "ofReduceBool", "axiom ",
+validation/SourceScan.lean:7: [decide +native] ["sorry", "admit", "native_decide", "decide +native", "ofReduceBool", "axiom ",
+validation/SourceScan.lean:7: [ofReduceBool] ["sorry", "admit", "native_decide", "decide +native", "ofReduceBool", "axiom ",
+validation/SourceScan.lean:7: [axiom ] ["sorry", "admit", "native_decide", "decide +native", "ofReduceBool", "axiom ",
+validation/SourceScan.lean:8: [implemented_by] "implemented_by", "@[extern", "unsafe", "skipKernelTC", "debug.", "opaque "]
+validation/SourceScan.lean:8: [@[extern] "implemented_by", "@[extern", "unsafe", "skipKernelTC", "debug.", "opaque "]
+validation/SourceScan.lean:8: [unsafe] "implemented_by", "@[extern", "unsafe", "skipKernelTC", "debug.", "opaque "]
+validation/SourceScan.lean:8: [skipKernelTC] "implemented_by", "@[extern", "unsafe", "skipKernelTC", "debug.", "opaque "]
+validation/SourceScan.lean:8: [debug.] "implemented_by", "@[extern", "unsafe", "skipKernelTC", "debug.", "opaque "]
+validation/SourceScan.lean:8: [opaque ] "implemented_by", "@[extern", "unsafe", "skipKernelTC", "debug.", "opaque "]
+SCAN files=77 hits=15

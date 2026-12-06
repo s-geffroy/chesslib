@@ -1,0 +1,14 @@
+communs=1029 supprimés=0 ajoutés=5
+  type brut différent : 0
+  valeur brute différent : 0
+  TYPE NORMALISÉ différent : 0
+  VALEUR NORMALISÉE différent : 0
+  module différent : 0
+SUPPRIMÉ (0) : kinds=[]
+AJOUTÉ (5) : kinds=['def', 'theorem']
+    Chesslib.M00.VendorPort.legacyGet!
+    Chesslib.M00.VendorPort.legacyGet!.eq_def
+    Chesslib.M00.VendorPort.legacyGet!_eq_getElem!
+    Chesslib.M00.VendorPort.legacyPositionGet
+    Chesslib.M00.VendorPort.position_get_eq_legacy
+supprimés dont la valeur normalisée est retrouvée dans un ajouté : 0 / 0

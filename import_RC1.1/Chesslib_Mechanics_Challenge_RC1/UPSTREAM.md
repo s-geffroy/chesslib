@@ -1,0 +1,3 @@
+# Chess.lean : provenance
+
+Source : https://github.com/dwrensha/Chess.lean ; révision `4f0c2887128b6c669509df8647fd8c98012e28af`. Archive fournie par l'utilisateur, SHA-256 `751d29bbad266d095f17a51a959a51e78254c7c65a888f041f41b0f77d35715e`. CRC valide ; les 19 blobs Git de l'archive correspondent exactement à l'inventaire GitHub consulté. Sources amont conservées sans modification dans `vendor/Chess.lean`, licence Apache-2.0 incluse. Le manifeste amont fixe Mathlib à `9837ca9d65d9de6fad1ef4381750ca688774e608` (v4.15.0). Le module amont Chess.Basic a été compilé réellement avec Lean 4.15.0 (voir validation/chess_basic.txt). Les sources amont restent inchangées ; le build complet du dépôt amont n'est pas qualifié.

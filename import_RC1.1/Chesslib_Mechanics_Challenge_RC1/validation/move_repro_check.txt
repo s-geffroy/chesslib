@@ -1,0 +1,7 @@
+Comparaison de deux exécutions indépendantes des 25 lots, dans deux répertoires distincts.
+Premier calcul : compilation préalable de OraclePrelude et OracleMoves ; exécution par lots via Lean.
+Second calcul : WORKERS=5 BATCH_SIZE=8 bash validation/replay_moves.sh /tmp/replay12
+cmp du corpus JSON et de la sortie brute des 25 lots : identiques, code 0.
+Les sources Lean de production et vendor sont identiques à v0.11 (diff -qr, code 0).
+Les preuves de validation sont compilées séparément ; voir move_axioms.txt.
+Ce rejeu ne reconstruit pas les dépendances ou les modules de production depuis zéro.

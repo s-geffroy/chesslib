@@ -1,0 +1,13 @@
+Graphe : 560 modules ; cache local valide : 559
+Chess960Closure: exit=0, 5.76s, 560/560
+'Chesslib.M00.ResidualProofs.backRankCodes_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ResidualProofs.backRankCodes_canonical' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.ResidualProofs.rankOfCode_injective_on' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ResidualProofs.enumeratedRanks_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ResidualProofs.enumeratedRanks_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ResidualProofs.initial960_localDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ResidualProofs.fromStart960_localDomain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ResidualProofs.mem_validRankSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ResidualProofs.validRankSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"total": 560, "compiled_or_cached": 560, "failed": [], "pending": 0}

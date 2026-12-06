@@ -1,0 +1,11 @@
+{
+  "history_plies": 423,
+  "all_first_moves_stop": 7,
+  "abstract_mate_SAN": [
+    "Kh3",
+    "Kf4",
+    "Kh4",
+    "Rh6#"
+  ],
+  "result": "PASS"
+}

@@ -1,0 +1,2 @@
+'Chesslib.M00.NormativeClosure.opposite_moves' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.NormativeClosure.opposite_moves960' depends on axioms: [propext, Quot.sound]

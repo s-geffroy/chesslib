@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+type: software
+title: "Chesslib: a Lean 4 formalization of the mechanical rules of chess (FIDE Laws 2023, orthodox and Chess960)"
+abstract: >-
+  Lean 4 formalization of the mechanical rules of chess, orthodox and Chess960, following
+  the FIDE Laws of Chess 2023: geometry, legal moves, castling, en passant, promotion,
+  game histories, repetitions, 50/75-move counters and intrinsic game endings. Executable
+  move generators are proved equivalent to the rule relations; PGN/FEN games and
+  Stockfish-proposed mating lines are validated by the Lean kernel. Release candidate,
+  not certified against the FIDE Laws.
+authors:
+  - family-names: Geffroy
+    given-names: Sylvain
+version: 1.0.0-rc2
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+repository-code: "https://github.com/s-geffroy/chesslib"
+keywords:
+  - Lean 4
+  - formal verification
+  - chess
+  - Chess960
+  - FIDE Laws of Chess
+  - Mathlib
+references:
+  - type: standard
+    title: "FIDE Laws of Chess (taking effect from 1 January 2023)"
+    authors:
+      - name: FIDE
+    url: "https://handbook.fide.com/chapter/E012023"
+  - type: software
+    title: "Chess.lean"
+    authors:
+      - name: David Renshaw
+    url: "https://github.com/dwrensha/Chess.lean"
+    license: Apache-2.0

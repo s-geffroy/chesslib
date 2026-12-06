@@ -1,0 +1,38 @@
+# Preuves Lean : tout ce qui porte la confiance (noyau Lean, axiomes standards, références RC1.1).
+# N'utilise ni python-chess ni Stockfish (groupe `lean` de validation/revalidate.sh).
+name: Lean proofs
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lean-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  lean:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: false
+          build: true
+          use-mathlib-cache: true
+      - name: Revalidation (groupe lean)
+        run: bash validation/revalidate.sh "$RUNNER_TEMP/revalidation" lean
+      - name: Journaux
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: revalidation-lean
+          path: ${{ runner.temp }}/revalidation
+          retention-days: 30

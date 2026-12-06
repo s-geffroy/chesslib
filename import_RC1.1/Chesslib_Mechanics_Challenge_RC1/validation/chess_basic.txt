@@ -1,0 +1,349 @@
+def game_start : Position :=
+
+    ╔════════════════╗
+    ║♜]♞]♝]♛]♚]♝]♞]♜]║
+    ║♟]♟]♟]♟]♟]♟]♟]♟]║
+    ║▓▓░░▓▓░░▓▓░░▓▓░░║
+    ║░░▓▓░░▓▓░░▓▓░░▓▓║
+    ║▓▓░░▓▓░░▓▓░░▓▓░░║
+    ║░░▓▓░░▓▓░░▓▓░░▓▓║
+    ║♙]♙]♙]♙]♙]♙]♙]♙]║
+    ║♖]♘]♗]♕]♔}♗]♘]♖]║
+    ╚════════════════╝
+{ squares := [[some (Piece.rook, Side.black),
+               some (Piece.knight, Side.black),
+               some (Piece.bishop, Side.black),
+               some (Piece.queen, Side.black),
+               some (Piece.king, Side.black),
+               some (Piece.bishop, Side.black),
+               some (Piece.knight, Side.black),
+               some (Piece.rook, Side.black)],
+              [some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black)],
+              [none, none, none, none, none, none, none, none],
+              [none, none, none, none, none, none, none, none],
+              [none, none, none, none, some (Piece.pawn, Side.white), none, none, none],
+              [none, none, none, none, none, none, none, none],
+              [some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white),
+               none,
+               some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white)],
+              [some (Piece.rook, Side.white),
+               some (Piece.knight, Side.white),
+               some (Piece.bishop, Side.white),
+               some (Piece.queen, Side.white),
+               some (Piece.king, Side.white),
+               some (Piece.bishop, Side.white),
+               some (Piece.knight, Side.white),
+               some (Piece.rook, Side.white)]],
+  turn := Side.black,
+  en_passant := some { row := 5, col := 4 } }
+
+    ╔════════════════╗
+    ║♜]♞]♝]♛]♚}♝]♞]♜]║
+    ║♟]♟]♟]♟]♟]♟]♟]♟]║
+    ║▓▓░░▓▓░░▓▓░░▓▓░░║
+    ║░░▓▓░░▓▓░░▓▓░░▓▓║
+    ║▓▓░░▓▓░░♙]░░▓▓░░║
+    ║░░▓▓░░▓▓▒▒▓▓░░▓▓║
+    ║♙]♙]♙]♙]▓▓♙]♙]♙]║
+    ║♖]♘]♗]♕]♔]♗]♘]♖]║
+    ╚════════════════╝
+some "Qa6×d3"
+some (ChessMove.Ordinary
+  { piece := Piece.pawn,
+    dst := { row := 3, col := 5 },
+    capture := true,
+    promote := none,
+    disambiguate_col := some 4,
+    disambiguate_row := none })
+[(ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 0 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║♙]▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 0 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║♙]░░▓▓░░▓▓░░▓▓░░║
+        ║▒▒▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 1 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░♙]░░▓▓░░▓▓░░▓▓║
+        ║♙]░░♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 1 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓♙]▓▓░░▓▓░░▓▓░░║
+        ║░░▒▒░░▓▓░░▓▓░░▓▓║
+        ║♙]░░♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 2 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓♙]▓▓░░▓▓░░▓▓║
+        ║♙]♙]▓▓♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 2 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░♙]░░▓▓░░▓▓░░║
+        ║░░▓▓▒▒▓▓░░▓▓░░▓▓║
+        ║♙]♙]▓▓♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 3 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░♙]░░▓▓░░▓▓║
+        ║♙]♙]♙]░░♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 3 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓♙]▓▓░░▓▓░░║
+        ║░░▓▓░░▒▒░░▓▓░░▓▓║
+        ║♙]♙]♙]░░♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 4 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓♙]▓▓░░▓▓║
+        ║♙]♙]♙]♙]▓▓♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 4 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░♙]░░▓▓░░║
+        ║░░▓▓░░▓▓▒▒▓▓░░▓▓║
+        ║♙]♙]♙]♙]▓▓♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 5 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░♙]░░▓▓║
+        ║♙]♙]♙]♙]♙]░░♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 5 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓♙]▓▓░░║
+        ║░░▓▓░░▓▓░░▒▒░░▓▓║
+        ║♙]♙]♙]♙]♙]░░♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 6 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓♙]▓▓║
+        ║♙]♙]♙]♙]♙]♙]▓▓♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 6 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░♙]░░║
+        ║░░▓▓░░▓▓░░▓▓▒▒▓▓║
+        ║♙]♙]♙]♙]♙]♙]▓▓♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 7 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░♙]║
+        ║♙]♙]♙]♙]♙]♙]♙]░░║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 7 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓♙]║
+        ║░░▓▓░░▓▓░░▓▓░░▒▒║
+        ║♙]♙]♙]♙]♙]♙]♙]░░║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.knight, dst := { row := 5, col := 0 }, capture := false, promote := none,
+        disambiguate_col := none, disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║♘]▓▓░░▓▓░░▓▓░░▓▓║
+        ║♙]♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]▓▓♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.knight, dst := { row := 5, col := 2 }, capture := false, promote := none,
+        disambiguate_col := none, disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓♘]▓▓░░▓▓░░▓▓║
+        ║♙]♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]▓▓♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.knight, dst := { row := 5, col := 5 }, capture := false, promote := none,
+        disambiguate_col := none, disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░♘]░░▓▓║
+        ║♙]♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]░░♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.knight, dst := { row := 5, col := 7 }, capture := false, promote := none,
+        disambiguate_col := none, disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░♘]║
+        ║♙]♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]░░♖]║
+        ╚════════════════╝
+        )]

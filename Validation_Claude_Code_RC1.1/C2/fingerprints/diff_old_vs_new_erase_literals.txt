@@ -1,0 +1,9 @@
+communs=1331 supprimés=0 ajoutés=0
+  type brut différent : 0
+  valeur brute différent : 0
+  TYPE NORMALISÉ différent : 0
+  VALEUR NORMALISÉE différent : 0
+  module différent : 0
+SUPPRIMÉ (0) : kinds=[]
+AJOUTÉ (0) : kinds=[]
+supprimés dont la valeur normalisée est retrouvée dans un ajouté : 0 / 0

@@ -1,0 +1,133 @@
+Validation v0.18 : contrôles exécutés séparément, build incrémental.
+Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)
+AUDIT OK OracleMoveProofs
+AUDIT OK OracleBridgeCandidate
+AUDIT OK TemporalTests
+AUDIT OK OracleHistoryCounter
+AUDIT OK RepetitionProofs
+AUDIT OK ResidualProofs
+AUDIT OK TerminalTests
+AUDIT OK TransitionProofs
+AUDIT OK AxiomCheck
+AUDIT OK Chess960Closure
+AUDIT OK WallProofs
+AUDIT OK DeadPositionProofs
+--- Contrôles de cases / configurations ---
+Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)
+{
+  "positions": 42,
+  "source_masks_compared": 2688,
+  "source_target_pairs": 172032,
+  "mismatching_positions": [],
+  "rank_count": 960,
+  "rank_unique": 960,
+  "rank_sets_equal": true,
+  "lean_exit": 0
+}
+Résultats : /tmp/mech18work/results/controls
+--- Transitions ---
+{
+  "positions": 198,
+  "orthodox": 18,
+  "chess960": 180,
+  "expected_moves": 4689,
+  "castle_moves": 253,
+  "promotion_moves": 16,
+  "en_passant_moves": 2,
+  "check_positions": 9,
+  "mate_positions": 1,
+  "pat_positions": 1,
+  "divergences": [],
+  "lean_exit": 0,
+  "batches": 25
+}
+--- Compteur ---
+{
+  "traces": 13,
+  "synthetic_traces": 7,
+  "halfmoves": 273,
+  "zeroing": 117,
+  "divergences": [],
+  "lean_exit": 0
+}
+--- Répétitions ---
+{
+  "traces": 18,
+  "synthetic_pairs": 11,
+  "positions": 133,
+  "orthodox_positions": 40,
+  "chess960_positions": 93,
+  "third_occurrence": 26,
+  "fifth_occurrence": 5,
+  "divergences": [],
+  "lean_exit": 0
+}
+--- Exemples terminaux ---
+{
+  "python_chess": "1.11.2",
+  "cases": 7,
+  "records": [
+    {
+      "case": "rois_seuls",
+      "fen": "7k/8/8/8/8/8/8/K7 w - - 0 1",
+      "insufficient_material": true
+    },
+    {
+      "case": "fou_isole",
+      "fen": "7k/8/8/8/8/8/8/K1B5 w - - 0 1",
+      "insufficient_material": true
+    },
+    {
+      "case": "cavalier_isole",
+      "fen": "7k/8/8/8/8/8/8/KN6 w - - 0 1",
+      "insufficient_material": true
+    },
+    {
+      "case": "fous_meme_couleur",
+      "fen": "5b1k/8/8/8/8/4B3/8/K1B5 w - - 0 1",
+      "insufficient_material": true
+    },
+    {
+      "case": "two_knights_mate_step",
+      "move": "d5b6",
+      "final_fen": "k7/2K5/1NN5/8/8/8/8/8 b - - 1 1",
+      "checkmate": true
+    },
+    {
+      "case": "branch_capture_dead",
+      "moves": [
+        "a7b7"
+      ],
+      "final_fen": "2N5/1k6/8/8/K7/8/8/8 w - - 0 2",
+      "insufficient_material": true
+    },
+    {
+      "case": "branch_mate_checkmate",
+      "moves": [
+        "a7a6",
+        "b7c5"
+      ],
+      "final_fen": "2N5/8/k7/2N5/K7/8/8/8 b - - 2 2",
+      "checkmate": true
+    }
+  ],
+  "status": "OK"
+}
+--- Nouveau corpus roque/barrière ---
+{
+  "python_chess": "1.11.2",
+  "castle_positions": 742,
+  "orthodox": 30,
+  "chess960": 712,
+  "castle_decisions": 1484,
+  "allowed": 798,
+  "divergences": [],
+  "wall_region": {
+    "positions": 2304,
+    "transitions": 12480,
+    "check_positions": 0,
+    "no_legal_move": 0,
+    "insufficient_material": 0
+  }
+}
+6 rapports JSON vérifiés : 5 historiques identiques ; nouveau corpus conforme. Les 12 audits sont passés. La nouvelle commande validate.sh n’a pas été exécutée de bout en bout ; composants passés séparément.

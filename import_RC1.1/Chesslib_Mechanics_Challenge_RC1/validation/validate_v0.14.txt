@@ -1,0 +1,48 @@
+Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)
+{
+  "positions": 42,
+  "source_masks_compared": 2688,
+  "source_target_pairs": 172032,
+  "mismatching_positions": [],
+  "rank_count": 960,
+  "rank_unique": 960,
+  "rank_sets_equal": true,
+  "lean_exit": 0
+}
+Résultats : /tmp/mech14work/results/controls
+Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)
+{
+  "positions": 198,
+  "orthodox": 18,
+  "chess960": 180,
+  "expected_moves": 4689,
+  "castle_moves": 253,
+  "promotion_moves": 16,
+  "en_passant_moves": 2,
+  "check_positions": 9,
+  "mate_positions": 1,
+  "pat_positions": 1,
+  "divergences": [],
+  "lean_exit": 0,
+  "batches": 25
+}
+{
+  "traces": 13,
+  "synthetic_traces": 7,
+  "halfmoves": 273,
+  "zeroing": 117,
+  "divergences": [],
+  "lean_exit": 0
+}
+{
+  "traces": 18,
+  "synthetic_pairs": 11,
+  "positions": 133,
+  "orthodox_positions": 40,
+  "chess960_positions": 93,
+  "third_occurrence": 26,
+  "fifth_occurrence": 5,
+  "divergences": [],
+  "lean_exit": 0
+}
+VALIDATION OK

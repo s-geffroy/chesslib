@@ -1,0 +1,196 @@
+{
+  "python_chess": "1.11.2",
+  "synthetic_fen": "k7/8/2K5/8/8/8/8/4R3 w - - 149 80",
+  "legal_first_moves": 21,
+  "first_moves": [
+    {
+      "uci": "c6d7",
+      "san": "Kd7",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "c6c7",
+      "san": "Kc7",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "c6d6",
+      "san": "Kd6",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "c6b6",
+      "san": "Kb6",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "c6d5",
+      "san": "Kd5",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "c6c5",
+      "san": "Kc5",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "c6b5",
+      "san": "Kb5",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1e8",
+      "san": "Re8+",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1e7",
+      "san": "Re7",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1e6",
+      "san": "Re6",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1e5",
+      "san": "Re5",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1e4",
+      "san": "Re4",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1e3",
+      "san": "Re3",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1e2",
+      "san": "Re2",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1h1",
+      "san": "Rh1",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1g1",
+      "san": "Rg1",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1f1",
+      "san": "Rf1",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1d1",
+      "san": "Rd1",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1c1",
+      "san": "Rc1",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1b1",
+      "san": "Rb1",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    },
+    {
+      "uci": "e1a1",
+      "san": "Ra1+",
+      "zeroing": false,
+      "halfmove": 150,
+      "mate": false,
+      "termination": "SEVENTYFIVE_MOVES"
+    }
+  ],
+  "abstract_mate": [
+    {
+      "uci": "c6c7",
+      "san": "Kc7",
+      "fen": "k7/2K5/8/8/8/8/8/4R3 b - - 150 80",
+      "checkmate": false
+    },
+    {
+      "uci": "a8a7",
+      "san": "Ka7",
+      "fen": "8/k1K5/8/8/8/8/8/4R3 w - - 151 81",
+      "checkmate": false
+    },
+    {
+      "uci": "e1a1",
+      "san": "Ra1#",
+      "fen": "8/k1K5/8/8/8/8/8/R7 b - - 152 81",
+      "checkmate": true
+    }
+  ],
+  "positions_visited": 139
+}

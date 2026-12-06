@@ -1,0 +1,37 @@
+Chesslib
+Copyright 2026 Sylvain Geffroy
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Original documentation is licensed under CC BY 4.0 (see LICENSE-CC-BY-4.0.txt).
+
+This product includes software from third parties:
+
+- Chess.lean (dwrensha, https://github.com/dwrensha/Chess.lean),
+  revision 4f0c2887128b6c669509df8647fd8c98012e28af, Apache License 2.0.
+  Reduced and modified extract in Chesslib/Vendor/Chess/ ; its own LICENSE
+  and NOTICE.md (list of modifications) are kept in that directory.
+
+- Lean 4 (Copyright (c) 2019 Microsoft Corporation), Apache License 2.0:
+  the definition `List.get!` of Lean 4.15.0 (src/Init/Data/List/BasicAux.lean)
+  is copied, renamed `legacyGet!`, in
+  Chesslib/Validation/VendorPortEquivalence.lean.
+
+- Chesslib Mechanics 1.0.0-rc1.1 (previous release of this project, same
+  copyright holder): archive Chesslib_Mechanics_RC1.1_COMPLETE.zip and its
+  read-only extracted copy import_RC1.1/, kept unchanged for traceability and
+  used by the validation scripts. Same terms as this product, except the
+  third-party files it contains: vendor/Chess.lean/ is the complete upstream
+  Chess.lean (Apache License 2.0, its LICENSE included); its upstream example
+  files contain `sorry` and are not imported by Chesslib.
+
+Not included, used separately under their own licences:
+
+- Lean 4 toolchain and Mathlib (Apache License 2.0), fetched by Lake.
+- python-chess 1.11.2 (GPL-3.0-or-later), used only as an external test
+  oracle and PGN reader by the scripts in validation/python_rc1.1/ and
+  validation/games/ ; not redistributed.
+- Stockfish 19 (GPL-3.0), used only as an external proposer of mating lines
+  by validation/games/stockfish_mates.py and the CI ; not redistributed.
+
+The FIDE Laws of Chess are referenced, not reproduced; this project is not
+affiliated with or endorsed by FIDE.

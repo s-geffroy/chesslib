@@ -1,0 +1,150 @@
+RENAME_RULES 23
+PAIR Chesslib/Mechanics/Foundations.lean removed=8 added=2 import=1 print_axioms=7 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+PAIR Chesslib/Mechanics/Article3.lean removed=5 added=3 import=2 print_axioms=3 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+PAIR Chesslib/Mechanics/Article2.lean removed=13 added=8 import=1 print_axioms=0 eval=0 local_instance=12 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+PAIR Chesslib/Mechanics/Reachability.lean removed=9 added=8 import=2 print_axioms=2 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=5
+  - [other] rw [if_pos hp] at hh
+  - [other] rw [if_pos hp] at hh
+  - [other] rw [if_neg hnot] at hp
+  - [other] rw [hg,Finset.card_insert_of_not_mem (by simp)]
+  - [other] simp only [hs,available_not_own ht,if_false, Nat.add_zero,Option.some.injEq,PieceView.mk.injEq,true_and] at h
+PAIR Chesslib/Mechanics/Article5.lean removed=7 added=1 import=1 print_axioms=6 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+PAIR Chesslib/Mechanics/Article9.lean removed=3 added=2 import=2 print_axioms=1 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+PAIR Chesslib/Mechanics/Chess960.lean removed=13 added=15 import=3 print_axioms=1 eval=2 local_instance=0 heartbeats=2 decl_body=0 DECLARATION=0 other=5
+  - [other] simp only [reduceCtorEq, if_false, Nat.add_zero] at h1 h2 h3 h4
+  - [other] apply List.Perm.eq_of_sorted (le := (· < ·)) (fun a b _ _ hab hba => False.elim ((lt_asymm hab) hba)) hsorted 
+  - [other] rw [if_pos he]
+  - [other] rw [if_pos ho]
+  - [other] rw [if_pos hn12,hrem]
+PAIR Chesslib/Mechanics.lean removed=7 added=9 import=7 print_axioms=0 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+PAIR Chesslib/MechanicsQualified.lean removed=5 added=26 import=4 print_axioms=0 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=1
+  - [other] `import Mechanics` expose le noyau relationnel (géométrie, transitions,
+PAIR Chesslib/Vendor/Chess/Basic.lean removed=614 added=14 import=0 print_axioms=0 eval=3 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=68 other=543
+  vendor-removed def Coords.range : List Coords := Id.run do
+  vendor-removed def Coords.up (c : Coords) : Option Coords :=
+  vendor-removed def Coords.down (c : Coords) : Option Coords :=
+  vendor-removed def Coords.left (c : Coords) : Option Coords :=
+  vendor-removed def Coords.right (c : Coords) : Option Coords :=
+  vendor-removed def Coords.ul (c : Coords) : Option Coords :=
+  vendor-removed def Coords.ur (c : Coords) : Option Coords :=
+  vendor-removed def Coords.dl (c : Coords) : Option Coords :=
+  vendor-removed def Coords.dr (c : Coords) : Option Coords :=
+  vendor-removed def Coords.nm1 (c : Coords) : Option Coords :=
+  vendor-removed def Coords.nm2 (c : Coords) : Option Coords :=
+  vendor-removed def Coords.nm3 (c : Coords) : Option Coords :=
+  vendor-removed def Coords.nm4 (c : Coords) : Option Coords :=
+  vendor-removed def Coords.nm5 (c : Coords) : Option Coords :=
+  vendor-removed def Coords.nm6 (c : Coords) : Option Coords :=
+  vendor-removed def Coords.nm7 (c : Coords) : Option Coords :=
+  vendor-removed def Coords.nm8 (c : Coords) : Option Coords :=
+  vendor-removed def Position.sideAt (p : Position) (c : Coords) : Option Side :=
+  vendor-removed def Position.set (p : Position) (c : Coords) (s : Option (Piece × Side)) : Position :=
+  vendor-removed def syntaxOfSquare (turn : Side) : (Piece × Side) →
+  vendor-removed def extractSquare : Lean.Expr → Lean.MetaM (Option (Piece × Side))
+  vendor-removed partial def extractRowAux : Lean.Expr → Lean.MetaM (List (Option (Piece × Side)))
+  vendor-removed partial def extractRow : Lean.Expr → Lean.MetaM (List (Option (Piece × Side)))
+  vendor-removed partial def extractRowList : Lean.Expr → Lean.MetaM (List (List (Option (Piece × Side))))
+  vendor-removed partial def extractPosition : Lean.Expr → Lean.MetaM Position
+  vendor-removed def delabGameRow : Array (Lean.TSyntax `chess_square) →
+  vendor-removed def delabPosition : Lean.Expr → Lean.PrettyPrinter.Delaborator.Delab
+  vendor-removed @[delab app.Position.mk] def delabPositionMk : Lean.PrettyPrinter.Delaborator.Delab := do
+  vendor-removed def pos2 :=  ╔════════════════╗
+  vendor-removed def row_to_rank (row : Nat) : Char := Char.ofNat ((8 - row) + (Char.toNat '0'))
+  vendor-removed def col_to_file (col : Nat) : Char := Char.ofNat (col + (Char.toNat 'a'))
+  vendor-removed def is_rank (rank : Char) : Bool := '1'.toNat ≤ rank.toNat ∧ rank.toNat ≤ '8'.toNat
+  vendor-removed def is_file (rank : Char) : Bool := 'a'.toNat ≤ rank.toNat ∧ rank.toNat ≤ 'h'.toNat
+  vendor-removed def rank_to_row (rank : Char) : Nat := 8 - (rank.toNat - '0'.toNat)
+  vendor-removed def file_to_col (rank : Char) : Nat := rank.toNat - 'a'.toNat
+  vendor-removed def is_piece : Char → Bool
+  vendor-removed def char_to_piece : Char → Piece
+  vendor-removed def piece_to_char : Piece → Option Char
+  vendor-removed structure OrdinaryChessMove where
+  vendor-removed inductive ChessMove where
+  vendor-removed instance : ToString ChessMove where
+  vendor-removed def ChessMove.ofString : String → Option ChessMove
+  vendor-removed def look_for_move_src (pos : Position) (side : Side) (dst : Coords)
+  vendor-removed def square_is_threatened (pos : Position) (side : Side) (dst : Coords)
+  vendor-removed def find_king (pos : Position) (side : Side) : List Coords → Coords
+  vendor-removed def king_is_in_check (pos : Position) (side : Side) : Bool :=
+  vendor-removed @[reducible]
+  vendor-removed def do_simple_move (pos : Position) (src : Coords) (dst : Coords) : Position :=
+  vendor-removed @[reducible]
+  vendor-removed def do_promote_move (pos : Position) (src : Coords) (dst : Coords)
+  vendor-removed def simple_pawn_move (dst : Coords) : ChessMove :=
+  vendor-removed def promote_pawn_moves (pos : Position) (src dst : Coords)
+  vendor-removed def king_move (dst : Coords) (capture : Bool) : ChessMove :=
+  vendor-removed def capture_pawn_move (src dst : Coords) : ChessMove :=
+  vendor-removed def unambig_piece_move (src dst : Coords) (piece : Piece) (capture : Bool) : ChessMove :=
+  vendor-removed def white_pawn_moves_from_src (pos : Position) (src : Coords)
+  vendor-removed def black_pawn_moves_from_src (pos : Position) (src : Coords)
+  vendor-removed def look_for_moves_dst (pos : Position) (piece : Piece) (src cur : Coords)
+  vendor-removed def valid_moves_from_src (pos : Position) (src : Coords)
+  vendor-removed def ambiguate (moves : List (ChessMove × Position))
+  vendor-removed def valid_moves (pos : Position) : List (ChessMove × Position) := Id.run do
+  vendor-removed @[reducible]
+  vendor-removed def IsCheckmate (pos : Position) : Prop :=
+  vendor-removed inductive ForcedWin : Side → Position → Prop where
+  vendor-removed def make_move (pos : Position) (cm : ChessMove) : Option Position :=
+  vendor-removed inductive IsReachable : Position → Prop where
+  vendor-removed theorem game_start_reachable : IsReachable game_start := IsReachable.start
+  vendor-removed theorem pos2_reachable : IsReachable pos2 := by
+PAIR Chesslib/Validation/OraclePrelude.lean removed=15 added=5 import=1 print_axioms=0 eval=0 local_instance=13 heartbeats=0 decl_body=1 DECLARATION=0 other=0
+  - [decl_body] def ranks : List String := Chesslib.Chess960.enumeratedRanks.map (fun l => String.mk (l.map kindChar))
+PAIR Chesslib/Validation/OracleMoves.lean removed=30 added=22 import=1 print_axioms=0 eval=0 local_instance=18 heartbeats=0 decl_body=3 DECLARATION=0 other=8
+  - [other] cases h : b t <;> simp [h]
+  - [other] rw [enemy_iff]
+  - [other] cases b t <;> infer_instance
+  - [other] rw [attacked_iff_source]
+  - [other] exact @Fintype.decidableExistsFintype Square _ (fun s => decSource b c s t) _
+  - [other] cases h : st.previousDouble <;> simp [h]
+  - [other] rw [ep_iff]
+  - [other] cases st.previousDouble <;> infer_instance
+  - [decl_body] def sqName (s : Square) : String := String.mk [Char.ofNat (97+s.2.val), Char.ofNat (56-s.1.val)]
+  - [decl_body] def boardName (b : Material) : String := String.mk (allSquares.map fun s =>
+  - [decl_body] def rightsName (i : Input) (m : Move) : String := String.mk (([Side.white,Side.black].flatMap fun c =>
+PAIR Chesslib/Validation/OracleMoveProofs.lean removed=7 added=5 import=1 print_axioms=4 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=2
+  - [other] · rw [if_pos h, if_pos h]; exact eq_comm
+  - [other] · rw [if_neg h, if_neg h]; exact eq_comm
+PAIR Chesslib/Validation/OracleBridge.lean removed=6 added=9 import=1 print_axioms=5 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+PAIR Chesslib/Validation/OracleHistoryCounter.lean removed=3 added=1 import=1 print_axioms=2 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+PAIR Chesslib/Validation/TransitionProofs.lean removed=26 added=32 import=3 print_axioms=15 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=8
+  - [other] simp only [effect, hv, Bool.false_eq_true, if_false, Bool.and_eq_true, decide_eq_true_eq] at h
+  - [other] simp [legalEffect,h,safeFinal]
+  - [other] · rintro ⟨⟨hu,hn,hs⟩,rfl⟩
+  - [other] exact ⟨rfl,hu,hn,hs⟩
+  - [other] · rintro ⟨rfl,hu,hn,hs⟩
+  - [other] exact ⟨⟨hu,hn,hs⟩,rfl⟩
+  - [other] simp only [hb,hcol,if_true]
+  - [other] simp only [hb,if_true]
+PAIR Chesslib/Validation/RepetitionProofs.lean removed=16 added=13 import=1 print_axioms=14 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=1
+  - [other] simp [same960Bool, key960, Prod.mk.injEq, and_assoc]
+PAIR Chesslib/Validation/ResidualProofs.lean removed=23 added=9 import=1 print_axioms=16 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=6
+  - [other] · push_neg at hn
+  - [other] intro a b ha hb hn
+  - [other] intro x hx hy
+  - [other] split at hm <;> split at hm <;> simp at hm <;> (first | subst m | skip) <;> (first | (rcases hm with rfl|rfl|r
+  - [other] · intro m hm hc
+  - [other] rcases hc with rfl|rfl <;> exact hn
+PAIR Chesslib/Validation/Chess960Closure.lean removed=26 added=15 import=1 print_axioms=9 eval=0 local_instance=6 heartbeats=0 decl_body=0 DECLARATION=0 other=10
+  - [other] namespace Chesslib.ResidualProofs
+  - [other] end Chesslib.ResidualProofs
+  - [other] namespace Chesslib.ResidualProofs
+  - [other] end Chesslib.ResidualProofs
+  - [other] namespace Chesslib.ResidualProofs
+  - [other] end Chesslib.ResidualProofs
+  - [other] namespace Chesslib.ResidualProofs
+  - [other] end Chesslib.ResidualProofs
+  - [other] namespace Chesslib.ResidualProofs
+  - [other] end Chesslib.ResidualProofs
+PAIR Chesslib/Validation/DeadPositionProofs.lean removed=30 added=10 import=1 print_axioms=14 eval=0 local_instance=12 heartbeats=0 decl_body=0 DECLARATION=0 other=3
+  - [other] split <;> simp_all <;> omega
+  - [other] split <;> simp_all <;> omega
+  - [other] exact ⟨hg.1,hq,Or.inl ht,by simpa [Control,hg] using hq⟩
+PAIR Chesslib/Validation/WallProofs.lean removed=21 added=9 import=1 print_axioms=13 eval=0 local_instance=4 heartbeats=0 decl_body=0 DECLARATION=0 other=3
+  - [other] rw [if_pos hi.1] at hg
+  - [other] · cases c <;> simp [u,wallPawn,other,Side.other] <;> dsimp [u] at heu <;> simp [heu] <;> decide
+  - [other] · push_neg at hn
+PAIR Chesslib/Validation/NormativeClosure.lean removed=3 added=2 import=1 print_axioms=2 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+PAIR Chesslib/Validation/HistoricalContinuations.lean removed=1 added=2 import=1 print_axioms=0 eval=0 local_instance=0 heartbeats=0 decl_body=0 DECLARATION=0 other=0
+TOTAL removed_original_lines=891 library_declaration_lines_removed=0
+COMPARE_SOURCES_OK

@@ -1,0 +1,4 @@
+⚠ [729/763] Replayed Chesslib.Mechanics.Foundations
+warning: Chesslib/Mechanics/Foundations.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Chesslib/Mechanics/Foundations.lean: imports `Mathlib.Logic.Relation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (763 jobs).

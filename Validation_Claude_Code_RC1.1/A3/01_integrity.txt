@@ -1,0 +1,30 @@
+## sha256sum (zip)
+c43b7f1b45ac7ec3cb80910b3763b77f06b471b3480aee9be13b69626610769e  Chesslib_Mechanics_RC1.1_COMPLETE.zip
+## sha256sum -c SHA256SUMS
+exit=0
+179
+0
+179
+## integrity.py verify_release (arbre extrait == manifeste, aucun fichier en plus)
+RELEASE INTEGRITY OK 179 fichiers
+exit=0
+## IntegrityTests.py
+test_cache_exclusion_js_inclusion (__main__.IntegrityTests.test_cache_exclusion_js_inclusion) ... ok
+test_changed_source (__main__.IntegrityTests.test_changed_source) ... ok
+test_duplicate_manifest_entry (__main__.IntegrityTests.test_duplicate_manifest_entry) ... ok
+test_exact_release (__main__.IntegrityTests.test_exact_release) ... ok
+test_extra_source (__main__.IntegrityTests.test_extra_source) ... ok
+test_receipt_detects_mutation (__main__.IntegrityTests.test_receipt_detects_mutation) ... ok
+test_reference_bytes (__main__.IntegrityTests.test_reference_bytes) ... RELEASE INTEGRITY OK 1 fichiers
+REFERENCE EXACTE b.json
+ok
+test_symbolic_link (__main__.IntegrityTests.test_symbolic_link) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.005s
+
+OK
+exit=0
+## extraction vs zip
+  6047699                     180 files
+RELEASE INTEGRITY OK 179 fichiers

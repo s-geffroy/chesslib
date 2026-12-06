@@ -1,0 +1,16 @@
+# Artéfacts locaux, jamais à publier
+.lake/
+*.olean
+*.ilean
+__pycache__/
+*.pyc
+.venv/
+runtime/
+lake-workspace/
+qualification-*/
+results/
+.DS_Store
+.env
+.env.*
+*.pem
+*.key

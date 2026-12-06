@@ -1,0 +1,352 @@
+communs=1017 supprimés=184 ajoutés=12
+  type brut différent : 1
+    Chesslib.M00.OracleMoves.enemy_iff theorem
+  valeur brute différent : 10
+    Chesslib.M00.ArticleOneTwo.instDecidableMatch_1PropFalseAndEqColorColorControl def
+    Chesslib.M00.Oracle.controlTargets def
+    Chesslib.M00.OracleMoves.boardName def
+    Chesslib.M00.OracleMoves.effect def
+    Chesslib.M00.OracleMoves.instDecidableAttackedBy def
+    Chesslib.M00.OracleMoves.instDecidableEnemyNonKing def
+    Chesslib.M00.OracleMoves.instDecidableEpWitness def
+    Chesslib.M00.OracleMoves.instDecidableKingPathSafe def
+    Chesslib.M00.OracleMoves.instDecidableOrdinaryShape def
+    Chesslib.M00.OracleMoves.instDecidablePathsClear def
+  TYPE NORMALISÉ différent : 0
+  VALEUR NORMALISÉE différent : 0
+  module différent : 0
+SUPPRIMÉ (184) : kinds=['ctor', 'def', 'inductive', 'opaque', 'rec', 'theorem']
+    ChessMove
+    ChessMove.CastleLong
+    ChessMove.CastleLong.elim
+    ChessMove.CastleLong.sizeOf_spec
+    ChessMove.CastleShort
+    ChessMove.CastleShort.elim
+    ChessMove.CastleShort.sizeOf_spec
+    ChessMove.Ordinary
+    ChessMove.Ordinary.elim
+    ChessMove.Ordinary.inj
+    ChessMove.Ordinary.injEq
+    ChessMove.Ordinary.noConfusion
+    ChessMove.Ordinary.sizeOf_spec
+    ChessMove.casesOn
+    ChessMove.ctorElim
+    ChessMove.ctorElimType
+    ChessMove.ctorIdx
+    ChessMove.noConfusion
+    ChessMove.noConfusionType
+    ChessMove.ofString
+    ChessMove.rec
+    ChessMove.recOn
+    Chesslib.M00.ArticleOneTwo.instDecidableBetween
+    Chesslib.M00.ArticleOneTwo.instDecidableBishopGeometry
+    Chesslib.M00.ArticleOneTwo.instDecidableClear
+    Chesslib.M00.ArticleOneTwo.instDecidableControl
+    Chesslib.M00.ArticleOneTwo.instDecidableKingGeometry
+    Chesslib.M00.ArticleOneTwo.instDecidableKnightGeometry
+    Chesslib.M00.ArticleOneTwo.instDecidablePawnControl
+    Chesslib.M00.ArticleOneTwo.instDecidablePawnForward
+    Chesslib.M00.ArticleOneTwo.instDecidableRookGeometry
+    Chesslib.M00.ArticleOneTwo.instDecidableWithin
+    Chesslib.M00.CastleAudit.instDecidableBetween
+    Chesslib.M00.CastleAudit.instDecidableOnSegment
+    Chesslib.M00.CastleAudit.instDecidableWithin
+    Chesslib.M00.DeadProofs.decSource
+    Chesslib.M00.DeadProofs.instDecidableBetween
+    Chesslib.M00.DeadProofs.instDecidableBishopGeometry
+    Chesslib.M00.DeadProofs.instDecidableClear
+    Chesslib.M00.DeadProofs.instDecidableControl
+    Chesslib.M00.DeadProofs.instDecidableKingGeometry
+    Chesslib.M00.DeadProofs.instDecidableKingGeometry_1
+    Chesslib.M00.DeadProofs.instDecidableKnightGeometry
+    Chesslib.M00.DeadProofs.instDecidableKnightGeometry_1
+    Chesslib.M00.DeadProofs.instDecidablePawnControl
+    Chesslib.M00.DeadProofs.instDecidableRookGeometry
+    Chesslib.M00.DeadProofs.instDecidableWithin
+    Chesslib.M00.Oracle.decSource
+    Chesslib.M00.Oracle.instDecidableBetween
+    Chesslib.M00.Oracle.instDecidableBishopGeometry
+    Chesslib.M00.Oracle.instDecidableClear
+    Chesslib.M00.Oracle.instDecidableControl
+    Chesslib.M00.Oracle.instDecidableKingGeometry
+    Chesslib.M00.Oracle.instDecidableKnightGeometry
+    Chesslib.M00.Oracle.instDecidablePawnControl
+    Chesslib.M00.Oracle.instDecidableRookGeometry
+    Chesslib.M00.Oracle.instDecidableWithin
+    Chesslib.M00.OracleMoves.decSource
+    Chesslib.M00.OracleMoves.instDecidableBetween
+    Chesslib.M00.OracleMoves.instDecidableBishopGeometry
+    Chesslib.M00.OracleMoves.instDecidableClear
+    Chesslib.M00.OracleMoves.instDecidableControl
+    Chesslib.M00.OracleMoves.instDecidableKingGeometry
+    Chesslib.M00.OracleMoves.instDecidableKnightGeometry
+    Chesslib.M00.OracleMoves.instDecidableOnSegment
+    Chesslib.M00.OracleMoves.instDecidablePawnControl
+    Chesslib.M00.OracleMoves.instDecidablePawnForward
+    Chesslib.M00.OracleMoves.instDecidableRookGeometry
+    Chesslib.M00.OracleMoves.instDecidableWithin
+    Chesslib.M00.WallProofs.instDecidableKingGeometry
+    Coords.dl
+    Coords.down
+    Coords.dr
+    Coords.left
+    Coords.nm1
+    Coords.nm2
+    Coords.nm3
+    Coords.nm4
+    Coords.nm5
+    Coords.nm6
+    Coords.nm7
+    Coords.nm8
+    Coords.range
+    Coords.right
+    Coords.ul
+    Coords.up
+    Coords.ur
+    ForcedWin
+    ForcedWin.Checkmate
+    ForcedWin.Opponent
+    ForcedWin.Self
+    ForcedWin.below
+    ForcedWin.below.Checkmate
+    ForcedWin.below.Opponent
+    ForcedWin.below.Self
+    ForcedWin.below.casesOn
+    ForcedWin.below.rec
+    ForcedWin.brecOn
+    ForcedWin.casesOn
+    ForcedWin.rec
+    ForcedWin.recOn
+    IsCheckmate
+    IsReachable
+    IsReachable.below
+    IsReachable.below.casesOn
+    IsReachable.below.move
+    IsReachable.below.rec
+    IsReachable.below.start
+    IsReachable.brecOn
+    IsReachable.casesOn
+    IsReachable.move
+    IsReachable.rec
+    IsReachable.recOn
+    IsReachable.start
+    OrdinaryChessMove
+    OrdinaryChessMove.capture
+    OrdinaryChessMove.casesOn
+    OrdinaryChessMove.ctorIdx
+    OrdinaryChessMove.disambiguate_col
+    OrdinaryChessMove.disambiguate_row
+    OrdinaryChessMove.dst
+    OrdinaryChessMove.mk
+    OrdinaryChessMove.mk.inj
+    OrdinaryChessMove.mk.injEq
+    OrdinaryChessMove.mk.noConfusion
+    OrdinaryChessMove.mk.sizeOf_spec
+    OrdinaryChessMove.noConfusion
+    OrdinaryChessMove.noConfusionType
+    OrdinaryChessMove.piece
+    OrdinaryChessMove.promote
+    OrdinaryChessMove.rec
+    OrdinaryChessMove.recOn
+    Position.set
+    Position.sideAt
+    ambiguate
+    black_pawn_moves_from_src
+    capture_pawn_move
+    char_to_piece
+    col_to_file
+    delabGameRow
+    delabPosition
+    delabPositionMk
+    do_promote_move
+    do_simple_move
+    extractPosition
+    extractRow
+    extractRowAux
+    extractRowList
+    extractSquare
+    file_to_col
+    find_king
+    game_start_reachable
+    instDecidableEqChessMove
+    instDecidableEqChessMove.decEq
+    instDecidableEqOrdinaryChessMove
+    instDecidableEqOrdinaryChessMove.decEq
+    instInhabitedChessMove
+    instInhabitedChessMove.default
+    instReprChessMove
+    instReprChessMove.repr
+    instReprOrdinaryChessMove
+    instReprOrdinaryChessMove.repr
+    instToStringChessMove
+    is_file
+    is_piece
+    is_rank
+    king_is_in_check
+    king_move
+    look_for_move_src
+    look_for_moves_dst
+    make_move
+    piece_to_char
+    pos2
+    pos2_reachable
+    promote_pawn_moves
+    rank_to_row
+    row_to_rank
+    simple_pawn_move
+    square_is_threatened
+    syntaxOfSquare
+    unambig_piece_move
+    valid_moves
+    valid_moves_from_src
+    white_pawn_moves_from_src
+AJOUTÉ (12) : kinds=['def']
+    Chesslib.M00.Decidable.decSource
+    Chesslib.M00.Decidable.instDecidableBetween
+    Chesslib.M00.Decidable.instDecidableBishopGeometry
+    Chesslib.M00.Decidable.instDecidableClear
+    Chesslib.M00.Decidable.instDecidableControl
+    Chesslib.M00.Decidable.instDecidableKingGeometry
+    Chesslib.M00.Decidable.instDecidableKnightGeometry
+    Chesslib.M00.Decidable.instDecidableOnSegment
+    Chesslib.M00.Decidable.instDecidablePawnControl
+    Chesslib.M00.Decidable.instDecidablePawnForward
+    Chesslib.M00.Decidable.instDecidableRookGeometry
+    Chesslib.M00.Decidable.instDecidableWithin
+supprimés dont la valeur normalisée est retrouvée dans un ajouté : 48 / 184
+   non retrouvé : ChessMove
+   non retrouvé : ChessMove.CastleLong
+   non retrouvé : ChessMove.CastleLong.elim
+   non retrouvé : ChessMove.CastleLong.sizeOf_spec
+   non retrouvé : ChessMove.CastleShort
+   non retrouvé : ChessMove.CastleShort.elim
+   non retrouvé : ChessMove.CastleShort.sizeOf_spec
+   non retrouvé : ChessMove.Ordinary
+   non retrouvé : ChessMove.Ordinary.elim
+   non retrouvé : ChessMove.Ordinary.inj
+   non retrouvé : ChessMove.Ordinary.injEq
+   non retrouvé : ChessMove.Ordinary.noConfusion
+   non retrouvé : ChessMove.Ordinary.sizeOf_spec
+   non retrouvé : ChessMove.casesOn
+   non retrouvé : ChessMove.ctorElim
+   non retrouvé : ChessMove.ctorElimType
+   non retrouvé : ChessMove.ctorIdx
+   non retrouvé : ChessMove.noConfusion
+   non retrouvé : ChessMove.noConfusionType
+   non retrouvé : ChessMove.ofString
+   non retrouvé : ChessMove.rec
+   non retrouvé : ChessMove.recOn
+   non retrouvé : Coords.dl
+   non retrouvé : Coords.down
+   non retrouvé : Coords.dr
+   non retrouvé : Coords.left
+   non retrouvé : Coords.nm1
+   non retrouvé : Coords.nm2
+   non retrouvé : Coords.nm3
+   non retrouvé : Coords.nm4
+   non retrouvé : Coords.nm5
+   non retrouvé : Coords.nm6
+   non retrouvé : Coords.nm7
+   non retrouvé : Coords.nm8
+   non retrouvé : Coords.range
+   non retrouvé : Coords.right
+   non retrouvé : Coords.ul
+   non retrouvé : Coords.up
+   non retrouvé : Coords.ur
+   non retrouvé : ForcedWin
+   non retrouvé : ForcedWin.Checkmate
+   non retrouvé : ForcedWin.Opponent
+   non retrouvé : ForcedWin.Self
+   non retrouvé : ForcedWin.below
+   non retrouvé : ForcedWin.below.Checkmate
+   non retrouvé : ForcedWin.below.Opponent
+   non retrouvé : ForcedWin.below.Self
+   non retrouvé : ForcedWin.below.casesOn
+   non retrouvé : ForcedWin.below.rec
+   non retrouvé : ForcedWin.brecOn
+   non retrouvé : ForcedWin.casesOn
+   non retrouvé : ForcedWin.rec
+   non retrouvé : ForcedWin.recOn
+   non retrouvé : IsCheckmate
+   non retrouvé : IsReachable
+   non retrouvé : IsReachable.below
+   non retrouvé : IsReachable.below.casesOn
+   non retrouvé : IsReachable.below.move
+   non retrouvé : IsReachable.below.rec
+   non retrouvé : IsReachable.below.start
+   non retrouvé : IsReachable.brecOn
+   non retrouvé : IsReachable.casesOn
+   non retrouvé : IsReachable.move
+   non retrouvé : IsReachable.rec
+   non retrouvé : IsReachable.recOn
+   non retrouvé : IsReachable.start
+   non retrouvé : OrdinaryChessMove
+   non retrouvé : OrdinaryChessMove.capture
+   non retrouvé : OrdinaryChessMove.casesOn
+   non retrouvé : OrdinaryChessMove.ctorIdx
+   non retrouvé : OrdinaryChessMove.disambiguate_col
+   non retrouvé : OrdinaryChessMove.disambiguate_row
+   non retrouvé : OrdinaryChessMove.dst
+   non retrouvé : OrdinaryChessMove.mk
+   non retrouvé : OrdinaryChessMove.mk.inj
+   non retrouvé : OrdinaryChessMove.mk.injEq
+   non retrouvé : OrdinaryChessMove.mk.noConfusion
+   non retrouvé : OrdinaryChessMove.mk.sizeOf_spec
+   non retrouvé : OrdinaryChessMove.noConfusion
+   non retrouvé : OrdinaryChessMove.noConfusionType
+   non retrouvé : OrdinaryChessMove.piece
+   non retrouvé : OrdinaryChessMove.promote
+   non retrouvé : OrdinaryChessMove.rec
+   non retrouvé : OrdinaryChessMove.recOn
+   non retrouvé : Position.set
+   non retrouvé : Position.sideAt
+   non retrouvé : ambiguate
+   non retrouvé : black_pawn_moves_from_src
+   non retrouvé : capture_pawn_move
+   non retrouvé : char_to_piece
+   non retrouvé : col_to_file
+   non retrouvé : delabGameRow
+   non retrouvé : delabPosition
+   non retrouvé : delabPositionMk
+   non retrouvé : do_promote_move
+   non retrouvé : do_simple_move
+   non retrouvé : extractPosition
+   non retrouvé : extractRow
+   non retrouvé : extractRowAux
+   non retrouvé : extractRowList
+   non retrouvé : extractSquare
+   non retrouvé : file_to_col
+   non retrouvé : find_king
+   non retrouvé : game_start_reachable
+   non retrouvé : instDecidableEqChessMove
+   non retrouvé : instDecidableEqChessMove.decEq
+   non retrouvé : instDecidableEqOrdinaryChessMove
+   non retrouvé : instDecidableEqOrdinaryChessMove.decEq
+   non retrouvé : instInhabitedChessMove
+   non retrouvé : instInhabitedChessMove.default
+   non retrouvé : instReprChessMove
+   non retrouvé : instReprChessMove.repr
+   non retrouvé : instReprOrdinaryChessMove
+   non retrouvé : instReprOrdinaryChessMove.repr
+   non retrouvé : instToStringChessMove
+   non retrouvé : is_file
+   non retrouvé : is_piece
+   non retrouvé : is_rank
+   non retrouvé : king_is_in_check
+   non retrouvé : king_move
+   non retrouvé : look_for_move_src
+   non retrouvé : look_for_moves_dst
+   non retrouvé : make_move
+   non retrouvé : piece_to_char
+   non retrouvé : pos2
+   non retrouvé : pos2_reachable
+   non retrouvé : promote_pawn_moves
+   non retrouvé : rank_to_row
+   non retrouvé : row_to_rank
+   non retrouvé : simple_pawn_move
+   non retrouvé : square_is_threatened
+   non retrouvé : syntaxOfSquare
+   non retrouvé : unambig_piece_move
+   non retrouvé : valid_moves
+   non retrouvé : valid_moves_from_src
+   non retrouvé : white_pawn_moves_from_src

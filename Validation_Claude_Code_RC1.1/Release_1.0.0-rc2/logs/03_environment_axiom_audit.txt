@@ -1,0 +1,78 @@
+AUDIT_MODULE Chesslib.Vendor.Chess.Basic 182 27 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.Foundations 29 10 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.Article3 257 82 excluded_unsafe_partial=0 axioms=[propext]
+AUDIT_MODULE Chesslib.Mechanics.Article2 72 47 excluded_unsafe_partial=0 axioms=[propext, Quot.sound, Classical.choice]
+AUDIT_MODULE Chesslib.Mechanics.Reachability 85 74 excluded_unsafe_partial=0 axioms=[propext,
+ Quot.sound,
+ Classical.choice]
+AUDIT_MODULE Chesslib.Mechanics.Article5 29 20 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.Article9 101 63 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.Chess960 291 159 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.Instances 22 10 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.Instances960 1 0 excluded_unsafe_partial=0 axioms=[]
+AUDIT_MODULE Chesslib.Mechanics 0 0 excluded_unsafe_partial=0 axioms=[]
+AUDIT_MODULE Chesslib.Validation.OraclePrelude 9 0 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.OracleMoves 72 20 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.OracleMoveProofs 16 12 excluded_unsafe_partial=0 axioms=[propext]
+AUDIT_MODULE Chesslib.Validation.OracleBridge 15 14 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.OracleHistoryCounter 14 9 excluded_unsafe_partial=0 axioms=[propext,
+ Quot.sound,
+ Classical.choice]
+AUDIT_MODULE Chesslib.Validation.TransitionProofs 37 32 excluded_unsafe_partial=0 axioms=[propext,
+ Quot.sound,
+ Classical.choice]
+AUDIT_MODULE Chesslib.Validation.RepetitionProofs 36 25 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.ResidualProofs 51 39 excluded_unsafe_partial=0 axioms=[propext,
+ Quot.sound,
+ Classical.choice]
+AUDIT_MODULE Chesslib.Validation.Chess960Closure 58 48 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.DeadPositionProofs 72 58 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.WallProofs 72 62 excluded_unsafe_partial=0 axioms=[propext,
+ Quot.sound,
+ Classical.choice]
+AUDIT_MODULE Chesslib.Validation.NormativeClosure 5 3 excluded_unsafe_partial=0 axioms=[propext, Quot.sound]
+AUDIT_MODULE Chesslib.Validation.HistoricalContinuations 32 13 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.VendorPortEquivalence 19 12 excluded_unsafe_partial=1 axioms=[propext]
+AUDIT_MODULE Chesslib.Validation.GameCheck 35 23 excluded_unsafe_partial=1 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.GameHistoryCheck 111 62 excluded_unsafe_partial=1 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.GameSegments 129 57 excluded_unsafe_partial=3 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.FenCheck 49 12 excluded_unsafe_partial=3 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Validation.Game960Check 70 45 excluded_unsafe_partial=1 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.Game960Segments 42 22 excluded_unsafe_partial=1 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.Fen960Check 39 20 excluded_unsafe_partial=0 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.Validation.ForcedMate 68 24 excluded_unsafe_partial=2 axioms=[propext,
+ Classical.choice,
+ Quot.sound]
+AUDIT_MODULE Chesslib.MechanicsQualified 0 0 excluded_unsafe_partial=0 axioms=[]
+AUDIT_MODULE Chesslib 0 0 excluded_unsafe_partial=0 axioms=[]
+ENVIRONMENT_AUDIT_OK modules=35 declarations=2120 theorems=1104 excluded_unsafe_partial=13

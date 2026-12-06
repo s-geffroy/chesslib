@@ -1,0 +1,4 @@
+'nextDouble_iff' depends on axioms: [propext]
+'Chesslib.M00.OracleMoves.enemy_iff' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.OracleMoves.ep_iff' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.OracleMoves.promote_iff' depends on axioms: [propext, Quot.sound]

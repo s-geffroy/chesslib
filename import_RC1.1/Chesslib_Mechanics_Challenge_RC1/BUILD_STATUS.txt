@@ -1,0 +1,5 @@
+RC1.1 candidate — challenge du 3 décembre 2026
+Noyau RC1 inchangé ; 10 théorèmes complémentaires.
+Les preuves et Quickstart ont compilé sur un workspace Lake incrémental.
+Voir le rapport d’exécution RC1.1 séparé pour le niveau exact de qualification.
+G-FIDE, réception sur machine cible et licence globale ouvertes.

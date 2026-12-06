@@ -1,0 +1,90 @@
+$ lake --version
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+
+$ lake build Chesslib        (après correction des linters ; sortie abrégée, voir README)
+warning: Chesslib/Mechanics/FoundationsCandidate.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Chesslib/Mechanics/FoundationsCandidate.lean: imports `Mathlib.Logic.Relation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Chesslib/Mechanics/Chess960Candidate.lean:708:0: 960
+info: Chesslib/Mechanics/Chess960Candidate.lean:709:0: 960
+✔ [750/752] Built Chesslib.MechanicsQualified (824ms)
+✔ [751/752] Built Chesslib (853ms)
+Build completed successfully (752 jobs).
+
+# Réélaboration depuis les sources, un appel par fichier (26 fichiers, tous code 0)
+$ lake env lean Chesslib/Vendor/Chess/Basic.lean
+(aucune sortie)
+$ lake env lean Chesslib/Mechanics/FoundationsCandidate.lean
+'Chesslib.M00.square_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.fromRaw_toRaw' depends on axioms: [propext]
+'Chesslib.M00.fromChessCoords_toChessCoords' depends on axioms: [propext]
+'Chesslib.M00.toRaw_injective' depends on axioms: [propext]
+'Chesslib.M00.put_same' depends on axioms: [propext]
+'Chesslib.M00.put_other' depends on axioms: [propext]
+'Chesslib.M00.nonvacuous_empty' does not depend on any axioms
+$ lake env lean Chesslib/Mechanics/Article3Candidate.lean
+'Chesslib.M00.Article3.rights_monotone' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_preserves_king_safety' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_requires_unique_kings' depends on axioms: [propext]
+$ lake env lean Chesslib/Mechanics/ArticleOneTwoCandidate.lean
+(aucune sortie)
+$ lake env lean Chesslib/Mechanics/ArticleOneThreeAudit_v026.lean
+'Chesslib.M00.ArticleOneThreeV026.domain_step_is_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ArticleOneThreeV026.enemy_attack_controls' does not depend on any axioms
+$ lake env lean Chesslib/Mechanics/Article5Candidate.lean
+'Chesslib.M00.Article5.closed_reachable' depends on axioms: [propext]
+'Chesslib.M00.Article5.certificate_no_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_not_pat' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_possible_refl' depends on axioms: [propext]
+'Chesslib.M00.Article5.dead_excludes_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.no_vacuous_opponent_branch' depends on axioms: [propext]
+$ lake env lean Chesslib/Mechanics/Article9Candidate.lean
+'Chesslib.M00.Article9.mate_excludes_automatic_draw' depends on axioms: [propext, choice, Quot.sound]
+$ lake env lean Chesslib/Mechanics/Chess960Candidate.lean
+'Chesslib.M00.Chess960.repetition960_refl' depends on axioms: [propext]
+960
+960
+$ lake env lean Chesslib/Validation/OraclePrelude.lean
+(aucune sortie)
+$ lake env lean Chesslib/Validation/OracleMoves.lean
+(aucune sortie)
+$ lake env lean Chesslib/Validation/OracleMoveProofs.lean
+'nextDouble_iff' depends on axioms: [propext]
+'Chesslib.M00.OracleMoves.enemy_iff' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.OracleMoves.ep_iff' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.OracleMoves.promote_iff' depends on axioms: [propext, Quot.sound]
+$ lake env lean Chesslib/Validation/OracleBridgeCandidate.lean
+'Chesslib.M00.OracleBridgeCandidate.rights_orthodox' depends on axioms: [propext]
+'Chesslib.M00.OracleBridgeCandidate.rights_960_ordinary' depends on axioms: [propext]
+'Chesslib.M00.OracleBridgeCandidate.rights_960_ep' depends on axioms: [propext]
+'Chesslib.M00.OracleBridgeCandidate.rights_960_castle' depends on axioms: [propext]
+'Chesslib.M00.OracleBridgeCandidate.castle_allowed_final_guards' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lake env lean Chesslib/Validation/OracleHistoryCounter.lean
+'Chesslib.M00.OracleHistoryCounter.zeroingBool_iff' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.OracleHistoryCounter.quietBool_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+$ lake env lean Chesslib/Validation/TransitionProofs.lean
+15 lignes `#print axioms` (effect_orthodox … enumerate_960), toutes ⊆ [propext, Classical.choice, Quot.sound]
+$ lake env lean Chesslib/Validation/RepetitionProofs.lean
+14 lignes `#print axioms` (wing_mem … count960_eq), toutes ⊆ [propext, Classical.choice, Quot.sound] ; bool_eq_iff : aucun axiome
+$ lake env lean Chesslib/Validation/ResidualProofs.lean
+16 lignes `#print axioms` (noncastle_to_orthodox … repetition960_iff_same_moves), toutes ⊆ [propext, Classical.choice, Quot.sound]
+$ lake env lean Chesslib/Validation/Chess960Closure.lean
+9 lignes `#print axioms` (backRankCodes_nodup … validRankSet_card), toutes = [propext, Classical.choice, Quot.sound]
+$ lake env lean Chesslib/Validation/DeadPositionProofs.lean
+14 lignes `#print axioms` (bishopsOn_dead … possible_with_dead_reply), toutes = [propext, Classical.choice, Quot.sound]
+$ lake env lean Chesslib/Validation/WallProofs.lean
+13 lignes `#print axioms` (wall_closed … orthodox_castle_iff_960), toutes ⊆ [propext, Classical.choice, Quot.sound]
+$ lake env lean Chesslib/Validation/NormativeClosure.lean
+'Chesslib.M00.NormativeClosure.opposite_moves' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.NormativeClosure.opposite_moves960' depends on axioms: [propext, Quot.sound]
+$ lake env lean Chesslib/Validation/HistoricalContinuations.lean
+(aucune sortie)
+$ lake env lean Chesslib/Mechanics.lean
+(aucune sortie)
+$ lake env lean Chesslib/MechanicsQualified.lean
+(aucune sortie)
+$ lake env lean Chesslib.lean
+(aucune sortie)
+
+# Tentative refusée par Lean Guard (non exécutée)
+$ lake env lean A.lean && lake env lean B.lean
+LEAN GUARD DENY: Invalid Lean source argument

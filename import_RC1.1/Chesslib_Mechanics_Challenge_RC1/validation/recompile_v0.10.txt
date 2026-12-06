@@ -1,0 +1,39 @@
+Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)
+=== FoundationsCandidate ===
+'Chesslib.M00.square_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.fromRaw_toRaw' depends on axioms: [propext]
+'Chesslib.M00.fromChessCoords_toChessCoords' depends on axioms: [propext]
+'Chesslib.M00.toRaw_injective' depends on axioms: [propext]
+'Chesslib.M00.put_same' depends on axioms: [propext]
+'Chesslib.M00.put_other' depends on axioms: [propext]
+'Chesslib.M00.nonvacuous_empty' does not depend on any axioms
+exit=0
+=== Article3Candidate ===
+'Chesslib.M00.Article3.rights_monotone' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_preserves_king_safety' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_requires_unique_kings' depends on axioms: [propext]
+exit=0
+=== ArticleOneTwoCandidate ===
+exit=0
+=== ArticleOneThreeAudit_v026 ===
+'Chesslib.M00.ArticleOneThreeV026.domain_step_is_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ArticleOneThreeV026.enemy_attack_controls' does not depend on any axioms
+exit=0
+=== Article5Candidate ===
+'Chesslib.M00.Article5.closed_reachable' depends on axioms: [propext]
+'Chesslib.M00.Article5.certificate_no_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_not_pat' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_possible_refl' depends on axioms: [propext]
+'Chesslib.M00.Article5.dead_excludes_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.no_vacuous_opponent_branch' depends on axioms: [propext]
+exit=0
+=== Article9Candidate ===
+'Chesslib.M00.Article9.mate_excludes_automatic_draw' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
+=== Chess960Candidate ===
+'Chesslib.M00.Chess960.repetition960_refl' depends on axioms: [propext]
+960
+960
+exit=0
+=== Mechanics ===
+exit=0

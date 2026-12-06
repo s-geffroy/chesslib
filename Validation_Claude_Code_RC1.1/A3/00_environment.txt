@@ -1,0 +1,9 @@
+## Environnement A3 (2026-12-04T16:16:12Z)
+Linux aarch64
+Python 3.12.3
+python-chess 1.11.2 /usr/local/lib/python3.12/dist-packages/chess/__init__.py
+installeur : uv
+RECORD python-chess 1.11.2 : 16 OK, 0 différents, 1 sans empreinte (RECORD lui-même)
+archive verrouillée python-chess-1.11.2.zip (sha256 14c6df7b…) : NON DISPONIBLE ici, provenance non comparée
+Lean (version 4.35.0, aarch64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)

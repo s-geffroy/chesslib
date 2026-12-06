@@ -1,0 +1,124 @@
+{
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "architecture": "x86_64",
+  "python": "3.13.5",
+  "lean": "4.15.0",
+  "lean_commit": "11651562caae",
+  "lake": "5.0.0-1165156",
+  "chesslean": "4f0c2887128b6c669509df8647fd8c98012e28af",
+  "python_chess": "1.11.2",
+  "packages": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "rev": "9837ca9d65d9de6fad1ef4381750ca688774e608"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "2c57364ef83406ea86d0f78ce3e342079a2fece5"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "003ff459cdd85de551f4dcf95cdfeefe10f20531"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "9a0b533c2fbd6195df067630be18e11e4349051c"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "2b000e02d50394af68cfb4770a291113d94801b5"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "2689851f387bb2cef351e6825fe94a56a304ca13"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "f0c584bcb14c5adfb53079781eeea75b26ebbd32"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "e8dc5fc16c625fc4fe08f42d625523275ddbbb4b"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "0c8ea32a15a4f74143e4e1e107ba2c412adb90fd"
+    }
+  ],
+  "archives": [
+    {
+      "filename": "Chess.lean-main.zip",
+      "size": 26805,
+      "sha256": "751d29bbad266d095f17a51a959a51e78254c7c65a888f041f41b0f77d35715e"
+    },
+    {
+      "filename": "lean-4.15.0-linux.tar.zst",
+      "size": 264855734,
+      "sha256": "af71a2569a9f68337de2434829b3008cd8e32c436e9cb6bd8c84a2c2ba3585c9"
+    },
+    {
+      "filename": "mathlib4-4.15.0 (1).zip",
+      "size": 20471406,
+      "sha256": "3034beb892ff4f829ea56d7b1ad08e5677b63bae388fb4ab3f0bb1c0ba62e101"
+    },
+    {
+      "filename": "ProofWidgets4.tar.gz",
+      "size": 11279894,
+      "sha256": "e3e1fde7ec1212c01655dd0f122130ff2dcd7e661af21f84ac1bafaade9765aa"
+    },
+    {
+      "filename": "python-chess-1.11.2.zip",
+      "size": 6155591,
+      "sha256": "14c6df7bc23fb42acf7a3587bbb4af99db0bf295d0e8b56ac161a830bf3cd4d4"
+    },
+    {
+      "filename": "LeanSearchClient-003ff459cdd85de551f4dcf95cdfeefe10f20531.zip",
+      "size": 18831,
+      "sha256": "65cb97598353e20d5d4b85d1f03e4c58707fb1d759ebdea9b875f90bceaf5b33"
+    },
+    {
+      "filename": "ProofWidgets4-2b000e02d50394af68cfb4770a291113d94801b5.zip",
+      "size": 354653,
+      "sha256": "4c547fcfa281a634a409f38deee7917f3852647c601fb75a906dfb031bae832e"
+    },
+    {
+      "filename": "aesop-2689851f387bb2cef351e6825fe94a56a304ca13.zip",
+      "size": 289999,
+      "sha256": "617a1137f7542f95996149ec1984b5ac887f867b47c8ff0d1d8b3ce9f9a08b9d"
+    },
+    {
+      "filename": "batteries-e8dc5fc16c625fc4fe08f42d625523275ddbbb4b.zip",
+      "size": 394102,
+      "sha256": "428bd0f4e8f6aa971579479f8ff7d7a9f3d05a920eab257042dd3c31d72e032d"
+    },
+    {
+      "filename": "import-graph-9a0b533c2fbd6195df067630be18e11e4349051c.zip",
+      "size": 114237,
+      "sha256": "6b1a1de72893ddd7aaf443d515e7262e197039a87e16d00dc82156d19c706be7"
+    },
+    {
+      "filename": "lean4-cli-0c8ea32a15a4f74143e4e1e107ba2c412adb90fd.zip",
+      "size": 30285,
+      "sha256": "787e95e2bc683ca44ec317bc30bdc6158a9a59e7d20f87cfeb9ab51ad84bdd5f"
+    },
+    {
+      "filename": "plausible-2c57364ef83406ea86d0f78ce3e342079a2fece5.zip",
+      "size": 33766,
+      "sha256": "a16d2e2f99b2f63fc59b27e67d87e3bee81c0990f2bf9a4551d1a46a6d8e6bc9"
+    },
+    {
+      "filename": "quote4-f0c584bcb14c5adfb53079781eeea75b26ebbd32.zip",
+      "size": 40497,
+      "sha256": "b156c924edb9313c421fa2f5e5a94110452178faef566a82efd002b8f15ff70a"
+    }
+  ]
+}

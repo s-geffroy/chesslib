@@ -1,0 +1,10 @@
+{
+  "positions": 42,
+  "source_masks_compared": 2688,
+  "source_target_pairs": 172032,
+  "mismatching_positions": [],
+  "rank_count": 960,
+  "rank_unique": 960,
+  "rank_sets_equal": true,
+  "lean_exit": 0
+}

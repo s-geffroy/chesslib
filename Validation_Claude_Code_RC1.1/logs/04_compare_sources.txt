@@ -1,0 +1,115 @@
+$ lake env lean validation/CompareSources.lean
+PAIR Chesslib/Mechanics/FoundationsCandidate.lean removed=1 added=1
+  - import Chess.Basic
+PAIR Chesslib/Mechanics/Article3Candidate.lean removed=2 added=2
+  - import FoundationsCandidate
+  - import Chess.Basic
+PAIR Chesslib/Mechanics/ArticleOneTwoCandidate.lean removed=1 added=1
+  - import Article3Candidate
+PAIR Chesslib/Mechanics/ArticleOneThreeAudit_v026.lean removed=7 added=7
+  - import Article3Candidate
+  - import ArticleOneTwoCandidate
+  - rw [if_pos hp] at hh
+  - rw [if_pos hp] at hh
+  - rw [if_neg hnot] at hp
+  - rw [hg,Finset.card_insert_of_not_mem (by simp)]
+  - simp only [hs,available_not_own ht,if_false, Nat.add_zero,Option.some.injEq,PieceView.mk.injEq,true_and] at h
+PAIR Chesslib/Mechanics/Article5Candidate.lean removed=1 added=1
+  - import Article3Candidate
+PAIR Chesslib/Mechanics/Article9Candidate.lean removed=2 added=2
+  - import Article5Candidate
+  - import ArticleOneTwoCandidate
+PAIR Chesslib/Mechanics/Chess960Candidate.lean removed=8 added=8
+  - import Article9Candidate
+  - import ArticleOneThreeAudit_v026
+  - import ArticleOneTwoCandidate
+  - simp only [reduceCtorEq, if_false, Nat.add_zero] at h1 h2 h3 h4
+  - apply List.Perm.eq_of_sorted (le := (· < ·)) (fun a b _ _ hab hba => False.elim ((lt_asymm hab) hba)) hsorted
+  - rw [if_pos he]
+  - rw [if_pos ho]
+  - rw [if_pos hn12,hrem]
+PAIR Chesslib/Mechanics.lean removed=7 added=7
+  - import ArticleOneThreeAudit_v026
+  - import ArticleOneTwoCandidate
+  - import Chess960Candidate
+  - import Article5Candidate
+  - import FoundationsCandidate
+  - import Article3Candidate
+  - import Article9Candidate
+PAIR Chesslib/MechanicsQualified.lean removed=5 added=8
+  - import WallProofs
+  - import NormativeClosure
+  - import HistoricalContinuations
+  - import OracleHistoryCounter
+  - `import Mechanics` expose le noyau relationnel (géométrie, transitions,
+PAIR Chesslib/Vendor/Chess/Basic.lean removed=12 added=30
+  - (p.squares.get! c.row).get! c.col
+  - { p with squares := p.squares.set c.row ((p.squares.get! c.row).set c.col s) }
+  - let topBar := Array.mkArray (8 * 2) $ ← `(horizontal_border| ═)
+  - #print game_start
+  - #eval pos2
+  - #reduce pos2
+  - return String.mk result
+  - #eval (ChessMove.ofString "Qa6×d3").map ToString.toString
+  - #eval (ChessMove.ofString "e×f5")
+  - #reduce valid_moves game_start
+  - apply IsReachable.move game_start <| (ChessMove.ofString "e4").get!
+  - · decide
+PAIR Chesslib/Validation/OraclePrelude.lean removed=2 added=3
+  - import Mechanics
+  - def ranks : List String := Chesslib.M00.Chess960.enumeratedRanks.map (fun l => String.mk (l.map kindChar))
+PAIR Chesslib/Validation/OracleMoves.lean removed=6 added=7
+  - import OraclePrelude
+  - cases h : b t <;> simp [h]
+  - cases h : st.previousDouble <;> simp [h]
+  - def sqName (s : Square) : String := String.mk [Char.ofNat (97+s.2.val), Char.ofNat (56-s.1.val)]
+  - def boardName (b : Material) : String := String.mk (allSquares.map fun s =>
+  - def rightsName (i : Input) (m : Move) : String := String.mk (([Side.white,Side.black].flatMap fun c =>
+PAIR Chesslib/Validation/OracleMoveProofs.lean removed=3 added=3
+  - import OracleMoves
+  - · rw [if_pos h, if_pos h]; exact eq_comm
+  - · rw [if_neg h, if_neg h]; exact eq_comm
+PAIR Chesslib/Validation/OracleBridgeCandidate.lean removed=1 added=8
+  - import OracleMoves
+PAIR Chesslib/Validation/OracleHistoryCounter.lean removed=1 added=1
+  - import Article9Candidate
+PAIR Chesslib/Validation/TransitionProofs.lean removed=11 added=31
+  - import OracleMoves
+  - import OracleBridgeCandidate
+  - import OracleMoveProofs
+  - simp only [effect, hv, Bool.false_eq_true, if_false, Bool.and_eq_true, decide_eq_true_eq] at h
+  - simp [legalEffect,h,safeFinal]
+  - · rintro ⟨⟨hu,hn,hs⟩,rfl⟩
+  - exact ⟨rfl,hu,hn,hs⟩
+  - · rintro ⟨rfl,hu,hn,hs⟩
+  - exact ⟨⟨hu,hn,hs⟩,rfl⟩
+  - simp only [hb,hcol,if_true]
+  - simp only [hb,if_true]
+PAIR Chesslib/Validation/RepetitionProofs.lean removed=2 added=13
+  - import TransitionProofs
+  - simp [same960Bool, key960, Prod.mk.injEq, and_assoc]
+PAIR Chesslib/Validation/ResidualProofs.lean removed=7 added=8
+  - import RepetitionProofs
+  - · push_neg at hn
+  - intro a b ha hb hn
+  - intro x hx hy
+  - split at hm <;> split at hm <;> simp at hm <;> (first | subst m | skip) <;> (first | (rcases hm with rfl|rfl|r
+  - · intro m hm hc
+  - rcases hc with rfl|rfl <;> exact hn
+PAIR Chesslib/Validation/Chess960Closure.lean removed=1 added=1
+  - import ResidualProofs
+PAIR Chesslib/Validation/DeadPositionProofs.lean removed=4 added=5
+  - import Chess960Closure
+  - split <;> simp_all <;> omega
+  - split <;> simp_all <;> omega
+  - exact ⟨hg.1,hq,Or.inl ht,by simpa [Control,hg] using hq⟩
+PAIR Chesslib/Validation/WallProofs.lean removed=4 added=4
+  - import DeadPositionProofs
+  - rw [if_pos hi.1] at hg
+  - · cases c <;> simp [u,wallPawn,other,Side.other] <;> dsimp [u] at heu <;> simp [heu] <;> decide
+  - · push_neg at hn
+PAIR Chesslib/Validation/NormativeClosure.lean removed=1 added=1
+  - import ResidualProofs
+PAIR Chesslib/Validation/HistoricalContinuations.lean removed=1 added=1
+  - import NormativeClosure
+TOTAL removed_original_lines=90

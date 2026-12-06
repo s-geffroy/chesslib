@@ -1,0 +1,45 @@
+Chesslib.M00.Article3.LegalStep (st : Chesslib.M00.Article3.State) (m : Chesslib.M00.Article3.Move)
+  (next : Chesslib.M00.Article3.State) : Prop
+Chesslib.M00.Chess960.LegalStep960 (p : Chesslib.M00.Chess960.Position) (m : Chesslib.M00.Article3.Move)
+  (q : Chesslib.M00.Chess960.Position) : Prop
+Chesslib.M00.TransitionProofs.enumerate_orthodox (i : Chesslib.M00.OracleMoves.Input) (hv : i.variant = false)
+  (m : Chesslib.M00.Article3.Move) :
+  m ∈ Chesslib.M00.TransitionProofs.legalMoves i ↔ Chesslib.M00.Article3.LegalMove i.state m
+Chesslib.M00.TransitionProofs.enumerate_960 (i : Chesslib.M00.OracleMoves.Input) (hv : i.variant = true)
+  (m : Chesslib.M00.Article3.Move) :
+  m ∈ Chesslib.M00.TransitionProofs.legalMoves i ↔
+    Chesslib.M00.Chess960.LegalMove960 (Chesslib.M00.TransitionProofs.position960 i) m
+Chesslib.M00.ResidualProofs.legalMoves_nodup (i : Chesslib.M00.OracleMoves.Input) :
+  (Chesslib.M00.TransitionProofs.legalMoves i).Nodup
+Chesslib.M00.ResidualProofs.validRankSet_card : Chesslib.M00.ResidualProofs.validRankSet.card = 960
+Chesslib.M00.ResidualProofs.fromStart960_localDomain {p : Chesslib.M00.Chess960.Position}
+  (h : Chesslib.M00.Chess960.ReachableFromStart960 p) : Chesslib.M00.Chess960.LocalDomain960 p
+Chesslib.M00.OracleHistoryCounter.quietBool_eq (s : Chesslib.M00.Article3.State) (m : Chesslib.M00.Article3.Move)
+  (n : ℕ) : Chesslib.M00.OracleHistoryCounter.quietBool s m n = Chesslib.M00.Article9.nextQuiet s m n
+Chesslib.M00.RepetitionProofs.countOrthodox_eq (past : List Chesslib.M00.OracleMoves.Input)
+  (i : Chesslib.M00.OracleMoves.Input) (hi : i.variant = false) (hp : ∀ j ∈ past, j.variant = false) :
+  Chesslib.M00.RepetitionProofs.countOrthodox past i =
+    Chesslib.M00.Article9.occurrences (List.map Chesslib.M00.OracleMoves.Input.state past) i.state
+Chesslib.M00.RepetitionProofs.count960_eq (past : List Chesslib.M00.OracleMoves.Input)
+  (i : Chesslib.M00.OracleMoves.Input) (hi : i.variant = true) (hp : ∀ j ∈ past, j.variant = true) :
+  Chesslib.M00.RepetitionProofs.count960 past i =
+    Chesslib.M00.Chess960.occurrences960 (List.map Chesslib.M00.TransitionProofs.position960 past)
+      (Chesslib.M00.TransitionProofs.position960 i)
+Chesslib.M00.DeadProofs.bishopsOn_dead {s : Chesslib.M00.Article3.State} {z : ℕ}
+  (hb : Chesslib.M00.DeadProofs.BishopsOn s.board z)
+  (hs : Chesslib.M00.Article3.Safe s.board (Chesslib.M00.Article3.other s.turn)) : Chesslib.M00.Article5.DeadPosition s
+Chesslib.M00.DeadProofs.loneKnight_dead {s : Chesslib.M00.Article3.State}
+  (hb : Chesslib.M00.DeadProofs.LoneKnight s.board)
+  (hs : Chesslib.M00.Article3.Safe s.board (Chesslib.M00.Article3.other s.turn)) : Chesslib.M00.Article5.DeadPosition s
+Chesslib.M00.WallProofs.wall_dead {s : Chesslib.M00.Article3.State} (h : Chesslib.M00.WallProofs.WallState s) :
+  Chesslib.M00.Article5.DeadPosition s
+Chesslib.M00.WallProofs.wall960_dead {p : Chesslib.M00.Chess960.Position}
+  (hp : Chesslib.M00.WallProofs.WallState p.state) : Chesslib.M00.Chess960.DeadPosition960 p
+Chesslib.M00.CastleAudit.orthodox_castle_iff_960 (s : Chesslib.M00.Article3.State) (w : Chesslib.M00.Article3.Wing) :
+  Chesslib.M00.Article3.LegalMove s (Chesslib.M00.Article3.Move.castle w) ↔
+    Chesslib.M00.Chess960.LegalMove960 { state := s, origin := fun x => Chesslib.M00.CastleAudit.orthodoxOrigin }
+      (Chesslib.M00.Article3.Move.castle w)
+'Chesslib.M00.ResidualProofs.validRankSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.TransitionProofs.enumerate_orthodox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.TransitionProofs.enumerate_960' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.WallProofs.wall_dead' depends on axioms: [propext, Classical.choice, Quot.sound]

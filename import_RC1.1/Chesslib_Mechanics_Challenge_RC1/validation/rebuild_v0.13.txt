@@ -1,0 +1,1001 @@
+=== mech13-build.log ===
+Graphe : 553 modules ; cache local valide : 0
+Aesop.Check: exit=0, 0.30s, 1/553
+Aesop.ElabM: exit=0, 0.45s, 2/553
+Aesop.Exception: exit=0, 0.47s, 3/553
+Aesop.Nanos: exit=0, 0.17s, 4/553
+Aesop.Frontend.Basic: exit=0, 0.41s, 5/553
+Aesop.Index.DiscrTreeConfig: exit=0, 0.38s, 6/553
+Aesop.Percent: exit=0, 0.17s, 7/553
+Aesop.Constants: exit=0, 0.11s, 8/553
+Aesop.Rule.Name: exit=0, 0.33s, 9/553
+Aesop.RuleSet.Name: exit=0, 0.38s, 10/553
+Aesop.Options.Public: exit=0, 0.76s, 11/553
+Aesop.Options.Internal: exit=0, 0.39s, 12/553
+Aesop.RuleTac.ElabRuleTerm: exit=0, 0.67s, 13/553
+Aesop.RuleSet.Filter: exit=0, 0.48s, 14/553
+Aesop.Options: exit=0, 0.36s, 15/553
+Aesop.Script.GoalWithMVars: exit=0, 0.40s, 16/553
+Aesop.RuleTac.FVarIdSubst: exit=0, 0.53s, 17/553
+Aesop.Script.Tactic: exit=0, 0.33s, 18/553
+Aesop.Script.OptimizeSyntax: exit=0, 0.64s, 19/553
+Aesop.Search.Expansion.Simp: exit=0, 0.43s, 20/553
+Batteries.CodeAction.Attr: exit=0, 0.49s, 21/553
+Aesop.Util.UnionFind: exit=0, 0.72s, 22/553
+Aesop.Util.Tactic.Unfold: exit=0, 1.02s, 23/553
+Batteries.Control.ForInStep.Basic: exit=0, 0.11s, 24/553
+Batteries.Data.Array.Init.Lemmas: exit=0, 0.08s, 25/553
+Batteries.Data.List.Init.Lemmas: exit=0, 0.08s, 26/553
+Batteries.Control.ForInStep.Lemmas: exit=0, 0.16s, 27/553
+Batteries.CodeAction.Basic: exit=0, 0.52s, 28/553
+Batteries.Data.Nat.Basic: exit=0, 0.21s, 29/553
+Batteries.Data.String.Basic: exit=0, 0.16s, 30/553
+Batteries.Lean.Except: exit=0, 0.18s, 31/553
+Batteries.CodeAction.Deprecated: exit=0, 0.61s, 32/553
+Batteries.Lean.HashSet: exit=0, 0.20s, 33/553
+Batteries.Lean.Expr: exit=0, 0.32s, 34/553
+Batteries.Lean.Meta.Expr: exit=0, 0.10s, 35/553
+Batteries.Lean.Meta.Basic: exit=0, 0.30s, 36/553
+Batteries.Data.MLList.Basic: exit=0, 1.18s, 37/553
+Batteries.Lean.Meta.Inaccessible: exit=0, 0.26s, 38/553
+Batteries.Lean.Meta.InstantiateMVars: exit=0, 0.19s, 39/553
+Batteries.Lean.Meta.UnusedNames: exit=0, 0.27s, 40/553
+Aesop.Script.TacticState: exit=0, 0.67s, 41/553
+Batteries.Lean.MonadBacktrack: exit=0, 0.12s, 42/553
+Batteries.Lean.Meta.SavedState: exit=0, 0.19s, 43/553
+Batteries.Lean.NameMapAttribute: exit=0, 0.23s, 44/553
+Batteries.Lean.PersistentHashMap: exit=0, 0.19s, 45/553
+Batteries.Lean.Position: exit=0, 0.14s, 46/553
+Batteries.Lean.PersistentHashSet: exit=0, 0.40s, 47/553
+Batteries.Lean.Syntax: exit=0, 0.13s, 48/553
+Batteries.Lean.TagAttribute: exit=0, 0.17s, 49/553
+Batteries.Lean.AttributeExtra: exit=0, 0.27s, 50/553
+Aesop.Util.EqualUpToIds: exit=0, 2.62s, 51/553
+Batteries.Linter.UnnecessarySeqFocus: exit=0, 0.83s, 52/553
+Batteries.CodeAction.Misc: exit=0, 2.09s, 53/553
+Batteries.Tactic.Congr: exit=0, 0.61s, 54/553
+Batteries.Tactic.Exact: exit=0, 0.15s, 55/553
+Batteries.CodeAction: exit=0, 0.20s, 56/553
+Batteries.Tactic.Alias: exit=0, 1.25s, 57/553
+Batteries.Tactic.Lint.Basic: exit=0, 0.48s, 58/553
+Batteries.Tactic.Init: exit=0, 0.61s, 59/553
+Batteries.Data.Array.Basic: exit=0, 0.38s, 60/553
+Batteries.Logic: exit=0, 0.31s, 61/553
+Batteries.Data.Array.Merge: exit=0, 1.09s, 62/553
+Aesop.Util.UnorderedArraySet: exit=0, 0.40s, 63/553
+Batteries.Tactic.Lint.Misc: exit=0, 1.27s, 64/553
+Batteries.Control.Nondet.Basic: exit=0, 0.70s, 65/553
+Batteries.Lean.Meta.DiscrTree: exit=0, 0.33s, 66/553
+Batteries.Data.List.Basic: exit=0, 3.10s, 67/553
+Batteries.Tactic.Lint.TypeClass: exit=0, 0.34s, 68/553
+Aesop.Util.Basic: exit=0, 2.06s, 69/553
+{"total": 553, "compiled_or_cached": 69, "failed": [], "pending": 484}
+=== mech13-build2.log ===
+Graphe : 553 modules ; cache local valide : 69
+Aesop.Script.CtorNames: exit=0, 0.98s, 70/553
+Aesop.RuleTac.Forward.Basic: exit=0, 0.99s, 71/553
+Aesop.Script.Util: exit=0, 0.45s, 72/553
+Aesop.RuleTac.GoalDiff: exit=0, 1.81s, 73/553
+Aesop.Tracing: exit=0, 1.27s, 74/553
+Batteries.Tactic.OpenPrivate: exit=0, 0.86s, 75/553
+Aesop.Stats.Basic: exit=0, 0.87s, 76/553
+Aesop.Stats.Extension: exit=0, 0.45s, 77/553
+Aesop.RulePattern: exit=0, 2.06s, 78/553
+Aesop.Index.Basic: exit=0, 0.50s, 79/553
+Aesop.Stats.Report: exit=0, 0.84s, 80/553
+Batteries.Data.List.Lemmas: exit=0, 3.55s, 81/553
+Batteries.Data.List.Count: exit=0, 0.29s, 82/553
+Aesop.Util.Tactic: exit=0, 0.46s, 83/553
+Aesop.Util.Tactic.Ext: exit=0, 0.72s, 84/553
+Batteries.Data.List.Pairwise: exit=0, 0.50s, 85/553
+Batteries.Tactic.PermuteGoals: exit=0, 0.50s, 86/553
+Aesop.Script.Step: exit=0, 1.08s, 87/553
+Batteries.Tactic.Lint.Frontend: exit=0, 1.93s, 88/553
+Batteries.Data.List.Perm: exit=0, 1.48s, 89/553
+Aesop.Script.ScriptM: exit=0, 0.50s, 90/553
+Aesop.Script.SScript: exit=0, 0.58s, 91/553
+Aesop.RuleTac.Basic: exit=0, 0.74s, 92/553
+Aesop.Script.UScript: exit=0, 0.57s, 93/553
+Aesop.Rule.Basic: exit=0, 0.51s, 94/553
+Aesop.RuleTac.Tactic: exit=0, 0.81s, 95/553
+Aesop.Rule: exit=0, 0.58s, 96/553
+Aesop.Index: exit=0, 1.43s, 97/553
+Aesop.RuleSet.Member: exit=0, 0.52s, 98/553
+Aesop.Script.Check: exit=0, 0.60s, 99/553
+Aesop.Script.SpecificTactics: exit=0, 2.74s, 100/553
+Aesop.Builder.Basic: exit=0, 0.59s, 101/553
+Aesop.RuleTac.Apply: exit=0, 0.71s, 102/553
+Aesop.Builder.Apply: exit=0, 0.49s, 103/553
+Aesop.Builder.Constructors: exit=0, 0.47s, 104/553
+Aesop.Builder.NormSimp: exit=0, 0.69s, 105/553
+Aesop.Builder.Forward: exit=0, 1.17s, 106/553
+Aesop.RuleSet: exit=0, 2.58s, 107/553
+{"total": 553, "compiled_or_cached": 107, "failed": [], "pending": 446}
+=== mech13-build3.log ===
+Graphe : 553 modules ; cache local valide : 107
+Aesop.Builder.Unfold: exit=0, 0.54s, 108/553
+Aesop.Frontend.Extension.Init: exit=0, 0.59s, 109/553
+Aesop.Builder.Tactic: exit=0, 0.83s, 110/553
+Aesop.RuleTac.Cases: exit=0, 0.94s, 111/553
+Aesop.Frontend.Extension: exit=0, 0.90s, 112/553
+Aesop.Builder.Default: exit=0, 0.75s, 113/553
+Aesop.RuleTac.Preprocess: exit=0, 0.39s, 114/553
+Aesop.Builder.Cases: exit=0, 0.51s, 115/553
+Aesop.RuleTac.Forward: exit=0, 1.34s, 116/553
+Aesop.Script.UScriptToSScript: exit=0, 1.11s, 117/553
+Aesop.RuleTac: exit=0, 0.36s, 118/553
+Aesop.Script.StructureStatic: exit=0, 0.74s, 119/553
+Aesop.Search.Expansion.Basic: exit=0, 0.44s, 120/553
+Aesop.Script.StructureDynamic: exit=0, 1.49s, 121/553
+Aesop.Frontend.RuleExpr: exit=0, 2.80s, 122/553
+Aesop.Script.Main: exit=0, 0.83s, 123/553
+Aesop.Frontend.Attribute: exit=0, 0.81s, 124/553
+Aesop.Tree.UnsafeQueue: exit=0, 0.52s, 125/553
+Aesop.Saturate: exit=0, 1.80s, 126/553
+Aesop.BuiltinRules.ApplyHyps: exit=0, 0.66s, 127/553
+Aesop.BuiltinRules.Assumption: exit=0, 0.61s, 128/553
+Aesop.BuiltinRules.Ext: exit=0, 0.54s, 129/553
+Aesop.BuiltinRules.Intros: exit=0, 0.47s, 130/553
+Aesop.BuiltinRules.DestructProducts: exit=0, 0.86s, 131/553
+Aesop.BuiltinRules.Rfl: exit=0, 0.55s, 132/553
+Aesop.BuiltinRules.Split: exit=0, 0.50s, 133/553
+Aesop.BuiltinRules.Subst: exit=0, 0.82s, 134/553
+Aesop.BuiltinRules: exit=0, 0.41s, 135/553
+Aesop.Frontend.Saturate: exit=0, 1.01s, 136/553
+Batteries.Tactic.SeqFocus: exit=0, 0.43s, 137/553
+Aesop.Tree.Data: exit=0, 1.69s, 138/553
+Batteries.Classes.Order: exit=0, 0.82s, 139/553
+Aesop.Search.Queue.Class: exit=0, 0.47s, 140/553
+Aesop.Tree.RunMetaM: exit=0, 0.62s, 141/553
+Aesop.Tree.Traversal: exit=0, 0.63s, 142/553
+Aesop.Tree.State: exit=0, 0.84s, 143/553
+Batteries.Tactic.Trans: exit=0, 2.80s, 144/553
+Aesop.Tree.Tracing: exit=0, 1.23s, 145/553
+Aesop.Tree.TreeM: exit=0, 0.70s, 146/553
+Aesop.Search.SearchM: exit=0, 1.17s, 147/553
+Batteries.Data.RBMap.Basic: exit=0, 2.99s, 148/553
+Batteries.Data.BinomialHeap.Basic: exit=0, 4.35s, 149/553
+{"total": 553, "compiled_or_cached": 149, "failed": [], "pending": 404}
+=== mech13-build4.log ===
+Graphe : 553 modules ; cache local valide : 149
+Aesop.Search.RuleSelection: exit=0, 0.76s, 150/553
+Aesop.Tree.Check: exit=0, 2.15s, 151/553
+Aesop.Tree.AddRapp: exit=0, 2.19s, 152/553
+Aesop.Search.Expansion.Norm: exit=0, 2.47s, 153/553
+Aesop.Tree.ExtractProof: exit=0, 1.22s, 154/553
+Aesop.Tree.Free: exit=0, 0.44s, 155/553
+Aesop.Tree.ExtractScript: exit=0, 1.63s, 156/553
+Aesop.Tree: exit=0, 0.52s, 157/553
+Aesop.Search.Queue: exit=0, 0.69s, 158/553
+Batteries.Tactic.Unreachable: exit=0, 0.20s, 159/553
+Batteries.Linter.UnreachableTactic: exit=0, 0.67s, 160/553
+Aesop.Search.Expansion: exit=0, 3.73s, 161/553
+Aesop.Frontend.Command: exit=0, 1.27s, 162/553
+Aesop.Search.ExpandSafePrefix: exit=0, 1.04s, 163/553
+Aesop.Frontend.Tactic: exit=0, 1.34s, 164/553
+Batteries.Linter: exit=0, 0.17s, 165/553
+Batteries.Tactic.Where: exit=0, 0.48s, 166/553
+Batteries.Util.Cache: exit=0, 0.51s, 167/553
+Batteries.Data.RBMap.WF: exit=0, 6.10s, 168/553
+Batteries.Util.ExtendedBinder: exit=0, 0.58s, 169/553
+Batteries.Util.LibraryNote: exit=0, 0.20s, 170/553
+Batteries.Data.RBMap.Alter: exit=0, 1.93s, 171/553
+Batteries.Tactic.Lint.Simp: exit=0, 1.10s, 172/553
+Batteries.Tactic.HelpCmd: exit=0, 4.11s, 173/553
+Aesop.Search.Main: exit=0, 7.26s, 174/553
+{"total": 553, "compiled_or_cached": 174, "failed": [], "pending": 379}
+=== mech13-build5.log ===
+Graphe : 553 modules ; cache local valide : 174
+Batteries.Tactic.Lint: exit=0, 0.29s, 175/553
+Batteries.Util.ProofWanted: exit=0, 0.42s, 176/553
+Batteries.WF: exit=0, 0.30s, 177/553
+Batteries.Tactic.Basic: exit=0, 0.20s, 178/553
+Aesop.Main: exit=0, 1.57s, 179/553
+ImportGraph.RequiredModules: exit=0, 1.04s, 180/553
+Aesop: exit=0, 0.39s, 181/553
+LeanSearchClient.Basic: exit=0, 0.16s, 182/553
+ImportGraph.Imports: exit=0, 1.02s, 183/553
+LeanSearchClient.Syntax: exit=0, 1.28s, 184/553
+Mathlib.Tactic.Linter.Header: exit=0, 1.47s, 185/553
+Mathlib.Tactic.DeclarationNames: exit=0, 0.39s, 186/553
+LeanSearchClient.LoogleSyntax: exit=0, 1.41s, 187/553
+Mathlib.Tactic.Linter.DocPrime: exit=0, 0.38s, 188/553
+LeanSearchClient: exit=0, 0.22s, 189/553
+Mathlib.Tactic.Linter.GlobalAttributeIn: exit=0, 0.42s, 190/553
+Mathlib.Tactic.Linter.HashCommandLinter: exit=0, 0.40s, 191/553
+Mathlib.Tactic.Linter.Lint: exit=0, 0.48s, 192/553
+Mathlib.Tactic.Linter.Multigoal: exit=0, 0.65s, 193/553
+Mathlib.Tactic.Linter.OldObtain: exit=0, 0.31s, 194/553
+Mathlib.Tactic.Linter.RefineLinter: exit=0, 0.33s, 195/553
+Mathlib.Tactic.Linter.UnusedTactic: exit=0, 0.86s, 196/553
+Plausible.Attr: exit=0, 0.11s, 197/553
+Mathlib.Tactic.Linter.Style: exit=0, 1.29s, 198/553
+Mathlib.Init: exit=0, 0.20s, 199/553
+Plausible.Random: exit=0, 0.54s, 200/553
+Mathlib.Control.Combinators: exit=0, 0.27s, 201/553
+Mathlib.Data.Int.DivMod: exit=0, 0.21s, 202/553
+Mathlib.Data.Array.Defs: exit=0, 0.27s, 203/553
+Mathlib.Data.List.Monad: exit=0, 0.22s, 204/553
+Mathlib.Data.Int.Notation: exit=0, 0.30s, 205/553
+Mathlib.Data.Nat.Notation: exit=0, 0.26s, 206/553
+Mathlib.Data.Nat.BinaryRec: exit=0, 0.58s, 207/553
+Chess.Basic: exit=0, 8.49s, 208/553
+def game_start : Position :=
+
+    ╔════════════════╗
+    ║♜]♞]♝]♛]♚]♝]♞]♜]║
+    ║♟]♟]♟]♟]♟]♟]♟]♟]║
+    ║▓▓░░▓▓░░▓▓░░▓▓░░║
+    ║░░▓▓░░▓▓░░▓▓░░▓▓║
+    ║▓▓░░▓▓░░▓▓░░▓▓░░║
+    ║░░▓▓░░▓▓░░▓▓░░▓▓║
+    ║♙]♙]♙]♙]♙]♙]♙]♙]║
+    ║♖]♘]♗]♕]♔}♗]♘]♖]║
+    ╚════════════════╝
+{ squares := [[some (Piece.rook, Side.black),
+               some (Piece.knight, Side.black),
+               some (Piece.bishop, Side.black),
+               some (Piece.queen, Side.black),
+               some (Piece.king, Side.black),
+               some (Piece.bishop, Side.black),
+               some (Piece.knight, Side.black),
+               some (Piece.rook, Side.black)],
+              [some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black),
+               some (Piece.pawn, Side.black)],
+              [none, none, none, none, none, none, none, none],
+              [none, none, none, none, none, none, none, none],
+              [none, none, none, none, some (Piece.pawn, Side.white), none, none, none],
+              [none, none, none, none, none, none, none, none],
+              [some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white),
+               none,
+               some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white),
+               some (Piece.pawn, Side.white)],
+              [some (Piece.rook, Side.white),
+               some (Piece.knight, Side.white),
+               some (Piece.bishop, Side.white),
+               some (Piece.queen, Side.white),
+               some (Piece.king, Side.white),
+               some (Piece.bishop, Side.white),
+               some (Piece.knight, Side.white),
+               some (Piece.rook, Side.white)]],
+  turn := Side.black,
+  en_passant := some { row := 5, col := 4 } }
+
+    ╔════════════════╗
+    ║♜]♞]♝]♛]♚}♝]♞]♜]║
+    ║♟]♟]♟]♟]♟]♟]♟]♟]║
+    ║▓▓░░▓▓░░▓▓░░▓▓░░║
+    ║░░▓▓░░▓▓░░▓▓░░▓▓║
+    ║▓▓░░▓▓░░♙]░░▓▓░░║
+    ║░░▓▓░░▓▓▒▒▓▓░░▓▓║
+    ║♙]♙]♙]♙]▓▓♙]♙]♙]║
+    ║♖]♘]♗]♕]♔]♗]♘]♖]║
+    ╚════════════════╝
+some "Qa6×d3"
+some (ChessMove.Ordinary
+  { piece := Piece.pawn,
+    dst := { row := 3, col := 5 },
+    capture := true,
+    promote := none,
+    disambiguate_col := some 4,
+    disambiguate_row := none })
+[(ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 0 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║♙]▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 0 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║♙]░░▓▓░░▓▓░░▓▓░░║
+        ║▒▒▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 1 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░♙]░░▓▓░░▓▓░░▓▓║
+        ║♙]░░♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 1 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓♙]▓▓░░▓▓░░▓▓░░║
+        ║░░▒▒░░▓▓░░▓▓░░▓▓║
+        ║♙]░░♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 2 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓♙]▓▓░░▓▓░░▓▓║
+        ║♙]♙]▓▓♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 2 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░♙]░░▓▓░░▓▓░░║
+        ║░░▓▓▒▒▓▓░░▓▓░░▓▓║
+        ║♙]♙]▓▓♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 3 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░♙]░░▓▓░░▓▓║
+        ║♙]♙]♙]░░♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 3 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓♙]▓▓░░▓▓░░║
+        ║░░▓▓░░▒▒░░▓▓░░▓▓║
+        ║♙]♙]♙]░░♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 4 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓♙]▓▓░░▓▓║
+        ║♙]♙]♙]♙]▓▓♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 4 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░♙]░░▓▓░░║
+        ║░░▓▓░░▓▓▒▒▓▓░░▓▓║
+        ║♙]♙]♙]♙]▓▓♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 5 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░♙]░░▓▓║
+        ║♙]♙]♙]♙]♙]░░♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 5 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓♙]▓▓░░║
+        ║░░▓▓░░▓▓░░▒▒░░▓▓║
+        ║♙]♙]♙]♙]♙]░░♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 6 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓♙]▓▓║
+        ║♙]♙]♙]♙]♙]♙]▓▓♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 6 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░♙]░░║
+        ║░░▓▓░░▓▓░░▓▓▒▒▓▓║
+        ║♙]♙]♙]♙]♙]♙]▓▓♙]║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 5, col := 7 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░♙]║
+        ║♙]♙]♙]♙]♙]♙]♙]░░║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.pawn, dst := { row := 4, col := 7 }, capture := false, promote := none, disambiguate_col := none,
+        disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓♙]║
+        ║░░▓▓░░▓▓░░▓▓░░▒▒║
+        ║♙]♙]♙]♙]♙]♙]♙]░░║
+        ║♖]♘]♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.knight, dst := { row := 5, col := 0 }, capture := false, promote := none,
+        disambiguate_col := none, disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║♘]▓▓░░▓▓░░▓▓░░▓▓║
+        ║♙]♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]▓▓♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.knight, dst := { row := 5, col := 2 }, capture := false, promote := none,
+        disambiguate_col := none, disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓♘]▓▓░░▓▓░░▓▓║
+        ║♙]♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]▓▓♗]♕]♔]♗]♘]♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.knight, dst := { row := 5, col := 5 }, capture := false, promote := none,
+        disambiguate_col := none, disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░♘]░░▓▓║
+        ║♙]♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]░░♖]║
+        ╚════════════════╝
+        ),
+  (ChessMove.Ordinary
+      { piece := Piece.knight, dst := { row := 5, col := 7 }, capture := false, promote := none,
+        disambiguate_col := none, disambiguate_row := none },
+        ╔════════════════╗
+        ║♜]♞]♝]♛]♚}♝]♞]♜]║
+        ║♟]♟]♟]♟]♟]♟]♟]♟]║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░▓▓║
+        ║▓▓░░▓▓░░▓▓░░▓▓░░║
+        ║░░▓▓░░▓▓░░▓▓░░♘]║
+        ║♙]♙]♙]♙]♙]♙]♙]♙]║
+        ║♖]♘]♗]♕]♔]♗]░░♖]║
+        ╚════════════════╝
+        )]
+
+Mathlib.Data.String.Defs: exit=0, 0.23s, 209/553
+Mathlib.Lean.Elab.Term: exit=0, 0.20s, 210/553
+Mathlib.Lean.EnvExtension: exit=0, 0.19s, 211/553
+Mathlib.Data.Set.Defs: exit=0, 1.05s, 212/553
+Mathlib.Lean.Meta: exit=0, 0.55s, 213/553
+Mathlib.Lean.Meta.Basic: exit=0, 0.40s, 214/553
+Mathlib.Lean.Elab.Tactic.Basic: exit=0, 0.76s, 215/553
+Mathlib.Lean.Expr.Basic: exit=0, 1.47s, 216/553
+Mathlib.Lean.Meta.Simp: exit=0, 0.80s, 217/553
+Mathlib.Lean.PrettyPrinter.Delaborator: exit=0, 0.23s, 218/553
+Mathlib.Lean.Name: exit=0, 0.37s, 219/553
+Mathlib.Logic.OpClass: exit=0, 0.23s, 220/553
+Mathlib.Tactic.AdaptationNote: exit=0, 0.37s, 221/553
+Mathlib.Tactic.ApplyWith: exit=0, 0.28s, 222/553
+Mathlib.Tactic.ApplyAt: exit=0, 0.44s, 223/553
+Mathlib.Tactic.CC.Lemmas: exit=0, 0.28s, 224/553
+Mathlib.Tactic.Attr.Register: exit=0, 0.42s, 225/553
+Mathlib.Tactic.Attr.Core: exit=0, 0.23s, 226/553
+Mathlib.Tactic.CasesM: exit=0, 0.78s, 227/553
+Mathlib.Tactic.Cases: exit=0, 1.27s, 228/553
+{"total": 553, "compiled_or_cached": 228, "failed": [], "pending": 325}
+=== mech13-build6.log ===
+Graphe : 553 modules ; cache local valide : 228
+Mathlib.Tactic.ClearExclamation: exit=0, 0.29s, 229/553
+Mathlib.Tactic.ClearExcept: exit=0, 0.36s, 230/553
+Mathlib.Tactic.Check: exit=0, 0.45s, 231/553
+Mathlib.Tactic.Clear_: exit=0, 0.40s, 232/553
+Mathlib.Tactic.Constructor: exit=0, 0.31s, 233/553
+Mathlib.Tactic.Coe: exit=0, 0.54s, 234/553
+Mathlib.Tactic.Eqns: exit=0, 0.29s, 235/553
+Mathlib.Tactic.ExistsI: exit=0, 0.22s, 236/553
+Mathlib.Tactic.Conv: exit=0, 1.06s, 237/553
+Mathlib.Tactic.ExtendDoc: exit=0, 0.35s, 238/553
+Mathlib.Tactic.Core: exit=0, 1.02s, 239/553
+Mathlib.Tactic.ApplyCongr: exit=0, 0.44s, 240/553
+Mathlib.Tactic.ExtractGoal: exit=0, 0.52s, 241/553
+Mathlib.Tactic.FailIfNoProgress: exit=0, 0.72s, 242/553
+Mathlib.Tactic.Finiteness.Attr: exit=0, 0.45s, 243/553
+Mathlib.Tactic.Find: exit=0, 0.63s, 244/553
+Mathlib.Tactic.GCongr.ForwardAttr: exit=0, 0.34s, 245/553
+Mathlib.Tactic.GuardGoalNums: exit=0, 0.23s, 246/553
+Mathlib.Tactic.GuardHypNums: exit=0, 0.27s, 247/553
+Mathlib.Tactic.HigherOrder: exit=0, 0.73s, 248/553
+Mathlib.Tactic.Hint: exit=0, 0.67s, 249/553
+Mathlib.Tactic.Lemma: exit=0, 0.22s, 250/553
+Mathlib.Tactic.InferParam: exit=0, 0.37s, 251/553
+Mathlib.Tactic.DeprecateTo: exit=0, 1.19s, 252/553
+Mathlib.Tactic.Linter.HaveLetLinter: exit=0, 0.58s, 253/553
+Mathlib.Tactic.Linter.PPRoundtrip: exit=0, 0.43s, 254/553
+Mathlib.Tactic.GeneralizeProofs: exit=0, 4.08s, 255/553
+Mathlib.Tactic.Linter.FlexibleLinter: exit=0, 2.78s, 256/553
+Mathlib.Tactic.MinImports: exit=0, 0.82s, 257/553
+Mathlib.Tactic.Monotonicity.Attr: exit=0, 0.24s, 258/553
+Mathlib.Tactic.NthRewrite: exit=0, 0.39s, 259/553
+Mathlib.Tactic.Linter.UpstreamableDecl: exit=0, 0.59s, 260/553
+Mathlib.Tactic.Observe: exit=0, 0.53s, 261/553
+Mathlib.Tactic.Linter.MinImports: exit=0, 0.85s, 262/553
+Mathlib.Tactic.OfNat: exit=0, 0.26s, 263/553
+Mathlib.Tactic.PPWithUniv: exit=0, 0.36s, 264/553
+Mathlib.Tactic.Linter: exit=0, 0.37s, 265/553
+Mathlib.Tactic.ProjectionNotation: exit=0, 0.50s, 266/553
+Mathlib.Tactic.Relation.Rfl: exit=0, 0.35s, 267/553
+Mathlib.Tactic.Recover: exit=0, 0.72s, 268/553
+Mathlib.Tactic.Relation.Symm: exit=0, 0.29s, 269/553
+Mathlib.Tactic.Propose: exit=0, 1.09s, 270/553
+Mathlib.Tactic.Rename: exit=0, 0.38s, 271/553
+Mathlib.Tactic.Set: exit=0, 0.66s, 272/553
+Mathlib.Tactic.SimpRw: exit=0, 0.48s, 273/553
+Mathlib.Tactic.SimpIntro: exit=0, 0.63s, 274/553
+Mathlib.Tactic.Simps.NotationClass: exit=0, 0.61s, 275/553
+Mathlib.Tactic.Spread: exit=0, 0.68s, 276/553
+Mathlib.Tactic.Substs: exit=0, 0.25s, 277/553
+Mathlib.Tactic.SuccessIfFailWithMsg: exit=0, 0.44s, 278/553
+Mathlib.Tactic.SudoSetOption: exit=0, 0.57s, 279/553
+Mathlib.Tactic.ToLevel: exit=0, 0.31s, 280/553
+Mathlib.Tactic.SplitIfs: exit=0, 3.60s, 281/553
+Mathlib.Tactic.Simps.Basic: exit=0, 5.47s, 282/553
+{"total": 553, "compiled_or_cached": 282, "failed": [], "pending": 271}
+=== mech13-build7.log ===
+Graphe : 553 modules ; cache local valide : 282
+Mathlib.Tactic.TypeCheck: exit=0, 0.29s, 283/553
+Mathlib.Tactic.Trace: exit=0, 0.38s, 284/553
+Mathlib.Tactic.TypeStar: exit=0, 0.24s, 285/553
+Mathlib.Tactic.UnsetOption: exit=0, 0.29s, 286/553
+Mathlib.Data.Option.Defs: exit=0, 0.33s, 287/553
+Mathlib.Control.Functor: exit=0, 0.62s, 288/553
+Mathlib.Data.Ordering.Basic: exit=0, 0.30s, 289/553
+Mathlib.Logic.ExistsUnique: exit=0, 0.72s, 290/553
+Mathlib.Logic.Function.Defs: exit=0, 0.65s, 291/553
+Mathlib.Order.Bounds.Defs: exit=0, 0.21s, 292/553
+Mathlib.Tactic.DeriveToExpr: exit=0, 2.18s, 293/553
+Mathlib.Data.Prod.PProd: exit=0, 0.28s, 294/553
+Mathlib.Control.Basic: exit=0, 0.76s, 295/553
+Mathlib.Logic.Function.ULift: exit=0, 0.28s, 296/553
+Mathlib.Data.Option.NAry: exit=0, 0.84s, 297/553
+Mathlib.Logic.Nontrivial.Defs: exit=0, 0.32s, 298/553
+Mathlib.Logic.Nonempty: exit=0, 0.39s, 299/553
+Mathlib.Logic.Relator: exit=0, 0.47s, 300/553
+Mathlib.Order.Defs.PartialOrder: exit=0, 0.55s, 301/553
+Mathlib.Order.Defs.Unbundled: exit=0, 0.61s, 302/553
+Mathlib.Order.Interval.Set.Defs: exit=0, 0.43s, 303/553
+Mathlib.Order.Notation: exit=0, 0.77s, 304/553
+Mathlib.Order.TypeTags: exit=0, 0.29s, 305/553
+Mathlib.Order.Defs.LinearOrder: exit=0, 1.19s, 306/553
+Mathlib.Tactic.Basic: exit=0, 1.07s, 307/553
+Mathlib.Data.Int.Order.Basic: exit=0, 0.62s, 308/553
+Mathlib.Tactic.CC.Datatypes: exit=0, 1.88s, 309/553
+Mathlib.Logic.Basic: exit=0, 1.76s, 310/553
+Mathlib.Tactic.DefEqTransformations: exit=0, 1.62s, 311/553
+Mathlib.Tactic.ExtractLets: exit=0, 0.82s, 312/553
+Mathlib.Data.Bool.Basic: exit=0, 0.98s, 313/553
+Mathlib.Logic.Function.Basic: exit=0, 2.05s, 314/553
+Mathlib.Data.Sigma.Basic: exit=0, 0.94s, 315/553
+Mathlib.Data.Subtype: exit=0, 0.79s, 316/553
+Mathlib.Tactic.GCongr.Core: exit=0, 3.22s, 317/553
+Mathlib.Tactic.CC.MkProof: exit=0, 4.09s, 318/553
+Mathlib.Logic.Function.Conjugate: exit=0, 0.64s, 319/553
+Mathlib.Logic.IsEmpty: exit=0, 0.64s, 320/553
+Mathlib.Logic.Function.Iterate: exit=0, 0.83s, 321/553
+Mathlib.Lean.Meta.CongrTheorems: exit=0, 1.97s, 322/553
+Mathlib.Tactic.CC.Addition: exit=0, 14.99s, 323/553
+{"total": 553, "compiled_or_cached": 323, "failed": [], "pending": 230}
+=== mech13-build8.log ===
+Graphe : 553 modules ; cache local valide : 323
+Mathlib.Tactic.GCongr.CoreAttrs: exit=0, 0.51s, 324/553
+Mathlib.Tactic.Inhabit: exit=0, 0.37s, 325/553
+Mathlib.Tactic.CC: exit=0, 1.13s, 326/553
+Mathlib.Logic.Unique: exit=0, 0.66s, 327/553
+Mathlib.Data.Prod.Basic: exit=0, 1.22s, 328/553
+Mathlib.Logic.Nontrivial.Basic: exit=0, 0.54s, 329/553
+Mathlib.Tactic.IrreducibleDef: exit=0, 1.40s, 330/553
+Mathlib.Tactic.CongrExclamation: exit=0, 3.53s, 331/553
+Mathlib.Tactic.Lift: exit=0, 1.47s, 332/553
+Mathlib.Tactic.Convert: exit=0, 1.09s, 333/553
+Mathlib.Tactic.MkIffOfInductiveProp: exit=0, 1.78s, 334/553
+Mathlib.Tactic.RSuffices: exit=0, 0.52s, 335/553
+Mathlib.Data.Sum.Basic: exit=0, 1.35s, 336/553
+Mathlib.Tactic.Subsingleton: exit=0, 1.40s, 337/553
+Mathlib.Tactic.PushNeg: exit=0, 4.03s, 338/553
+Mathlib.Tactic.Use: exit=0, 1.84s, 339/553
+Mathlib.Tactic.ByContra: exit=0, 0.75s, 340/553
+Mathlib.Tactic.Contrapose: exit=0, 0.66s, 341/553
+Mathlib.Logic.Relation: exit=0, 1.66s, 342/553
+Mathlib.Tactic.TermCongr: exit=0, 4.07s, 343/553
+Mathlib.Tactic.WLOG: exit=0, 0.88s, 344/553
+Mathlib.Tactic.CongrM: exit=0, 0.58s, 345/553
+Mathlib.Util.AssertExistsExt: exit=0, 0.33s, 346/553
+Mathlib.Tactic.Widget.SelectInsertParamsClass: exit=0, 0.39s, 347/553
+Mathlib.Tactic.Variable: exit=0, 1.78s, 348/553
+Mathlib.Util.AssertExists: exit=0, 0.56s, 349/553
+Mathlib.Util.CountHeartbeats: exit=0, 0.92s, 350/553
+Mathlib.Util.CompileInductive: exit=0, 1.48s, 351/553
+Mathlib.Data.Nat.Defs: exit=0, 5.75s, 352/553
+{"total": 553, "compiled_or_cached": 352, "failed": [], "pending": 201}
+=== mech13-build9.log ===
+Graphe : 553 modules ; cache local valide : 352
+Mathlib.Data.FunLike.Basic: exit=0, 0.70s, 353/553
+Mathlib.Data.Nat.Find: exit=0, 1.05s, 354/553
+Mathlib.Data.FunLike.Embedding: exit=0, 0.52s, 355/553
+Mathlib.Data.FunLike.Equiv: exit=0, 0.50s, 356/553
+Mathlib.Data.Nat.Sqrt: exit=0, 1.43s, 357/553
+Mathlib.Data.Option.Basic: exit=0, 1.35s, 358/553
+Mathlib.Data.Int.Defs: exit=0, 3.22s, 359/553
+Mathlib.Util.MemoFix: exit=0, 0.33s, 360/553
+Mathlib.Util.Tactic: exit=0, 0.23s, 361/553
+Mathlib.Lean.Expr.ReplaceRec: exit=0, 0.22s, 362/553
+Mathlib.Tactic.RenameBVar: exit=0, 0.29s, 363/553
+Mathlib.Tactic.SwapVar: exit=0, 0.29s, 364/553
+Mathlib.Tactic.Choose: exit=0, 1.33s, 365/553
+Mathlib.Util.TransImports: exit=0, 0.32s, 366/553
+Mathlib.Util.Delaborators: exit=0, 3.02s, 367/553
+Mathlib.Util.WhatsNew: exit=0, 0.57s, 368/553
+Mathlib.Util.WithWeakNamespace: exit=0, 0.31s, 369/553
+Mathlib.Tactic.ToExpr: exit=0, 0.55s, 370/553
+Mathlib.Tactic.ScopedNS: exit=0, 1.43s, 371/553
+Mathlib.Tactic.FBinop: exit=0, 1.51s, 372/553
+Mathlib.Data.SProd: exit=0, 0.30s, 373/553
+Mathlib.Data.List.Defs: exit=0, 1.07s, 374/553
+Mathlib.Tactic.ToAdditive.Frontend: exit=0, 5.63s, 375/553
+Mathlib.Data.Set.Operations: exit=0, 0.86s, 376/553
+Mathlib.Tactic.ToAdditive: exit=0, 0.27s, 377/553
+Plausible.Gen: exit=0, 0.54s, 378/553
+Mathlib.Algebra.Group.ZeroOne: exit=0, 0.34s, 379/553
+Mathlib.Algebra.Group.Operations: exit=0, 0.99s, 380/553
+Mathlib.Algebra.NeZero: exit=0, 0.50s, 381/553
+Mathlib.Algebra.Group.Defs: exit=0, 3.47s, 382/553
+Mathlib.Order.Basic: exit=0, 4.13s, 383/553
+Mathlib.Util.Notation3: exit=0, 8.56s, 384/553
+{"total": 553, "compiled_or_cached": 384, "failed": [], "pending": 169}
+=== mech13-build10.log ===
+Graphe : 553 modules ; cache local valide : 384
+Mathlib.Algebra.Group.Nat.Basic: exit=0, 0.46s, 385/553
+Mathlib.Algebra.Group.Semiconj.Defs: exit=0, 0.83s, 386/553
+Mathlib.Algebra.Group.Commute.Defs: exit=0, 1.06s, 387/553
+Mathlib.Algebra.Group.Pi.Basic: exit=0, 2.49s, 388/553
+Mathlib.Algebra.Group.Units.Defs: exit=0, 3.24s, 389/553
+Mathlib.Algebra.Group.Nat.Units: exit=0, 0.60s, 390/553
+Mathlib.Data.Nat.Cast.Defs: exit=0, 0.92s, 391/553
+Mathlib.Algebra.Group.Hom.Defs: exit=0, 5.01s, 392/553
+Mathlib.Algebra.Group.Basic: exit=0, 7.56s, 393/553
+Mathlib.Data.Int.Cast.Defs: exit=0, 0.47s, 394/553
+Mathlib.Data.Int.Cast.Basic: exit=0, 0.96s, 395/553
+Mathlib.Algebra.Group.Hom.Basic: exit=0, 1.78s, 396/553
+Mathlib.Data.Quot: exit=0, 1.91s, 397/553
+Mathlib.Order.RelClasses: exit=0, 2.10s, 398/553
+Mathlib.Logic.Equiv.Defs: exit=0, 2.64s, 399/553
+Mathlib.Algebra.Group.InjSurj: exit=0, 3.64s, 400/553
+Mathlib.Order.SetNotation: exit=0, 3.87s, 401/553
+{"total": 553, "compiled_or_cached": 401, "failed": [], "pending": 152}
+=== mech13-build11.log ===
+Graphe : 553 modules ; cache local valide : 401
+Mathlib.Control.EquivFunctor: exit=0, 0.76s, 402/553
+Mathlib.Algebra.Opposites: exit=0, 1.36s, 403/553
+Mathlib.Data.Finite.Defs: exit=0, 0.61s, 404/553
+Mathlib.Algebra.Group.TypeTags.Basic: exit=0, 1.81s, 405/553
+Mathlib.Order.Synonym: exit=0, 0.75s, 406/553
+Mathlib.Logic.Equiv.Option: exit=0, 1.50s, 407/553
+Mathlib.Order.Compare: exit=0, 1.11s, 408/553
+Mathlib.Order.Max: exit=0, 1.27s, 409/553
+Mathlib.Order.ULift: exit=0, 0.63s, 410/553
+Mathlib.Order.BoundedOrder.Basic: exit=0, 1.79s, 411/553
+Plausible.Sampleable: exit=0, 1.23s, 412/553
+Mathlib.Order.Monotone.Basic: exit=0, 3.40s, 413/553
+Mathlib.Logic.Equiv.Basic: exit=0, 6.68s, 414/553
+Mathlib.Algebra.Order.Monoid.Unbundled.Defs: exit=0, 1.60s, 415/553
+Plausible.Testable: exit=0, 2.29s, 416/553
+Mathlib.Logic.Embedding.Basic: exit=0, 1.88s, 417/553
+Mathlib.Algebra.Group.Embedding: exit=0, 0.65s, 418/553
+Mathlib.Algebra.Group.Equiv.Basic: exit=0, 4.08s, 419/553
+Mathlib.Order.Lattice: exit=0, 4.18s, 420/553
+Mathlib.Order.RelIso.Basic: exit=0, 2.54s, 421/553
+{"total": 553, "compiled_or_cached": 421, "failed": [], "pending": 132}
+=== mech13-build12.log ===
+Graphe : 553 modules ; cache local valide : 421
+Mathlib.Order.BoundedOrder.Lattice: exit=0, 0.91s, 422/553
+Mathlib.Order.MinMax: exit=0, 1.44s, 423/553
+Mathlib.Algebra.Group.Opposite: exit=0, 4.09s, 424/553
+Mathlib.Order.Disjoint: exit=0, 3.19s, 425/553
+Mathlib.Order.PropInstances: exit=0, 0.64s, 426/553
+Mathlib.Algebra.Group.Even: exit=0, 1.01s, 427/553
+Mathlib.Algebra.Group.Nat.Even: exit=0, 0.97s, 428/553
+Mathlib.Algebra.Order.Monoid.Unbundled.Basic: exit=0, 4.68s, 429/553
+Mathlib.Algebra.Order.Monoid.Unbundled.ExistsOfLE: exit=0, 0.79s, 430/553
+Mathlib.Algebra.Order.Sub.Defs: exit=0, 1.84s, 431/553
+Mathlib.Algebra.Order.Sub.Unbundled.Basic: exit=0, 1.76s, 432/553
+Plausible.Functions: exit=0, 0.48s, 433/553
+Mathlib.Order.Heyting.Basic: exit=0, 6.87s, 434/553
+Mathlib.Order.WithBot: exit=0, 5.63s, 435/553
+Plausible.Tactic: exit=0, 0.76s, 436/553
+Plausible: exit=0, 0.24s, 437/553
+ProofWidgets.Compat: exit=0, 0.21s, 438/553
+Mathlib.Order.BooleanAlgebra: exit=0, 5.20s, 439/553
+Mathlib.Order.Hom.Basic: exit=0, 5.18s, 440/553
+{"total": 553, "compiled_or_cached": 440, "failed": [], "pending": 113}
+=== mech13-build13.log ===
+Graphe : 553 modules ; cache local valide : 440
+ProofWidgets.Component.Basic: exit=0, 0.47s, 441/553
+ProofWidgets.Cancellable: exit=0, 0.58s, 442/553
+ProofWidgets.Component.MakeEditLink: exit=0, 0.35s, 443/553
+ProofWidgets.Util: exit=0, 0.48s, 444/553
+Qq.ForLean.Do: exit=0, 0.52s, 445/553
+Qq.ForLean.ReduceEval: exit=0, 0.68s, 446/553
+Qq.ForLean.ToExpr: exit=0, 0.45s, 447/553
+Qq.SortLocalDecls: exit=0, 0.30s, 448/553
+Qq.Typ: exit=0, 0.44s, 449/553
+Mathlib.Order.SymmDiff: exit=0, 3.74s, 450/553
+ProofWidgets.Data.Html: exit=0, 3.47s, 451/553
+ProofWidgets.Component.OfRpcMethod: exit=0, 0.53s, 452/553
+Mathlib.Tactic.Widget.SelectPanelUtils: exit=0, 0.77s, 453/553
+Mathlib.Tactic.Widget.CongrM: exit=0, 0.73s, 454/553
+Mathlib.Tactic.Widget.Calc: exit=0, 1.11s, 455/553
+Mathlib.Tactic.Widget.Conv: exit=0, 0.91s, 456/553
+Qq.Macro: exit=0, 7.88s, 457/553
+Qq.Delab: exit=0, 1.39s, 458/553
+{"total": 553, "compiled_or_cached": 458, "failed": [], "pending": 95}
+=== mech13-build14.log ===
+Graphe : 553 modules ; cache local valide : 458
+Qq.MetaM: exit=0, 0.60s, 459/553
+Mathlib.Tactic.Nontriviality.Core: exit=0, 1.12s, 460/553
+Qq.AssertInstancesCommute: exit=0, 1.20s, 461/553
+Mathlib.Tactic.Nontriviality: exit=0, 0.58s, 462/553
+Mathlib.Algebra.Group.Units.Basic: exit=0, 2.76s, 463/553
+Qq.Match: exit=0, 5.46s, 464/553
+Qq: exit=0, 0.31s, 465/553
+Mathlib.Algebra.Group.Units.Hom: exit=0, 1.44s, 466/553
+Mathlib.Data.Finset.Attr: exit=0, 0.47s, 467/553
+Mathlib.Tactic.Says: exit=0, 0.92s, 468/553
+Mathlib.Tactic.Tauto: exit=0, 1.99s, 469/553
+Mathlib.Tactic.Common: exit=0, 0.64s, 470/553
+Mathlib.Algebra.Divisibility.Basic: exit=0, 1.22s, 471/553
+Mathlib.Algebra.Group.Prod: exit=0, 4.42s, 472/553
+Mathlib.Data.Int.Sqrt: exit=0, 0.53s, 473/553
+Mathlib.Algebra.Group.Int: exit=0, 2.15s, 474/553
+Mathlib.Data.Set.Basic: exit=0, 9.28s, 475/553
+Mathlib.Data.List.Basic: exit=0, 8.68s, 476/553
+{"total": 553, "compiled_or_cached": 476, "failed": [], "pending": 77}
+=== mech13-build15.log ===
+Graphe : 553 modules ; cache local valide : 476
+Mathlib.Data.List.Flatten: exit=0, 1.13s, 477/553
+Mathlib.Data.List.Infix: exit=0, 1.90s, 478/553
+Mathlib.Data.List.InsertIdx: exit=0, 1.07s, 479/553
+Mathlib.Data.List.Forall2: exit=0, 2.65s, 480/553
+Mathlib.Data.List.Lattice: exit=0, 1.32s, 481/553
+Mathlib.Data.List.Lex: exit=0, 1.37s, 482/553
+Mathlib.Data.List.Perm.Subperm: exit=0, 0.65s, 483/553
+Mathlib.Data.List.Perm.Basic: exit=0, 1.41s, 484/553
+Mathlib.Data.List.ProdSigma: exit=0, 0.67s, 485/553
+Mathlib.Data.Set.SymmDiff: exit=0, 0.62s, 486/553
+Mathlib.Data.Set.Subsingleton: exit=0, 1.12s, 487/553
+Mathlib.Logic.Pairwise: exit=0, 0.57s, 488/553
+Mathlib.Data.List.Pairwise: exit=0, 0.62s, 489/553
+Mathlib.Data.List.Chain: exit=0, 3.28s, 490/553
+Mathlib.Data.List.Range: exit=0, 0.61s, 491/553
+Mathlib.Data.Set.Image: exit=0, 4.56s, 492/553
+Mathlib.Data.Set.List: exit=0, 0.69s, 493/553
+Mathlib.Data.List.Lemmas: exit=0, 0.93s, 494/553
+Mathlib.Order.Directed: exit=0, 1.35s, 495/553
+Mathlib.Data.Set.Prod: exit=0, 5.07s, 496/553
+{"total": 553, "compiled_or_cached": 496, "failed": [], "pending": 57}
+=== mech13-build16.log ===
+Graphe : 553 modules ; cache local valide : 496
+Mathlib.Data.Set.Function: exit=0, 6.60s, 497/553
+Mathlib.Data.Set.Monotone: exit=0, 1.49s, 498/553
+Mathlib.Order.WellFounded: exit=0, 1.12s, 499/553
+Mathlib.Logic.Equiv.Set: exit=0, 3.30s, 500/553
+Mathlib.Order.Hom.Set: exit=0, 1.44s, 501/553
+Mathlib.Data.Set.Pairwise.Basic: exit=0, 4.93s, 502/553
+Mathlib.Data.List.Nodup: exit=0, 2.33s, 503/553
+Mathlib.Data.Fin.Basic: exit=0, 5.81s, 504/553
+{"total": 553, "compiled_or_cached": 504, "failed": [], "pending": 49}
+=== mech13-build17.log ===
+Graphe : 553 modules ; cache local valide : 504
+Mathlib.Data.List.Duplicate: exit=0, 1.04s, 505/553
+Mathlib.Data.List.Dedup: exit=0, 1.10s, 506/553
+Mathlib.Data.List.Perm.Lattice: exit=0, 0.84s, 507/553
+Mathlib.Data.List.Rotate: exit=0, 2.30s, 508/553
+Mathlib.Data.Fin.Tuple.Basic: exit=0, 5.28s, 509/553
+Mathlib.Data.List.OfFn: exit=0, 1.65s, 510/553
+Mathlib.Data.List.FinRange: exit=0, 1.06s, 511/553
+Mathlib.Algebra.BigOperators.Group.List: exit=0, 5.56s, 512/553
+Mathlib.Order.Fin.Basic: exit=0, 1.54s, 513/553
+Mathlib.Data.List.Sort: exit=0, 2.50s, 514/553
+Mathlib.Data.Multiset.Basic: exit=0, 12.39s, 515/553
+{"total": 553, "compiled_or_cached": 515, "failed": [], "pending": 38}
+=== mech13-build18.log ===
+Graphe : 553 modules ; cache local valide : 515
+Mathlib.Data.Multiset.Range: exit=0, 0.86s, 516/553
+Mathlib.Data.List.NodupEquivFin: exit=0, 1.53s, 517/553
+Mathlib.Algebra.BigOperators.Group.Multiset: exit=0, 2.46s, 518/553
+Mathlib.Data.Multiset.Nodup: exit=0, 1.75s, 519/553
+Mathlib.Data.Multiset.Dedup: exit=0, 0.93s, 520/553
+Mathlib.Data.Finset.Defs: exit=0, 1.68s, 521/553
+Mathlib.Data.Finset.Attach: exit=0, 0.79s, 522/553
+Mathlib.Data.Multiset.FinsetOps: exit=0, 1.62s, 523/553
+Mathlib.Data.Multiset.Bind: exit=0, 2.38s, 524/553
+Mathlib.Data.Finset.Dedup: exit=0, 1.06s, 525/553
+Mathlib.Data.Finset.Empty: exit=0, 1.05s, 526/553
+Mathlib.Data.Finset.Erase: exit=0, 0.84s, 527/553
+Mathlib.Data.Finset.Filter: exit=0, 1.68s, 528/553
+Mathlib.Data.Finset.Lattice.Basic: exit=0, 2.11s, 529/553
+Mathlib.Data.Finset.Insert: exit=0, 3.00s, 530/553
+Mathlib.Data.Finset.Range: exit=0, 1.26s, 531/553
+Mathlib.Data.Finset.Lattice.Lemmas: exit=0, 1.29s, 532/553
+Mathlib.Data.Finset.Disjoint: exit=0, 1.33s, 533/553
+Mathlib.Data.Finset.SDiff: exit=0, 1.39s, 534/553
+{"total": 553, "compiled_or_cached": 534, "failed": [], "pending": 19}
+=== mech13-build19.log ===
+Graphe : 553 modules ; cache local valide : 534
+Mathlib.Data.Finset.SymmDiff: exit=0, 0.89s, 535/553
+Mathlib.Data.Finset.Basic: exit=0, 3.44s, 536/553
+Mathlib.Data.Finset.Union: exit=0, 1.75s, 537/553
+Mathlib.Data.Finset.Image: exit=0, 4.07s, 538/553
+Mathlib.Data.Finset.Card: exit=0, 4.56s, 539/553
+Mathlib.Data.Fintype.Basic: exit=0, 5.82s, 540/553
+{"total": 553, "compiled_or_cached": 540, "failed": [], "pending": 13}
+=== mech13-build20.log ===
+Graphe : 553 modules ; cache local valide : 540
+Mathlib.Data.Finset.Prod: exit=0, 3.05s, 541/553
+Mathlib.Data.Fintype.Card: exit=0, 3.60s, 542/553
+Mathlib.Data.Fintype.Prod: exit=0, 0.96s, 543/553
+FoundationsCandidate: exit=0, 0.99s, 544/553
+'Chesslib.M00.square_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.fromRaw_toRaw' depends on axioms: [propext]
+'Chesslib.M00.fromChessCoords_toChessCoords' depends on axioms: [propext]
+'Chesslib.M00.toRaw_injective' depends on axioms: [propext]
+'Chesslib.M00.put_same' depends on axioms: [propext]
+'Chesslib.M00.put_other' depends on axioms: [propext]
+'Chesslib.M00.nonvacuous_empty' does not depend on any axioms
+
+Article3Candidate: exit=0, 1.72s, 545/553
+'Chesslib.M00.Article3.rights_monotone' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_preserves_king_safety' depends on axioms: [propext]
+'Chesslib.M00.Article3.legal_requires_unique_kings' depends on axioms: [propext]
+
+Article5Candidate: exit=0, 1.01s, 546/553
+'Chesslib.M00.Article5.closed_reachable' depends on axioms: [propext]
+'Chesslib.M00.Article5.certificate_no_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_not_pat' depends on axioms: [propext]
+'Chesslib.M00.Article5.mate_possible_refl' depends on axioms: [propext]
+'Chesslib.M00.Article5.dead_excludes_mate' depends on axioms: [propext]
+'Chesslib.M00.Article5.no_vacuous_opponent_branch' depends on axioms: [propext]
+
+ArticleOneTwoCandidate: exit=0, 10.87s, 547/553
+{"total": 553, "compiled_or_cached": 547, "failed": [], "pending": 6}
+=== mech13-build21.log ===
+Graphe : 553 modules ; cache local valide : 547
+Article9Candidate: exit=0, 1.81s, 548/553
+'Chesslib.M00.Article9.mate_excludes_automatic_draw' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ArticleOneThreeAudit_v026: exit=0, 10.23s, 549/553
+'Chesslib.M00.ArticleOneThreeV026.domain_step_is_legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.ArticleOneThreeV026.enemy_attack_controls' does not depend on any axioms
+
+=== mech13-build22.log ===
+Graphe : 553 modules ; cache local valide : 550
+Mechanics: exit=0, 0.79s, 551/553
+OraclePrelude: exit=0, 0.73s, 552/553
+OracleMoves: exit=0, 1.56s, 553/553
+{"total": 553, "compiled_or_cached": 553, "failed": [], "pending": 0}
+=== mech13-build23.log ===
+Graphe : 554 modules ; cache local valide : 554
+{"total": 554, "compiled_or_cached": 554, "failed": [], "pending": 0}
+
+=== Compilation Chess960 isolée, -j 3 ===
+'Chesslib.M00.Chess960.repetition960_refl' depends on axioms: [propext]
+960
+960
+
+exit=0

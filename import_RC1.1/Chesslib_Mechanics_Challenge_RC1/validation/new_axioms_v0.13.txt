@@ -1,0 +1,9 @@
+'Chesslib.M00.OracleBridgeCandidate.rights_orthodox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.OracleBridgeCandidate.rights_960_ordinary' depends on axioms: [propext]
+'Chesslib.M00.OracleBridgeCandidate.rights_960_ep' depends on axioms: [propext]
+'Chesslib.M00.OracleBridgeCandidate.rights_960_castle' depends on axioms: [propext]
+'Chesslib.M00.OracleBridgeCandidate.castle_allowed_final_guards' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Chesslib.M00.OracleHistoryCounter.zeroingBool_iff' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.OracleHistoryCounter.quietBool_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

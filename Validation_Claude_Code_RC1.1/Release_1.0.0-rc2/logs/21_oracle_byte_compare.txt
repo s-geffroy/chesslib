@@ -1,0 +1,15 @@
+IDENTIQUE controls/oracle_corpus.json
+IDENTIQUE controls/oracle_results.json
+IDENTIQUE controls/oracle_lean_raw.txt
+IDENTIQUE moves/move_corpus.json
+IDENTIQUE moves/move_results.json
+IDENTIQUE moves/move_lean_raw.txt
+IDENTIQUE history/history_counter_corpus.json
+IDENTIQUE history/history_counter_results.json
+IDENTIQUE history/history_counter_raw.txt
+IDENTIQUE repetitions/repetition_corpus.json
+IDENTIQUE repetitions/repetition_results.json
+IDENTIQUE repetitions/repetition_raw.txt
+IDENTIQUE castle_wall/castle_corpus.json
+IDENTIQUE castle_wall/castle_wall_results.json
+IDENTIQUE castle_wall/castle_raw.txt

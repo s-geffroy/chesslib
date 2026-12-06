@@ -1,0 +1,15 @@
+{
+  "positions": 198,
+  "orthodox": 18,
+  "chess960": 180,
+  "expected_moves": 4689,
+  "castle_moves": 253,
+  "promotion_moves": 16,
+  "en_passant_moves": 2,
+  "check_positions": 9,
+  "mate_positions": 1,
+  "pat_positions": 1,
+  "divergences": [],
+  "lean_exit": 0,
+  "batches": 25
+}

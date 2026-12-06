@@ -1,0 +1,40 @@
+v0.16 — qualification incrémentale, 2 décembre 2026
+validate.sh global : interrompu (timeout 15 s, code 124) avant les oracles.
+Audits Lean : AxiomCheck, TemporalTests, TerminalTests, OracleMoveProofs, OracleBridgeCandidate et OracleHistoryCounter terminés avant interruption ; TransitionProofs, RepetitionProofs, ResidualProofs et Chess960Closure terminés séparément (exit=0).
+Aucun sorryAx dans les dix journaux. Les neuf théorèmes publics nouveaux audités également lors du build.
+Contrôles + rangées : exit=0 ; JSON identique à référence.
+Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)
+{
+  "positions": 42,
+  "source_masks_compared": 2688,
+  "source_target_pairs": 172032,
+  "mismatching_positions": [],
+  "rank_count": 960,
+  "rank_unique": 960,
+  "rank_sets_equal": true,
+  "lean_exit": 0
+}
+Résultats : /tmp/mech16work/results/controls
+Compteurs : exit=0 ; JSON identique à référence.
+{
+  "traces": 13,
+  "synthetic_traces": 7,
+  "halfmoves": 273,
+  "zeroing": 117,
+  "divergences": [],
+  "lean_exit": 0
+}
+Répétitions : exit=0 ; JSON identique à référence.
+{
+  "traces": 18,
+  "synthetic_pairs": 11,
+  "positions": 133,
+  "orthodox_positions": 40,
+  "chess960_positions": 93,
+  "third_occurrence": 26,
+  "fifth_occurrence": 5,
+  "divergences": [],
+  "lean_exit": 0
+}
+Transitions : rejeu interrompu (timeout 18 s, code 124), pas de conclusion pour cette exécution ; résultat de v0.15 conservé comme référence historique.
+Lean (version 4.15.0, x86_64-unknown-linux-gnu, commit 11651562caae, Release)

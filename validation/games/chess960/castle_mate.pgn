@@ -1,0 +1,12 @@
+[Event "Chess960 aléatoire (graine 1) : roques des deux camps, puis mat coopératif"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+[FEN "nrqbbnkr/pppppppp/8/8/8/8/PPPPPPPP/NRQBBNKR w KQkq - 0 1"]
+[SetUp "1"]
+[Variant "Chess960"]
+
+1. h4 Nb6 2. d4 Na8 3. Bc3 Ng6 4. e3 O-O 5. Rh3 c6 6. b3 f5 7. a4 h6 8. Bf3 e5 9. a5 Ne7 10. g4 d6 11. e4 Bg6 12. Qd2 h5 13. Ne3 a6 14. O-O-O Nb6 15. exf5 Re8 16. axb6 Nd5 17. Bg2 Nf4 18. g5 Nxh3 19. b4 Re7 20. Rg1 Kh8 21. Bxh3 Rc7 22. bxc7 Qxf5 23. cxb8=Q Qf6 24. gxf6 Bh7 25. fxg7+ Kg8 26. Be6# 1-0

@@ -1,0 +1,54 @@
+# Oracles et outils : reproductibilité des outils externes non fiables (python-chess, Stockfish).
+# Un échec ici signale une dérive d'outil, pas une erreur de preuve (voir lean.yml).
+# Runner ARM : même architecture que l'environnement de référence (aarch64).
+name: Oracles and tools
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  STOCKFISH_COMMIT: edb0d9db6731067ec50ce619ff372b463bc4dd5d # tag sf_19
+  STOCKFISH_BENCH: "2497913" # signature officielle de Stockfish 19
+
+jobs:
+  tools:
+    runs-on: ubuntu-24.04-arm
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          auto-config: false
+          build: true
+          use-mathlib-cache: true
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: python-chess 1.11.2 (empreinte vérifiée)
+        run: python -m pip install --require-hashes -r validation/ci/requirements-tools.txt
+      - name: Stockfish 19 (compilé depuis le commit sf_19, signature bench vérifiée)
+        run: |
+          git clone --depth 1 --branch sf_19 https://github.com/official-stockfish/Stockfish.git "$RUNNER_TEMP/sf"
+          test "$(git -C "$RUNNER_TEMP/sf" rev-parse HEAD)" = "$STOCKFISH_COMMIT"
+          make -C "$RUNNER_TEMP/sf/src" -j4 build ARCH=arm64-universal
+          "$RUNNER_TEMP/sf/src/stockfish" bench > "$RUNNER_TEMP/bench.txt" 2>&1
+          grep -E "Nodes searched *: *$STOCKFISH_BENCH\$" "$RUNNER_TEMP/bench.txt"
+          echo "$RUNNER_TEMP/sf/src" >> "$GITHUB_PATH"
+      - name: Revalidation (groupe tools)
+        run: bash validation/revalidate.sh "$RUNNER_TEMP/revalidation" tools
+      - name: Journaux
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: revalidation-tools
+          path: ${{ runner.temp }}/revalidation
+          retention-days: 30

@@ -1,0 +1,5 @@
+## Contrôle négatif : sortie Lean altérée (CASE 5 true→false ; un enregistrement de coup corrompu)
+oracle.py exit=1 (attendu ≠0)
+"mismatching_positions":["5"],
+oracle_moves.py exit=1 (attendu ≠0)
+1 divergence(s) : [(3, 'None-12')]

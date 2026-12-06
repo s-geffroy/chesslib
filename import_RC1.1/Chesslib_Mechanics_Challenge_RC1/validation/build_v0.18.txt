@@ -1,0 +1,17 @@
+Graphe : 562 modules ; cache local valide : 561
+WallProofs: exit=0, 6.24s, 562/562
+'Chesslib.M00.WallProofs.wall_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.WallProofs.wall_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.WallProofs.wall960_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.WallProofs.wall960_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.WallProofs.wallExample_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.WallProofs.wallExample_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.WallProofs.wallExample_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.CastleAudit.attacked_put_target_iff' depends on axioms: [propext]
+'Chesslib.M00.CastleAudit.orthodox_transit_attack_iff' depends on axioms: [propext]
+'Chesslib.M00.CastleAudit.orthodox_paths_clear_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.CastleAudit.orthodox_castleBoard_eq' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.CastleAudit.orthodox_path_safe_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.CastleAudit.orthodox_castle_iff_960' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+{"total": 562, "compiled_or_cached": 562, "failed": [], "pending": 0}

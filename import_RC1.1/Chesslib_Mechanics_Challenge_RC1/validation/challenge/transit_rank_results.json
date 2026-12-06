@@ -1,0 +1,67 @@
+{
+  "counts": {
+    "cases": 10752,
+    "corridors_clear": 1569,
+    "initial_and_final_safe": 639,
+    "retained_safe": 639,
+    "removed_safe": 639,
+    "disagreements": 0,
+    "raw_disagreements": 187
+  },
+  "raw_examples": [
+    {
+      "k": 0,
+      "r": 6,
+      "a": 7,
+      "blockers": [],
+      "g": 6,
+      "t": 5,
+      "initial_safe": true,
+      "final_safe": false
+    },
+    {
+      "k": 1,
+      "r": 6,
+      "a": 7,
+      "blockers": [],
+      "g": 6,
+      "t": 5,
+      "initial_safe": true,
+      "final_safe": false
+    },
+    {
+      "k": 1,
+      "r": 6,
+      "a": 7,
+      "blockers": [
+        0
+      ],
+      "g": 6,
+      "t": 5,
+      "initial_safe": true,
+      "final_safe": false
+    },
+    {
+      "k": 2,
+      "r": 6,
+      "a": 7,
+      "blockers": [],
+      "g": 6,
+      "t": 5,
+      "initial_safe": true,
+      "final_safe": false
+    },
+    {
+      "k": 2,
+      "r": 6,
+      "a": 7,
+      "blockers": [
+        0
+      ],
+      "g": 6,
+      "t": 5,
+      "initial_safe": true,
+      "final_safe": false
+    }
+  ]
+}

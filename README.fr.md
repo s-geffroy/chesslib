@@ -1,0 +1,91 @@
+# Chesslib
+
+*[English version](README.md)*
+
+Formalisation Lean 4 des règles mécaniques des échecs (orthodoxe et Chess960),
+d'après les Lois des échecs FIDE 2023 : géométrie, coups légaux, roque, prise en
+passant, promotion, historiques, répétitions, compteur des 50/75 coups, fins
+intrinsèques. Version `1.0.0-rc2` (Lean 4.35.0, Mathlib), successeur de Chesslib
+Mechanics `1.0.0-rc1.1`.
+
+**Statut : version candidate, non certifiée FIDE.** La fidélité aux Lois des échecs n'a
+pas été revue par un tiers indépendant (réserve A2). Limites : section « Limites » du
+[README anglais](README.md#limitations) et `CHANGELOG.md`.
+
+## Compilation
+
+```bash
+lake exe cache get      # télécharge Mathlib précompilée
+lake build Chesslib     # vérifie toutes les preuves
+lake env lean validation/Quickstart.lean   # premiers calculs (#eval)
+```
+
+Validation complète : `bash validation/revalidate.sh "$PWD/<dossier>"` (groupes
+`lean`, `tools` ou `all` en second argument ; `tools` exige python-chess 1.11.2 et
+Stockfish 19).
+
+## Valider formellement une partie
+
+```bash
+python3 -I -B validation/games/pgn2lean.py --name maPartie partie.pgn > MaPartie.lean
+lake env lean MaPartie.lean
+```
+
+Le fichier produit contient des théorèmes vérifiés par le noyau Lean
+(`Chesslib.Validation.GameCheck`) : partie légale depuis la position initiale,
+et mat final le cas échéant. python-chess ne sert qu'à lire le PGN ; Lean revérifie
+la traduction de chaque coup. Exemples : `validation/games/`.
+
+Options : `--history` (historique complet au sens de l'article 9 : jamais de coup après
+mat, pat, position morte, quintuple répétition ou 75 coups ; qualification de la fin) ;
+en-tête PGN `[FEN "…"]` (partie depuis une position FEN) ; `--history --reach` (la
+partie atteint la position FEN finale).
+
+Chess960 : en-têtes PGN `[Variant "Chess960"]` et `[FEN "…"]` (mêmes options).
+
+## Stockfish : lignes de mat et mat forcé
+
+```bash
+python3 -I -B validation/games/stockfish_mates.py --fen "<FEN>" --lines --forced 2 > Mat.lean
+lake env lean Mat.lean
+```
+
+Stockfish propose ; Lean prouve la ligne de mat (légalité + mat) ou le mat forcé
+(`ForcedMateIn`, toutes les défenses légales vérifiées). Une proposition fausse fait
+échouer la preuve.
+
+## Où sont les règles
+
+| FIDE 2023 | Module |
+|---|---|
+| 2.1, 3.2–3.8 (cases, géométrie des pièces) | `Chesslib/Mechanics/Foundations.lean` |
+| 1–3 (pièces, coups, roque, en passant, promotion, échec) | `Chesslib/Mechanics/Article3.lean` |
+| 2.1–2.3 (échiquier, position initiale) | `Chesslib/Mechanics/Article2.lean` |
+| 3.10.3 (positions cohérentes / atteignables) | `Chesslib/Mechanics/Reachability.lean` |
+| 1.4–1.5, 5.1.1, 5.2.1–2 (mat, pat, position morte) | `Chesslib/Mechanics/Article5.lean` |
+| 9.2, 9.3, 9.6 (répétitions, 50/75 coups) | `Chesslib/Mechanics/Article9.lean` |
+| Directives II (Chess960) | `Chesslib/Mechanics/Chess960.lean` |
+
+## Noms et correspondance avec RC1.1
+
+Les déclarations sont dans l'espace `Chesslib.*` (par exemple `Chesslib.Article3.LegalStep`,
+`Chesslib.Article5.Checkmate`, `Chesslib.Article9.GameHistory`) ; l'extrait vendu de
+Chess.lean est dans `Chesslib.Vendor.Chess` ; les instances de décidabilité partagées
+s'activent par `open Chesslib.Instances`.
+
+Les noms de l'archive RC1.1 (`Chesslib.M00.*`, modules `*Candidate`,
+`ArticleOneThreeAudit_v026`, …) ont été remplacés le 2026-12-06 (maintenabilité C2), sans
+modification d'énoncé. La correspondance complète, ancien nom → nouveau nom, est dans
+[`validation/c2/rename_map.json`](validation/c2/rename_map.json) ; la vérification est
+décrite dans `Validation_Claude_Code_RC1.1/C2/README.md`.
+
+## Licence
+
+- Code original : [Apache-2.0](LICENSE).
+- Documentation originale (fichiers `.md`) : [CC BY 4.0](LICENSE-CC-BY-4.0.txt).
+- Fichiers de tiers : leurs licences d'origine sont conservées (voir [NOTICE](NOTICE)),
+  en particulier `Chesslib/Vendor/Chess/` (Chess.lean, Apache-2.0).
+- python-chess (GPL-3.0-or-later) n'est pas inclus ; il sert uniquement d'oracle
+  externe aux scripts de `validation/python_rc1.1/`.
+
+Projet indépendant, non affilié à la FIDE.

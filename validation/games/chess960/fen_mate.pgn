@@ -1,0 +1,12 @@
+[Event "Chess960 depuis une FEN (Shredder) : coup de mat"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+[Variant "Chess960"]
+[SetUp "1"]
+[FEN "1Q1b2k1/1p4Pb/p1pp4/4p2p/1P1P3P/2B1N2B/2PQ1P2/N1K3R1 w - - 1 26"]
+
+26. Be6# 1-0

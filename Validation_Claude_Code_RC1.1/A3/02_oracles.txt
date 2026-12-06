@@ -1,0 +1,39 @@
+## Comparaison octet par octet : sorties régénérées (runs/) vs références RC1.1 (archive)
+# Contrôles (oracle.py, v0.11)
+IDENTIQUE  3b756aaa3d958930  oracle_corpus.json
+IDENTIQUE  164697661e868eca  oracle_results.json
+IDENTIQUE  ea22102e1a19f371  oracle_lean_raw.txt
+IDENTIQUE  (hors ligne 1 : import)  OracleGenerated.lean
+# Transitions (oracle_moves.py, v0.12)
+IDENTIQUE  123ce00077860e28  move_corpus.json
+IDENTIQUE  c053e0998ed283d3  move_results.json
+IDENTIQUE  32a5c1b9ea3e36f8  move_lean_raw.txt
+IDENTIQUE  (hors ligne 1 : import)  MoveOracleGenerated.lean
+# Compteur (oracle_history.py, v0.13)
+IDENTIQUE  c15544bbbf8be8f1  history_counter_corpus.json
+IDENTIQUE  e8f8992b84a37c73  history_counter_results.json
+IDENTIQUE  a56ea27f37ed072a  history_counter_raw.txt
+IDENTIQUE  (hors ligne 1 : import)  HistoryCounterGenerated.lean
+# Répétitions (oracle_repetition.py, v0.14)
+IDENTIQUE  16214110fd383037  repetition_corpus.json
+IDENTIQUE  3658a7b9cde1e4e4  repetition_results.json
+IDENTIQUE  d691916c50b00d26  repetition_raw.txt
+# Exemples terminaux (terminal_examples.py d'origine, v0.17)
+IDENTIQUE  2d677f61cbfa601c  terminal_examples_results.json
+# Roque + barrière (oracle_castle_wall.py, v0.18)
+IDENTIQUE  0fbc69249144c6b5  castle_corpus.json
+IDENTIQUE  dc7740677d7488b7  castle_wall_results.json
+IDENTIQUE  a22eb061bcc4400a  castle_raw.txt
+IDENTIQUE  (hors ligne 1 : import)  CastleOracleGenerated.lean
+# Challenge (scripts d'origine)
+IDENTIQUE  90061ba3bdad940b  transit_rank_results.json
+IDENTIQUE  26f25e8f70377228  synthetic_mate_results.json
+IDENTIQUE  ebeb3cd0568e619e  verify_history_witness_results.json
+# Codes de sortie : tous 0 (oracle 4s, history 2s, repetition 8s, moves 11s, castle_wall 28s, terminal/challenge <1s)
+# Synthèses
+controls/oracle_results.json: {"positions":42,"source_masks_compared":2688,"source_target_pairs":172032,"mismatching_positions":[],"rank_count":960,"rank_unique":960,"rank_sets_equal":true,"lean_exit":0}
+moves/move_results.json: {"positions":198,"orthodox":18,"chess960":180,"expected_moves":4689,"castle_moves":253,"promotion_moves":16,"en_passant_moves":2,"check_positions":9,"mate_positions":1,"pat_positions":1,"divergences":[],"lean_exit":0,"batches":25}
+history/history_counter_results.json: {"traces":13,"synthetic_traces":7,"halfmoves":273,"zeroing":117,"divergences":[],"lean_exit":0}
+repetitions/repetition_results.json: {"traces":18,"synthetic_pairs":11,"positions":133,"orthodox_positions":40,"chess960_positions":93,"third_occurrence":26,"fifth_occurrence":5,"divergences":[],"lean_exit":0}
+castle_wall/castle_wall_results.json: {"python_chess":"1.11.2","castle_positions":742,"orthodox":30,"chess960":712,"castle_decisions":1484,"allowed":798,"divergences":[],"wall_region":{"positions":2304,"transitions":12480,"check_positions":0,"no_legal_move":0,"insufficient_material":0}}
+# Journaux Lean des lots : 87 ; contenant 'error' : 0

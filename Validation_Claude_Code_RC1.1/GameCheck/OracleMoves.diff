@@ -1,0 +1,39 @@
+--- Validation_Claude_Code_RC1.1/GameCheck/OracleMoves_before.lean	2026-12-05 09:30:05.918613975 +0000
++++ Chesslib/Validation/OracleMoves.lean	2026-12-05 09:30:05.934247507 +0000
+@@ -15,14 +15,18 @@
+     EnemyNonKing b c t ↔ (match b t with | none => False | some p => p.color = other c ∧ p.kind ≠ .king) := by
+   unfold EnemyNonKing
+   cases h : b t <;> simp
+-local instance (b : Material) (c : Color) (t : Square) : Decidable (EnemyNonKing b c t) := by
+-  rw [enemy_iff]
+-  cases b t <;> infer_instance
++-- 2026-12-05 (GameCheck) : les instances `EnemyNonKing`, `AttackedBy` et `EpWitness`
++-- sont construites par `decidable_of_iff` au lieu de `rw [...]` (même décision, mêmes
++-- énoncés). `rw` produisait un transport par `propext` qui bloque la réduction par le
++-- noyau ; elles sont désormais évaluables par `decide +kernel`
++-- (voir `Chesslib.Validation.GameCheck`).
++local instance (b : Material) (c : Color) (t : Square) : Decidable (EnemyNonKing b c t) :=
++  @decidable_of_iff _ _ (enemy_iff b c t).symm (by cases b t <;> infer_instance)
+ local instance (b : Material) (c : Color) (t : Square) : Decidable (Available b c t) := by unfold Available; infer_instance
+ local instance (b : Material) (p : PieceView) (s t : Square) : Decidable (OrdinaryShape b p s t) := by unfold OrdinaryShape; infer_instance
+-local instance (b : Material) (c : Color) (t : Square) : Decidable (AttackedBy b c t) := by
+-  rw [attacked_iff_source]
+-  exact @Fintype.decidableExistsFintype Square _ (fun s => decSource b c s t) _
++local instance (b : Material) (c : Color) (t : Square) : Decidable (AttackedBy b c t) :=
++  @decidable_of_iff _ _ (attacked_iff_source b c t).symm
++    (@Fintype.decidableExistsFintype Square _ (fun s => decSource b c s t) _)
+ local instance (b : Material) (c : Color) (s : Square) : Decidable (KingAt b c s) := by unfold KingAt; infer_instance
+ local instance (b : Material) (c : Color) : Decidable (∃! s, KingAt b c s) := by unfold ExistsUnique; infer_instance
+ local instance (b : Material) (c : Color) : Decidable (Safe b c) := by unfold Safe; infer_instance
+@@ -45,9 +49,8 @@
+       PawnControl (forward st.turn) s t ∧ st.board t = none) := by
+   unfold EpWitness
+   cases h : st.previousDouble <;> simp
+-local instance (st : State) (s t v : Square) : Decidable (EpWitness st s t v) := by
+-  rw [ep_iff]
+-  cases st.previousDouble <;> infer_instance
++local instance (st : State) (s t v : Square) : Decidable (EpWitness st s t v) :=
++  @decidable_of_iff _ _ (ep_iff st s t v).symm (by cases st.previousDouble <;> infer_instance)
+ local instance (b : Material) (c : Color) (o : Origin) (w : Wing) : Decidable (PathsClear b c o w) := by unfold PathsClear; infer_instance
+ local instance (b : Material) (c : Color) (o : Origin) (w : Wing) : Decidable (KingPathSafe b c o w) := by unfold KingPathSafe; infer_instance
+ 

@@ -1,0 +1,38 @@
+{
+  "lake_exit": 0,
+  "lake_project_modules": 20,
+  "public_checks": 15,
+  "lean_audit_tests": 13,
+  "audited_distinct_declarations": 352,
+  "sorryAx": false,
+  "validate_exit": 0,
+  "reports": {
+    "oracle_results.json": {
+      "json_equal": true,
+      "byte_equal": true
+    },
+    "move_results.json": {
+      "json_equal": true,
+      "byte_equal": true
+    },
+    "history_counter_results.json": {
+      "json_equal": true,
+      "byte_equal": true
+    },
+    "repetition_results.json": {
+      "json_equal": true,
+      "byte_equal": true
+    },
+    "terminal_examples_results.json": {
+      "json_equal": true,
+      "byte_equal": true
+    },
+    "castle_wall_results.json": {
+      "json_equal": true,
+      "byte_equal": true
+    }
+  },
+  "final_zip_rebuilt": false,
+  "workspace_bootstrap_from_locked_archives": true,
+  "lake_build_interrupted_and_resumed": true
+}

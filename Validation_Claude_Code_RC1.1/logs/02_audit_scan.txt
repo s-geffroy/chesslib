@@ -1,0 +1,49 @@
+$ sha256sum Chesslib_Mechanics_RC1.1_COMPLETE.zip        (lancée par l'utilisateur avec le préfixe `!`)
+c43b7f1b45ac7ec3cb80910b3763b77f06b471b3480aee9be13b69626610769e  Chesslib_Mechanics_RC1.1_COMPLETE.zip
+# Attendu : c43b7f1b45ac7ec3cb80910b3763b77f06b471b3480aee9be13b69626610769e → identique.
+
+$ lake env lean validation/EnvironmentAxiomAudit.lean
+AUDIT_MODULE Chesslib.Vendor.Chess.Basic 387 55 excluded_unsafe_partial=5 axioms=[propext, Quot.sound, Classical.choice]
+AUDIT_MODULE Chesslib.Mechanics.FoundationsCandidate 29 10 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.Article3Candidate 257 82 excluded_unsafe_partial=0 axioms=[propext]
+AUDIT_MODULE Chesslib.Mechanics.ArticleOneTwoCandidate 89 54 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.ArticleOneThreeAudit_v026 85 74 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.Article5Candidate 29 20 excluded_unsafe_partial=0 axioms=[propext, Quot.sound, Classical.choice]
+AUDIT_MODULE Chesslib.Mechanics.Article9Candidate 101 63 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics.Chess960Candidate 291 159 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Mechanics 0 0 excluded_unsafe_partial=0 axioms=[]
+AUDIT_MODULE Chesslib.Validation.OraclePrelude 29 10 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Validation.OracleMoves 91 27 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Validation.OracleMoveProofs 16 12 excluded_unsafe_partial=0 axioms=[propext]
+AUDIT_MODULE Chesslib.Validation.OracleBridgeCandidate 15 14 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Validation.OracleHistoryCounter 14 9 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.Validation.TransitionProofs 37 32 excluded_unsafe_partial=0 axioms=[propext, Quot.sound, Classical.choice]
+AUDIT_MODULE Chesslib.Validation.RepetitionProofs 36 25 excluded_unsafe_partial=0 axioms=[propext, Quot.sound, Classical.choice]
+AUDIT_MODULE Chesslib.Validation.ResidualProofs 51 39 excluded_unsafe_partial=0 axioms=[propext, Quot.sound, Classical.choice]
+AUDIT_MODULE Chesslib.Validation.Chess960Closure 58 48 excluded_unsafe_partial=0 axioms=[propext, Quot.sound, Classical.choice]
+AUDIT_MODULE Chesslib.Validation.DeadPositionProofs 92 68 excluded_unsafe_partial=0 axioms=[propext, Quot.sound, Classical.choice]
+AUDIT_MODULE Chesslib.Validation.WallProofs 76 62 excluded_unsafe_partial=0 axioms=[propext, Quot.sound, Classical.choice]
+AUDIT_MODULE Chesslib.Validation.NormativeClosure 5 3 excluded_unsafe_partial=0 axioms=[propext, Quot.sound]
+AUDIT_MODULE Chesslib.Validation.HistoricalContinuations 32 13 excluded_unsafe_partial=0 axioms=[propext, Classical.choice, Quot.sound]
+AUDIT_MODULE Chesslib.MechanicsQualified 0 0 excluded_unsafe_partial=0 axioms=[]
+AUDIT_MODULE Chesslib 0 0 excluded_unsafe_partial=0 axioms=[]
+ENVIRONMENT_AUDIT_OK modules=24 declarations=1820 theorems=879 excluded_unsafe_partial=5
+
+$ lake env lean validation/SourceScan.lean
+validation/EnvironmentAxiomAudit.lean:8: [unsafe] la liste autorisée. Les constantes unsafe/partial sont comptées séparément :
+validation/EnvironmentAxiomAudit.lean:60: [unsafe] logInfo m!"AUDIT_MODULE {mod} {names.size} {nThms} excluded_unsafe_partial={skipped} axioms={axs.toL
+validation/EnvironmentAxiomAudit.lean:61: [unsafe] logInfo m!"ENVIRONMENT_AUDIT_OK modules={modules.length} declarations={total} theorems={thms} exclud
+validation/SourceScan.lean:7: [sorry] ["sorry", "admit", "native_decide", "decide +native", "ofReduceBool", "axiom ",
+validation/SourceScan.lean:7: [admit] (même ligne : liste des marqueurs)
+validation/SourceScan.lean:7: [native_decide] (même ligne)
+validation/SourceScan.lean:7: [decide +native] (même ligne)
+validation/SourceScan.lean:7: [ofReduceBool] (même ligne)
+validation/SourceScan.lean:7: [axiom ] (même ligne)
+validation/SourceScan.lean:8: [implemented_by] "implemented_by", "@[extern", "unsafe", "skipKernelTC", "debug.", "opaque "]
+validation/SourceScan.lean:8: [@[extern] (même ligne)
+validation/SourceScan.lean:8: [unsafe] (même ligne)
+validation/SourceScan.lean:8: [skipKernelTC] (même ligne)
+validation/SourceScan.lean:8: [debug.] (même ligne)
+validation/SourceScan.lean:8: [opaque ] (même ligne)
+SCAN files=34 hits=15
+# Classement : 15/15 occurrences = liste de marqueurs du script ou mot « unsafe » d'un commentaire/libellé ; 0 dans Chesslib/.

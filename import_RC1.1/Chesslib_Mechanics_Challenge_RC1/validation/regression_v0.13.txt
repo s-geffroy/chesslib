@@ -1,0 +1,16 @@
+=== TemporalTests: exit=0 ===
+=== TerminalTests: exit=0 ===
+'Chesslib.M00.TerminalTests.corner_targets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.TerminalTests.corner_no_move' depends on axioms: [propext]
+'Chesslib.M00.TerminalTests.corner_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.TerminalTests.corner_pat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.TerminalTests.bare_only' depends on axioms: [propext]
+'Chesslib.M00.TerminalTests.bare_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.TerminalTests.bare_safe_black' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.TerminalTests.bare_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.M00.TerminalTests.bare_can_move' depends on axioms: [propext, Classical.choice, Quot.sound]
+=== OracleMoveProofs: exit=0 ===
+'nextDouble_iff' depends on axioms: [propext]
+'Chesslib.M00.OracleMoves.enemy_iff' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.OracleMoves.ep_iff' depends on axioms: [propext, Quot.sound]
+'Chesslib.M00.OracleMoves.promote_iff' depends on axioms: [propext, Quot.sound]

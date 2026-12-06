@@ -1,0 +1,4 @@
+[Event "Test Chesslib : prise en passant, sous-promotion, petit roque"]
+[Result "*"]
+
+1.e4 Nf6 2.e5 d5 3.exd6 e6 4.dxc7 Bd6 5.cxb8=N O-O *
