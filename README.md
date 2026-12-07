@@ -2,6 +2,8 @@
 
 *[Version française](README.fr.md)*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24920025.svg)](https://doi.org/10.5281/zenodo.24920025)
+
 A Lean 4 formalization of the mechanical rules of chess, orthodox and Chess960,
 following the FIDE Laws of Chess 2023: board geometry, legal moves, castling, en passant,
 promotion, game histories, repetitions, the 50/75-move counters, and intrinsic game
@@ -133,7 +135,10 @@ details.
 
 ## Citing
 
-See [`CITATION.cff`](CITATION.cff).
+The software is archived on Zenodo:
+[doi:10.5281/zenodo.24920025](https://doi.org/10.5281/zenodo.24920025) (all versions;
+version `1.0.0-rc2`: [doi:10.5281/zenodo.24920026](https://doi.org/10.5281/zenodo.24920026)).
+Citation metadata: [`CITATION.cff`](CITATION.cff).
 
 ## License
 

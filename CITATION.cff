@@ -13,6 +13,15 @@ authors:
   - family-names: Geffroy
     given-names: Sylvain
 version: 1.0.0-rc2
+date-released: "2026-12-07"
+doi: 10.5281/zenodo.24920025
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24920025
+    description: "Concept DOI (all versions), Zenodo"
+  - type: doi
+    value: 10.5281/zenodo.24920026
+    description: "Version 1.0.0-rc2, Zenodo"
 license:
   - Apache-2.0
   - CC-BY-4.0

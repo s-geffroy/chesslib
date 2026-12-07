@@ -2,6 +2,8 @@
 
 *[English version](README.md)*
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24920025.svg)](https://doi.org/10.5281/zenodo.24920025)
+
 Formalisation Lean 4 des règles mécaniques des échecs (orthodoxe et Chess960),
 d'après les Lois des échecs FIDE 2023 : géométrie, coups légaux, roque, prise en
 passant, promotion, historiques, répétitions, compteur des 50/75 coups, fins
@@ -78,6 +80,13 @@ Les noms de l'archive RC1.1 (`Chesslib.M00.*`, modules `*Candidate`,
 modification d'énoncé. La correspondance complète, ancien nom → nouveau nom, est dans
 [`validation/c2/rename_map.json`](validation/c2/rename_map.json) ; la vérification est
 décrite dans `Validation_Claude_Code_RC1.1/C2/README.md`.
+
+## Citer
+
+Le logiciel est archivé sur Zenodo :
+[doi:10.5281/zenodo.24920025](https://doi.org/10.5281/zenodo.24920025) (toutes versions ;
+version `1.0.0-rc2` : [doi:10.5281/zenodo.24920026](https://doi.org/10.5281/zenodo.24920026)).
+Métadonnées de citation : [`CITATION.cff`](CITATION.cff).
 
 ## Licence
 

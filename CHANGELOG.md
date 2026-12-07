@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0-rc2 — release candidate (unreleased)
+## 1.0.0-rc2 — release candidate (2026-12-07)
 
 Not certified against the FIDE Laws: the independent normative review (A2) is still open.
 The detailed reports, in French, are in `Validation_Claude_Code_RC1.1/`.
