@@ -14,6 +14,11 @@ Mechanics `1.0.0-rc1.1`.
 pas été revue par un tiers indépendant (réserve A2). Limites : section « Limites » du
 [README anglais](README.md#limitations) et `CHANGELOG.md`.
 
+**Vérifier soi-même :** [VERIFYING.fr.md](VERIFYING.fr.md) explique, pour des mathématiciens
+et des joueurs d'échecs qui ne connaissent pas Lean, comment vérifier les preuves, comment
+lire les définitions en regard des Lois et comment faire prouver la légalité de ses propres
+parties.
+
 ## Compilation
 
 ```bash

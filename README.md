@@ -14,6 +14,10 @@ Mathlib. It succeeds Chesslib Mechanics `1.0.0-rc1.1`.
 checked by the Lean kernel, but whether the definitions faithfully capture the Laws has
 not been reviewed by an independent third party. See [Limitations](#limitations).
 
+**Check it yourself:** [VERIFYING.md](VERIFYING.md) explains, for mathematicians and chess
+players new to Lean, how to check the proofs, how to read the definitions against the
+Laws, and how to have your own games proved legal.
+
 ## What is proved, and what is trusted
 
 - The rules are stated as relations: `Chesslib.Article3.LegalStep`,
