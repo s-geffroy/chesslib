@@ -33,12 +33,22 @@ jobs:
           sed -i "s|^rev = \".*\"|rev = \"${REV}\"|" downstream-ci/lakefile.toml
           grep -n '^rev' downstream-ci/lakefile.toml
           test ! -e downstream-ci/lake-manifest.json
-      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
-        with:
-          lake-package-directory: downstream-ci
-          auto-config: false
-          build: true
-          use-mathlib-cache: true
+      # lean-action exige un lake-manifest.json, absent d'un projet vierge : elan est
+      # installé directement (même installeur que lean-action, figé au commit de elan v4.5.0).
+      - name: elan
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/36ddaff586712bd1b667caf5ee2a55137eb5a89a/elan-init.sh |
+            sh -s -- -y --default-toolchain none --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Résolution des dépendances (lake update) et cache Mathlib
+        working-directory: downstream-ci
+        run: |
+          lake update
+          lake exe cache get
+          cat lake-manifest.json
+      - name: Compilation (lake build)
+        working-directory: downstream-ci
+        run: lake build
       - name: Axiomes (propext, Classical.choice, Quot.sound seulement)
         working-directory: downstream-ci
         run: |
