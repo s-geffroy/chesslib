@@ -170,11 +170,11 @@ The computations are run by the kernel itself (`decide +kernel`). Chesslib never
 bash validation/revalidate.sh "$PWD/my-check" lean    # about 30 minutes
 ```
 
-This runs the 21 numbered controls of the project: build, axiom audit, source scan,
-comparison with the RC1.1 sources, replay of the RC1.1 tests, declaration fingerprints, and
-every example game. It ends with `REVALIDATION_OK`, or with `REVALIDATION_FAILED` and a
-non-zero exit code. The `tools` group (`... tools`) additionally needs python-chess 1.11.2
-and Stockfish 19.
+This runs the 22 numbered controls of the project: build, axiom audit, source scan,
+comparison with the RC1.1 sources, replay of the RC1.1 tests, declaration fingerprints,
+every example game and the downstream example. It ends with `REVALIDATION_OK`, or with
+`REVALIDATION_FAILED` and a non-zero exit code. The `tools` group (`... tools`)
+additionally needs python-chess 1.11.2 and Stockfish 19.
 
 ---
 

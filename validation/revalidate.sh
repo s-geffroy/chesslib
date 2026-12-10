@@ -61,6 +61,10 @@ python3 -I -B $G/stockfish_mates.py --chess960 --generate 2 --lines | cmp - $G/s
 [ $rc = 0 ] && echo PGN2LEAN_REGEN_OK; exit $rc'
 # 2026-12-05 (E4) : test différentiel Chess960 (coups légaux Chesslib / python-chess), réduit.
 tools_g && run 24_chess960_differential lake env python3 -I -B validation/games/chess960_differential.py --lean "$(lean --print-prefix)/bin/lean" --games 20 --plies 60
+# 2026-12-10 : exemple de projet tiers (README, « Use Chesslib in your Lean project »),
+# élaboré contre la bibliothèque locale ; seuls les axiomes standards sont admis.
+# La résolution Lake depuis GitHub est testée par .github/workflows/downstream.yml.
+lean_g && run 25_downstream_example bash -c 'out=$(lake env lean examples/downstream/Downstream.lean) || exit 1; echo "$out"; [ "$(echo "$out" | grep -c "depends on axioms: \[propext, Classical.choice, Quot.sound\]")" = 3 ] && [ "$(echo "$out" | grep -c "depends on axioms")" = 3 ]'
 echo REVALIDATION_DONE | tee -a $L/00_summary.txt
 # Verdict global : tout contrôle en échec, un module non élaboré (02) ou une comparaison
 # d'oracle non identique (21) fait échouer le script.

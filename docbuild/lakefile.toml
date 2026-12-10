@@ -1,0 +1,22 @@
+# Nested project that builds the API documentation of Chesslib with doc-gen4
+# (setup recommended by doc-gen4's README, tag v4.35.0). It is not part of the Chesslib
+# package: `lake build` at the root ignores it.
+#
+# It shares the root packages directory, so running it writes into `../.lake/packages`
+# (doc-gen4 and its dependencies). It is run by `.github/workflows/docs.yml`:
+#   cd docbuild
+#   MATHLIB_NO_CACHE_ON_UPDATE=1 lake update doc-gen4
+#   lake build Chesslib:docs        # output: docbuild/.lake/build/doc/index.html
+name = "docbuild"
+reservoir = false
+version = "0.1.0"
+packagesDir = "../.lake/packages"
+
+[[require]]
+name = "doc-gen4"
+git = "https://github.com/leanprover/doc-gen4"
+rev = "v4.35.0"
+
+[[require]]
+name = "Chesslib"
+path = "../"

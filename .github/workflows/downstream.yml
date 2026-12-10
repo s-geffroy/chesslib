@@ -1,0 +1,47 @@
+# Projet tiers : vérifie qu'un projet Lean vierge peut dépendre de Chesslib par Lake
+# (README, « Use Chesslib in your Lean project »). Copie `examples/downstream/` hors de
+# l'arbre du paquet, fixe `rev` sur la révision testée, résout les dépendances depuis
+# GitHub, récupère le cache Mathlib, compile, puis contrôle les axiomes.
+name: Downstream use
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      rev:
+        description: "Révision de s-geffroy/chesslib à tester (tag, branche ou commit)"
+        required: true
+        default: "v1.0.0-rc2"
+
+permissions:
+  contents: read
+
+jobs:
+  downstream:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      REV: ${{ github.event_name == 'push' && github.ref_name || inputs.rev }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Projet vierge (copie de examples/downstream, rev = ${{ env.REV }})
+        run: |
+          cp -r examples/downstream downstream-ci
+          sed -i "s|^rev = \".*\"|rev = \"${REV}\"|" downstream-ci/lakefile.toml
+          grep -n '^rev' downstream-ci/lakefile.toml
+          test ! -e downstream-ci/lake-manifest.json
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1.7.1
+        with:
+          lake-package-directory: downstream-ci
+          auto-config: false
+          build: true
+          use-mathlib-cache: true
+      - name: Axiomes (propext, Classical.choice, Quot.sound seulement)
+        working-directory: downstream-ci
+        run: |
+          lake env lean Downstream.lean | tee axioms.txt
+          test "$(grep -c "depends on axioms" axioms.txt)" -eq 3
+          ! grep "depends on axioms" axioms.txt | grep -v "depends on axioms: \[propext, Classical.choice, Quot.sound\]"

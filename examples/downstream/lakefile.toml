@@ -1,0 +1,14 @@
+# Minimal downstream project depending on Chesslib (see README, "Use Chesslib in your
+# Lean project"). The CI workflow `.github/workflows/downstream.yml` builds a copy of this
+# directory in a fresh location, with `rev` set to the tag under test.
+name = "downstream"
+version = "0.1.0"
+defaultTargets = ["Downstream"]
+
+[[require]]
+name = "Chesslib"
+git = "https://github.com/s-geffroy/chesslib"
+rev = "v1.0.0-rc2"
+
+[[lean_lib]]
+name = "Downstream"

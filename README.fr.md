@@ -31,6 +31,67 @@ Validation complète : `bash validation/revalidate.sh "$PWD/<dossier>"` (groupes
 `lean`, `tools` ou `all` en second argument ; `tools` exige python-chess 1.11.2 et
 Stockfish 19).
 
+## Utiliser Chesslib dans votre projet Lean
+
+Déclarer Chesslib comme dépendance Lake, dans `lakefile.toml` :
+
+```toml
+[[require]]
+name = "Chesslib"
+git = "https://github.com/s-geffroy/chesslib"
+rev = "v1.0.0-rc2"
+```
+
+Puis :
+
+```bash
+lake update Chesslib    # résout Chesslib et sa Mathlib
+lake exe cache get      # Mathlib précompilée
+lake build
+```
+
+Conditions :
+- votre `lean-toolchain` doit être `leanprover/lean4:v4.35.0`, comme celui de Chesslib ;
+- ne déclarez pas une autre révision de Mathlib : votre projet reçoit celle que fixe
+  Chesslib.
+
+Choix de l'import :
+- `import Chesslib.Mechanics` : les relations FIDE seules (`Article3.LegalStep`,
+  `Article5.Checkmate`, `Article9.GameHistory`, `Chess960.LegalStep960`, …) ;
+- `import Chesslib.MechanicsQualified` : en plus, les adaptateurs exécutables et leurs
+  preuves d'équivalence, la validation de parties (`GameCheck`, `FenCheck`, …) et les mats
+  forcés.
+
+Exemple : 1.e4 est un coup légal, énoncé sur la relation FIDE et prouvé par un calcul du
+noyau.
+
+```lean
+import Chesslib.MechanicsQualified
+open Chesslib Article3 OracleMoves TransitionProofs GameCheck
+
+theorem e4_legal : LegalMove initialState (.ordinary (6,4) (4,4) none) := by
+  rw [← startInput_state]
+  exact (enumerate_orthodox startInput rfl _).mp (by decide +kernel)
+```
+
+Un projet complet se trouve dans [`examples/downstream/`](examples/downstream/). Il prouve
+aussi une partie terminée par un mat et réutilise un théorème de la bibliothèque. Le
+workflow CI `.github/workflows/downstream.yml` le compile à partir de zéro sur un tag de
+version.
+
+API publique : les déclarations testées par
+[`validation/PublicAPITest.lean`](validation/PublicAPITest.lean), les relations de
+`Chesslib.Mechanics` et les théorèmes de validation de parties (`GameCheck.game_*`,
+`FenCheck.fen_*`). Les autres noms sont internes et peuvent changer avant `1.0.0`.
+
+Documentation API : <https://s-geffroy.github.io/chesslib/>, générée par
+[doc-gen4](https://github.com/leanprover/doc-gen4) depuis la branche `main` (configuration
+dans `docbuild/`, workflow `.github/workflows/docs.yml`). Elle affiche les déclarations,
+elle ne vérifie rien.
+
+Si vous utilisez Chesslib, merci de la citer (voir [Citer](#citer)). Sa fidélité aux
+Règles de la FIDE n'est pas certifiée.
+
 ## Valider formellement une partie
 
 ```bash
