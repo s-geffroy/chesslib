@@ -1,0 +1,68 @@
+Chesslib.Article3.LegalStep (st : Chesslib.Article3.State) (m : Chesslib.Article3.Move)
+  (next : Chesslib.Article3.State) : Prop
+Chesslib.Chess960.LegalStep960 (p : Chesslib.Chess960.Position) (m : Chesslib.Article3.Move)
+  (q : Chesslib.Chess960.Position) : Prop
+Chesslib.TransitionProofs.enumerate_orthodox (i : Chesslib.OracleMoves.Input) (hv : i.variant = false)
+  (m : Chesslib.Article3.Move) : m ∈ Chesslib.TransitionProofs.legalMoves i ↔ Chesslib.Article3.LegalMove i.state m
+Chesslib.TransitionProofs.enumerate_960 (i : Chesslib.OracleMoves.Input) (hv : i.variant = true)
+  (m : Chesslib.Article3.Move) :
+  m ∈ Chesslib.TransitionProofs.legalMoves i ↔
+    Chesslib.Chess960.LegalMove960 (Chesslib.TransitionProofs.position960 i) m
+Chesslib.ResidualProofs.legalMoves_nodup (i : Chesslib.OracleMoves.Input) :
+  (Chesslib.TransitionProofs.legalMoves i).Nodup
+Chesslib.Chess960Closure.validRankSet_card : Chesslib.Chess960Closure.validRankSet.card = 960
+Chesslib.Chess960Closure.fromStart960_localDomain {p : Chesslib.Chess960.Position}
+  (h : Chesslib.Chess960.ReachableFromStart960 p) : Chesslib.Chess960.LocalDomain960 p
+Chesslib.OracleHistoryCounter.quietBool_eq (s : Chesslib.Article3.State) (m : Chesslib.Article3.Move) (n : ℕ) :
+  Chesslib.OracleHistoryCounter.quietBool s m n = Chesslib.Article9.nextQuiet s m n
+Chesslib.RepetitionProofs.countOrthodox_eq (past : List Chesslib.OracleMoves.Input) (i : Chesslib.OracleMoves.Input)
+  (hi : i.variant = false) (hp : ∀ j ∈ past, j.variant = false) :
+  Chesslib.RepetitionProofs.countOrthodox past i =
+    Chesslib.Article9.occurrences (List.map Chesslib.OracleMoves.Input.state past) i.state
+Chesslib.RepetitionProofs.count960_eq (past : List Chesslib.OracleMoves.Input) (i : Chesslib.OracleMoves.Input)
+  (hi : i.variant = true) (hp : ∀ j ∈ past, j.variant = true) :
+  Chesslib.RepetitionProofs.count960 past i =
+    Chesslib.Chess960.occurrences960 (List.map Chesslib.TransitionProofs.position960 past)
+      (Chesslib.TransitionProofs.position960 i)
+Chesslib.DeadProofs.bishopsOn_dead {s : Chesslib.Article3.State} {z : ℕ} (hb : Chesslib.DeadProofs.BishopsOn s.board z)
+  (hs : Chesslib.Article3.Safe s.board (Chesslib.Article3.other s.turn)) : Chesslib.Article5.DeadPosition s
+Chesslib.DeadProofs.loneKnight_dead {s : Chesslib.Article3.State} (hb : Chesslib.DeadProofs.LoneKnight s.board)
+  (hs : Chesslib.Article3.Safe s.board (Chesslib.Article3.other s.turn)) : Chesslib.Article5.DeadPosition s
+Chesslib.WallProofs.wall_dead {s : Chesslib.Article3.State} (h : Chesslib.WallProofs.WallState s) :
+  Chesslib.Article5.DeadPosition s
+Chesslib.WallProofs.wall960_dead {p : Chesslib.Chess960.Position} (hp : Chesslib.WallProofs.WallState p.state) :
+  Chesslib.Chess960.DeadPosition960 p
+Chesslib.CastleAudit.orthodox_castle_iff_960 (s : Chesslib.Article3.State) (w : Chesslib.Article3.Wing) :
+  Chesslib.Article3.LegalMove s (Chesslib.Article3.Move.castle w) ↔
+    Chesslib.Chess960.LegalMove960 { state := s, origin := fun x => Chesslib.CastleAudit.orthodoxOrigin }
+      (Chesslib.Article3.Move.castle w)
+Chesslib.NormativeClosure.opposite_moves {s t : Chesslib.Article3.State}
+  (h : Chesslib.Article9.RepetitionEquivalent s t) (m : Chesslib.Article3.Move) :
+  Chesslib.Article3.LegalMove (Chesslib.NormativeClosure.oppositeView s) m ↔
+    Chesslib.Article3.LegalMove (Chesslib.NormativeClosure.oppositeView t) m
+Chesslib.NormativeClosure.opposite_moves960 {p q : Chesslib.Chess960.Position}
+  (hp : ∀ (c : Chesslib.Article3.Color), (p.origin c).left < (p.origin c).king ∧ (p.origin c).king < (p.origin c).right)
+  (hq : ∀ (c : Chesslib.Article3.Color), (q.origin c).left < (q.origin c).king ∧ (q.origin c).king < (q.origin c).right)
+  (h : Chesslib.Chess960.RepetitionEquivalent960 p q) (m : Chesslib.Article3.Move) :
+  Chesslib.Chess960.LegalMove960 (Chesslib.NormativeClosure.oppositeView960 p) m ↔
+    Chesslib.Chess960.LegalMove960 (Chesslib.NormativeClosure.oppositeView960 q) m
+'Chesslib.Chess960Closure.validRankSet_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.TransitionProofs.enumerate_orthodox' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.TransitionProofs.enumerate_960' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chesslib.WallProofs.wall_dead' depends on axioms: [propext, Classical.choice, Quot.sound]
+Chesslib.HistoricalContinuations.historical_implies_abstract
+  {a : Chesslib.HistoricalContinuations.Context Chesslib.Article3.State} {c : Chesslib.Article3.Color}
+  (h : Chesslib.HistoricalContinuations.HistoricalMatePossible c a) : Chesslib.Article5.MatePossible c a.current
+Chesslib.HistoricalContinuations.historical_implies_abstract960
+  {a : Chesslib.HistoricalContinuations.Context Chesslib.Chess960.Position} {c : Chesslib.Article3.Color}
+  (h : Chesslib.HistoricalContinuations.HistoricalMatePossible960 c a) : Chesslib.Chess960.MatePossible960 c a.current
+Chesslib.HistoricalContinuations.dead_excludes_historical
+  {a : Chesslib.HistoricalContinuations.Context Chesslib.Article3.State}
+  (h : Chesslib.Article5.DeadPosition a.current) :
+  ¬Chesslib.HistoricalContinuations.HistoricalMatePossible Chesslib.Vendor.Chess.Side.white a ∧
+    ¬Chesslib.HistoricalContinuations.HistoricalMatePossible Chesslib.Vendor.Chess.Side.black a
+Chesslib.HistoricalContinuations.dead_excludes_historical960
+  {a : Chesslib.HistoricalContinuations.Context Chesslib.Chess960.Position}
+  (h : Chesslib.Chess960.DeadPosition960 a.current) :
+  ¬Chesslib.HistoricalContinuations.HistoricalMatePossible960 Chesslib.Vendor.Chess.Side.white a ∧
+    ¬Chesslib.HistoricalContinuations.HistoricalMatePossible960 Chesslib.Vendor.Chess.Side.black a

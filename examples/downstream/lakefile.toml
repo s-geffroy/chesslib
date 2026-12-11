@@ -8,7 +8,7 @@ defaultTargets = ["Downstream"]
 [[require]]
 name = "Chesslib"
 git = "https://github.com/s-geffroy/chesslib"
-rev = "v1.0.0-rc2"
+rev = "v1.0.0-rc3"
 
 [[lean_lib]]
 name = "Downstream"

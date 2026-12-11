@@ -1,0 +1,8 @@
+{
+  "traces": 13,
+  "synthetic_traces": 7,
+  "halfmoves": 273,
+  "zeroing": 117,
+  "divergences": [],
+  "lean_exit": 0
+}

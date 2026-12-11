@@ -1,0 +1,26 @@
+01_lake_build exit=0 1s
+02_elaborate_all exit=0 66s
+03_environment_axiom_audit exit=0 6s
+04_source_scan exit=0 1s
+05_compare_sources exit=0 4s
+06_replay_rc11 exit=0 27s
+09_replay_repetition exit=0 3s
+11_public_api exit=0 1s
+12_quickstart exit=0 2s
+13_library_axiom_report exit=0 1s
+14_differential exit=0 1s
+15_fingerprint exit=0 12s
+16_oracle_controls exit=0 3s
+17_oracle_history exit=0 2s
+18_oracle_repetition exit=0 8s
+19_oracle_moves exit=0 10s
+20_oracle_castle_wall exit=0 25s
+21_oracle_byte_compare identiques=15/15
+22_games exit=0 615s
+23_pgn2lean_regen exit=0 110s
+24_chess960_differential exit=0 181s
+25_downstream_example exit=0 4s
+26_cli_expected exit=0 2s
+27_cli_differential exit=0 659s
+REVALIDATION_DONE
+REVALIDATION_OK groupe=all

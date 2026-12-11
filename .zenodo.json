@@ -1,9 +1,9 @@
 {
   "title": "Chesslib: a Lean 4 formalization of the mechanical rules of chess (FIDE Laws 2023, orthodox and Chess960)",
   "upload_type": "software",
-  "version": "1.0.0-rc2",
+  "version": "1.0.0-rc3",
   "creators": [{"name": "Geffroy, Sylvain"}],
-  "description": "<p>Lean 4 formalization of the mechanical rules of chess, orthodox and Chess960, following the FIDE Laws of Chess 2023: geometry, legal moves, castling, en passant, promotion, game histories, repetitions, 50/75-move counters and intrinsic game endings. Executable move generators are proved equivalent to the rule relations; PGN/FEN games and Stockfish-proposed mating lines are validated by the Lean kernel (axioms propext, Classical.choice, Quot.sound only).</p><p><strong>Release candidate, not certified against the FIDE Laws</strong>: fidelity to the Laws has not been reviewed by an independent third party. Code under Apache-2.0, documentation under CC BY 4.0; third-party notices in NOTICE.</p>",
+  "description": "<p>Lean 4 formalization of the mechanical rules of chess, orthodox and Chess960, following the FIDE Laws of Chess 2023: geometry, legal moves, castling, en passant, promotion, game histories, repetitions, 50/75-move counters and intrinsic game endings. Executable move generators are proved equivalent to the rule relations; PGN/FEN games and Stockfish-proposed mating lines are validated by the Lean kernel (axioms propext, Classical.choice, Quot.sound only). Usable as a Lake dependency, with API documentation at https://s-geffroy.github.io/chesslib/; a command-line executable with JSON output serves programs in other languages.</p><p><strong>Release candidate, not certified against the FIDE Laws</strong>: fidelity to the Laws has not been reviewed by an independent third party. Code under Apache-2.0, documentation under CC BY 4.0; third-party notices in NOTICE.</p>",
   "license": "apache-2.0",
   "keywords": ["Lean 4", "formal verification", "chess", "Chess960", "FIDE Laws of Chess", "Mathlib"],
   "related_identifiers": [

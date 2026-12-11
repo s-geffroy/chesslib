@@ -7,7 +7,7 @@
 Formalisation Lean 4 des règles mécaniques des échecs (orthodoxe et Chess960),
 d'après les Lois des échecs FIDE 2023 : géométrie, coups légaux, roque, prise en
 passant, promotion, historiques, répétitions, compteur des 50/75 coups, fins
-intrinsèques. Version `1.0.0-rc2` (Lean 4.35.0, Mathlib), successeur de Chesslib
+intrinsèques. Version `1.0.0-rc3` (Lean 4.35.0, Mathlib), successeur de Chesslib
 Mechanics `1.0.0-rc1.1`.
 
 **Statut : version candidate, non certifiée FIDE.** La fidélité aux Lois des échecs n'a
@@ -39,7 +39,7 @@ Déclarer Chesslib comme dépendance Lake, dans `lakefile.toml` :
 [[require]]
 name = "Chesslib"
 git = "https://github.com/s-geffroy/chesslib"
-rev = "v1.0.0-rc2"
+rev = "v1.0.0-rc3"
 ```
 
 Puis :

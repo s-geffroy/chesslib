@@ -1,0 +1,19 @@
+⚠ [729/1510] Replayed Chesslib.Mechanics.Foundations
+warning: Chesslib/Mechanics/Foundations.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Chesslib/Mechanics/Foundations.lean: imports `Mathlib.Logic.Relation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (1510 jobs).
+OK   initial position: 20 legal moves
+OK   fool's mate
+OK   stalemate
+OK   en passant e5xf6
+OK   promotion c7xb8=Q
+OK   insufficient material K+B v K
+OK   Chess960 initial position: 19 legal moves
+OK   Chess960: castling on both sides, then mate (validation/games/chess960/castle_mate.pgn)
+OK   illegal move
+OK   no kings
+OK   side not to move in check
+OK   invalid FEN
+OK   usage
+cases=13 failures=0
+CLI_EXPECTED_OK

@@ -1,0 +1,11 @@
+{
+  "traces": 18,
+  "synthetic_pairs": 11,
+  "positions": 133,
+  "orthodox_positions": 40,
+  "chess960_positions": 93,
+  "third_occurrence": 26,
+  "fifth_occurrence": 5,
+  "divergences": [],
+  "lean_exit": 0
+}

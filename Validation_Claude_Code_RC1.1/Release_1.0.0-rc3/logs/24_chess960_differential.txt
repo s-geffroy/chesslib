@@ -1,0 +1,1 @@
+CHESS960_DIFFERENTIAL games=20 positions=1199 castling_moves_offered=23 divergences=0

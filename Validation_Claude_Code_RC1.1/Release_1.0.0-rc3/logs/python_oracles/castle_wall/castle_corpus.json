@@ -1,0 +1,11132 @@
+[
+  {
+    "id": 0,
+    "case": "0-1-047-base",
+    "fen": "1k6/8/8/8/8/8/8/R3K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 1,
+    "case": "0-1-047-attaque-tour-0",
+    "fen": "1k6/8/8/8/r7/8/8/R3K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 2,
+    "case": "0-1-047-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/R3K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 3,
+    "case": "0-1-047-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R3K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 4,
+    "case": "0-1-047-attaque-tour-3",
+    "fen": "1k6/8/8/8/3r4/8/8/R3K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 5,
+    "case": "0-1-047-attaque-tour-4",
+    "fen": "1k6/8/8/8/4r3/8/8/R3K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 6,
+    "case": "0-1-047-attaque-tour-5",
+    "fen": "1k6/8/8/8/5r2/8/8/R3K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 7,
+    "case": "0-1-047-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R3K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 8,
+    "case": "0-1-047-attaque-tour-7",
+    "fen": "1k6/8/8/8/7r/8/8/R3K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 9,
+    "case": "0-1-047-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN2K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 10,
+    "case": "0-1-047-obstacle-2",
+    "fen": "1k6/8/8/8/8/8/8/R1N1K2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 11,
+    "case": "0-1-047-obstacle-3",
+    "fen": "1k6/8/8/8/8/8/8/R2NK2R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 12,
+    "case": "0-1-047-obstacle-5",
+    "fen": "1k6/8/8/8/8/8/8/R3KN1R w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 13,
+    "case": "0-1-047-obstacle-6",
+    "fen": "1k6/8/8/8/8/8/8/R3K1NR w KQ - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 14,
+    "case": "0-1-047-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R3K2R w Q - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 15,
+    "case": "0-0-047-base",
+    "fen": "r3k2r/8/8/8/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 16,
+    "case": "0-0-047-attaque-tour-0",
+    "fen": "r3k2r/8/8/R7/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 17,
+    "case": "0-0-047-attaque-tour-1",
+    "fen": "r3k2r/8/8/1R6/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 18,
+    "case": "0-0-047-attaque-tour-2",
+    "fen": "r3k2r/8/8/2R5/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 19,
+    "case": "0-0-047-attaque-tour-3",
+    "fen": "r3k2r/8/8/3R4/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 20,
+    "case": "0-0-047-attaque-tour-4",
+    "fen": "r3k2r/8/8/4R3/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 21,
+    "case": "0-0-047-attaque-tour-5",
+    "fen": "r3k2r/8/8/5R2/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 22,
+    "case": "0-0-047-attaque-tour-6",
+    "fen": "r3k2r/8/8/6R1/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 23,
+    "case": "0-0-047-attaque-tour-7",
+    "fen": "r3k2r/8/8/7R/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 24,
+    "case": "0-0-047-obstacle-1",
+    "fen": "rn2k2r/8/8/8/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 25,
+    "case": "0-0-047-obstacle-2",
+    "fen": "r1n1k2r/8/8/8/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 26,
+    "case": "0-0-047-obstacle-3",
+    "fen": "r2nk2r/8/8/8/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 27,
+    "case": "0-0-047-obstacle-5",
+    "fen": "r3kn1r/8/8/8/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 28,
+    "case": "0-0-047-obstacle-6",
+    "fen": "r3k1nr/8/8/8/8/8/8/1K6 b kq - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 29,
+    "case": "0-0-047-droit-perdu",
+    "fen": "r3k2r/8/8/8/8/8/8/1K6 b q - 0 1",
+    "variant": false,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 30,
+    "case": "1-1-012-base",
+    "fen": "1k6/8/8/8/8/8/8/RKR5 w CA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 31,
+    "case": "1-1-012-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/RKR5 w CA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 32,
+    "case": "1-1-012-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/RKR5 w CA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 33,
+    "case": "1-1-012-attaque-tour-3",
+    "fen": "1k6/8/8/8/3r4/8/8/RKR5 w CA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 34,
+    "case": "1-1-012-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/RKR5 w CA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 35,
+    "case": "1-1-012-obstacle-3",
+    "fen": "1k6/8/8/8/8/8/8/RKRN4 w CA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 36,
+    "case": "1-1-012-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/RKR5 w A - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 37,
+    "case": "1-1-013-base",
+    "fen": "1k6/8/8/8/8/8/8/RK1R4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 38,
+    "case": "1-1-013-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/RK1R4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 39,
+    "case": "1-1-013-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/RK1R4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 40,
+    "case": "1-1-013-attaque-tour-4",
+    "fen": "1k6/8/8/8/4r3/8/8/RK1R4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 41,
+    "case": "1-1-013-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/RK1R4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 42,
+    "case": "1-1-013-obstacle-2",
+    "fen": "1k6/8/8/8/8/8/8/RKNR4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 43,
+    "case": "1-1-013-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/RK1R4 w A - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 44,
+    "case": "1-1-014-base",
+    "fen": "1k6/8/8/8/8/8/8/RK2R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 45,
+    "case": "1-1-014-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/RK2R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 46,
+    "case": "1-1-014-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/RK2R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 47,
+    "case": "1-1-014-attaque-tour-5",
+    "fen": "1k6/8/8/8/5r2/8/8/RK2R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 48,
+    "case": "1-1-014-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/RK2R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 49,
+    "case": "1-1-014-obstacle-2",
+    "fen": "1k6/8/8/8/8/8/8/RKN1R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 50,
+    "case": "1-1-014-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/RK2R3 w A - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 51,
+    "case": "1-1-015-base",
+    "fen": "1k6/8/8/8/8/8/8/RK3R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 52,
+    "case": "1-1-015-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/RK3R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 53,
+    "case": "1-1-015-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/RK3R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 54,
+    "case": "1-1-015-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/RK3R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 55,
+    "case": "1-1-015-obstacle-2",
+    "fen": "1k6/8/8/8/8/8/8/RKN2R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 56,
+    "case": "1-1-015-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/RK3R2 w A - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 57,
+    "case": "1-1-016-base",
+    "fen": "1k6/8/8/8/8/8/8/RK4R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 58,
+    "case": "1-1-016-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/RK4R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 59,
+    "case": "1-1-016-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/RK4R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 60,
+    "case": "1-1-016-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/RK4R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 61,
+    "case": "1-1-016-attaque-tour-7",
+    "fen": "1k6/8/8/8/7r/8/8/RK4R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 62,
+    "case": "1-1-016-obstacle-2",
+    "fen": "1k6/8/8/8/8/8/8/RKN3R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 63,
+    "case": "1-1-016-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/RK4R1 w A - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 64,
+    "case": "1-1-017-base",
+    "fen": "1k6/8/8/8/8/8/8/RK5R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 65,
+    "case": "1-1-017-attaque-tour-0",
+    "fen": "1k6/8/8/8/r7/8/8/RK5R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 66,
+    "case": "1-1-017-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/RK5R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 67,
+    "case": "1-1-017-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/RK5R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 68,
+    "case": "1-1-017-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/RK5R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 69,
+    "case": "1-1-017-obstacle-2",
+    "fen": "1k6/8/8/8/8/8/8/RKN4R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 70,
+    "case": "1-1-017-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/RK5R w A - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 71,
+    "case": "1-1-023-base",
+    "fen": "1k6/8/8/8/8/8/8/R1KR4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 72,
+    "case": "1-1-023-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R1KR4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 73,
+    "case": "1-1-023-attaque-tour-5",
+    "fen": "1k6/8/8/8/5r2/8/8/R1KR4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 74,
+    "case": "1-1-023-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R1KR4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 75,
+    "case": "1-1-023-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RNKR4 w DA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 76,
+    "case": "1-1-023-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R1KR4 w A - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 77,
+    "case": "1-1-024-base",
+    "fen": "1k6/8/8/8/8/8/8/R1K1R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 78,
+    "case": "1-1-024-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R1K1R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 79,
+    "case": "1-1-024-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R1K1R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 80,
+    "case": "1-1-024-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RNK1R3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 81,
+    "case": "1-1-024-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R1K1R3 w A - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 82,
+    "case": "1-1-025-base",
+    "fen": "1k6/8/8/8/8/8/8/R1K2R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 83,
+    "case": "1-1-025-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R1K2R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 84,
+    "case": "1-1-025-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R1K2R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 85,
+    "case": "1-1-025-attaque-tour-7",
+    "fen": "1k6/8/8/8/7r/8/8/R1K2R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 86,
+    "case": "1-1-025-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RNK2R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 87,
+    "case": "1-1-025-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R1K2R2 w A - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 88,
+    "case": "1-1-026-base",
+    "fen": "1k6/8/8/8/8/8/8/R1K3R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 89,
+    "case": "1-1-026-attaque-tour-0",
+    "fen": "1k6/8/8/8/r7/8/8/R1K3R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 90,
+    "case": "1-1-026-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R1K3R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 91,
+    "case": "1-1-026-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R1K3R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 92,
+    "case": "1-1-026-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RNK3R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 93,
+    "case": "1-1-026-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R1K3R1 w A - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 94,
+    "case": "1-1-027-base",
+    "fen": "1k6/8/8/8/8/8/8/R1K4R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 95,
+    "case": "1-1-027-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/R1K4R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 96,
+    "case": "1-1-027-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R1K4R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 97,
+    "case": "1-1-027-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R1K4R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 98,
+    "case": "1-1-027-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RNK4R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 99,
+    "case": "1-1-027-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R1K4R w A - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 100,
+    "case": "1-1-123-base",
+    "fen": "k7/8/8/8/8/8/8/1RKR4 w DB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 101,
+    "case": "1-1-123-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1RKR4 w DB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 102,
+    "case": "1-1-123-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1RKR4 w DB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 103,
+    "case": "1-1-123-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NRKR4 w DB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 104,
+    "case": "1-1-123-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1RKR4 w B - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 105,
+    "case": "1-1-124-base",
+    "fen": "k7/8/8/8/8/8/8/1RK1R3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 106,
+    "case": "1-1-124-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1RK1R3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 107,
+    "case": "1-1-124-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1RK1R3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 108,
+    "case": "1-1-124-attaque-tour-7",
+    "fen": "k7/8/8/8/7r/8/8/1RK1R3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 109,
+    "case": "1-1-124-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NRK1R3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 110,
+    "case": "1-1-124-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1RK1R3 w B - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 111,
+    "case": "1-1-125-base",
+    "fen": "k7/8/8/8/8/8/8/1RK2R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 112,
+    "case": "1-1-125-attaque-tour-0",
+    "fen": "k7/8/8/8/r7/8/8/1RK2R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 113,
+    "case": "1-1-125-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1RK2R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 114,
+    "case": "1-1-125-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1RK2R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 115,
+    "case": "1-1-125-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NRK2R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 116,
+    "case": "1-1-125-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1RK2R2 w B - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 117,
+    "case": "1-1-126-base",
+    "fen": "k7/8/8/8/8/8/8/1RK3R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 118,
+    "case": "1-1-126-attaque-tour-1",
+    "fen": "k7/8/8/8/1r6/8/8/1RK3R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 119,
+    "case": "1-1-126-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1RK3R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 120,
+    "case": "1-1-126-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1RK3R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 121,
+    "case": "1-1-126-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NRK3R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 122,
+    "case": "1-1-126-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1RK3R1 w B - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 123,
+    "case": "1-1-127-base",
+    "fen": "k7/8/8/8/8/8/8/1RK4R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 124,
+    "case": "1-1-127-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1RK4R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 125,
+    "case": "1-1-127-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1RK4R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 126,
+    "case": "1-1-127-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NRK4R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 127,
+    "case": "1-1-127-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1RK4R w B - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 128,
+    "case": "1-1-034-base",
+    "fen": "1k6/8/8/8/8/8/8/R2KR3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 129,
+    "case": "1-1-034-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R2KR3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 130,
+    "case": "1-1-034-attaque-tour-3",
+    "fen": "1k6/8/8/8/3r4/8/8/R2KR3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 131,
+    "case": "1-1-034-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R2KR3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 132,
+    "case": "1-1-034-attaque-tour-7",
+    "fen": "1k6/8/8/8/7r/8/8/R2KR3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 133,
+    "case": "1-1-034-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN1KR3 w EA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 134,
+    "case": "1-1-034-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R2KR3 w A - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 135,
+    "case": "1-1-035-base",
+    "fen": "1k6/8/8/8/8/8/8/R2K1R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 136,
+    "case": "1-1-035-attaque-tour-0",
+    "fen": "1k6/8/8/8/r7/8/8/R2K1R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 137,
+    "case": "1-1-035-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R2K1R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 138,
+    "case": "1-1-035-attaque-tour-3",
+    "fen": "1k6/8/8/8/3r4/8/8/R2K1R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 139,
+    "case": "1-1-035-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R2K1R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 140,
+    "case": "1-1-035-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN1K1R2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 141,
+    "case": "1-1-035-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R2K1R2 w A - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 142,
+    "case": "1-1-036-base",
+    "fen": "1k6/8/8/8/8/8/8/R2K2R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 143,
+    "case": "1-1-036-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/R2K2R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 144,
+    "case": "1-1-036-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R2K2R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 145,
+    "case": "1-1-036-attaque-tour-3",
+    "fen": "1k6/8/8/8/3r4/8/8/R2K2R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 146,
+    "case": "1-1-036-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R2K2R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 147,
+    "case": "1-1-036-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN1K2R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 148,
+    "case": "1-1-036-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R2K2R1 w A - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 149,
+    "case": "1-1-037-base",
+    "fen": "1k6/8/8/8/8/8/8/R2K3R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 150,
+    "case": "1-1-037-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R2K3R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 151,
+    "case": "1-1-037-attaque-tour-3",
+    "fen": "1k6/8/8/8/3r4/8/8/R2K3R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 152,
+    "case": "1-1-037-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R2K3R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 153,
+    "case": "1-1-037-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN1K3R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 154,
+    "case": "1-1-037-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R2K3R w A - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 155,
+    "case": "1-1-134-base",
+    "fen": "k7/8/8/8/8/8/8/1R1KR3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 156,
+    "case": "1-1-134-attaque-tour-0",
+    "fen": "k7/8/8/8/r7/8/8/1R1KR3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 157,
+    "case": "1-1-134-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R1KR3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 158,
+    "case": "1-1-134-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/1R1KR3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 159,
+    "case": "1-1-134-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R1KR3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 160,
+    "case": "1-1-134-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR1KR3 w EB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 161,
+    "case": "1-1-134-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R1KR3 w B - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 162,
+    "case": "1-1-135-base",
+    "fen": "k7/8/8/8/8/8/8/1R1K1R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 163,
+    "case": "1-1-135-attaque-tour-1",
+    "fen": "k7/8/8/8/1r6/8/8/1R1K1R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 164,
+    "case": "1-1-135-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R1K1R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 165,
+    "case": "1-1-135-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/1R1K1R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 166,
+    "case": "1-1-135-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R1K1R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 167,
+    "case": "1-1-135-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR1K1R2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 168,
+    "case": "1-1-135-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R1K1R2 w B - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 169,
+    "case": "1-1-136-base",
+    "fen": "k7/8/8/8/8/8/8/1R1K2R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 170,
+    "case": "1-1-136-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R1K2R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 171,
+    "case": "1-1-136-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/1R1K2R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 172,
+    "case": "1-1-136-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R1K2R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 173,
+    "case": "1-1-136-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR1K2R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 174,
+    "case": "1-1-136-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R1K2R1 w B - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 175,
+    "case": "1-1-137-base",
+    "fen": "k7/8/8/8/8/8/8/1R1K3R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 176,
+    "case": "1-1-137-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R1K3R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 177,
+    "case": "1-1-137-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/1R1K3R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 178,
+    "case": "1-1-137-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R1K3R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 179,
+    "case": "1-1-137-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR1K3R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 180,
+    "case": "1-1-137-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R1K3R w B - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 181,
+    "case": "1-1-234-base",
+    "fen": "k7/8/8/8/8/8/8/2RKR3 w EC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 182,
+    "case": "1-1-234-attaque-tour-1",
+    "fen": "k7/8/8/8/1r6/8/8/2RKR3 w EC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 183,
+    "case": "1-1-234-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2RKR3 w EC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 184,
+    "case": "1-1-234-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/2RKR3 w EC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 185,
+    "case": "1-1-234-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2RKR3 w EC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 186,
+    "case": "1-1-234-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1RKR3 w EC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 187,
+    "case": "1-1-234-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2RKR3 w C - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 188,
+    "case": "1-1-235-base",
+    "fen": "k7/8/8/8/8/8/8/2RK1R2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 189,
+    "case": "1-1-235-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2RK1R2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 190,
+    "case": "1-1-235-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/2RK1R2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 191,
+    "case": "1-1-235-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2RK1R2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 192,
+    "case": "1-1-235-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1RK1R2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 193,
+    "case": "1-1-235-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2RK1R2 w C - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 194,
+    "case": "1-1-236-base",
+    "fen": "k7/8/8/8/8/8/8/2RK2R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 195,
+    "case": "1-1-236-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2RK2R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 196,
+    "case": "1-1-236-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/2RK2R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 197,
+    "case": "1-1-236-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2RK2R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 198,
+    "case": "1-1-236-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1RK2R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 199,
+    "case": "1-1-236-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2RK2R1 w C - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 200,
+    "case": "1-1-237-base",
+    "fen": "k7/8/8/8/8/8/8/2RK3R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 201,
+    "case": "1-1-237-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2RK3R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 202,
+    "case": "1-1-237-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/2RK3R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 203,
+    "case": "1-1-237-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/2RK3R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 204,
+    "case": "1-1-237-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2RK3R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 205,
+    "case": "1-1-237-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1RK3R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 206,
+    "case": "1-1-237-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2RK3R w C - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 207,
+    "case": "1-1-045-base",
+    "fen": "1k6/8/8/8/8/8/8/R3KR2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 208,
+    "case": "1-1-045-attaque-tour-1",
+    "fen": "1k6/8/8/8/1r6/8/8/R3KR2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 209,
+    "case": "1-1-045-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R3KR2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 210,
+    "case": "1-1-045-attaque-tour-4",
+    "fen": "1k6/8/8/8/4r3/8/8/R3KR2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 211,
+    "case": "1-1-045-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R3KR2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 212,
+    "case": "1-1-045-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN2KR2 w FA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 213,
+    "case": "1-1-045-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R3KR2 w A - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 214,
+    "case": "1-1-046-base",
+    "fen": "1k6/8/8/8/8/8/8/R3K1R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 215,
+    "case": "1-1-046-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R3K1R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 216,
+    "case": "1-1-046-attaque-tour-4",
+    "fen": "1k6/8/8/8/4r3/8/8/R3K1R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 217,
+    "case": "1-1-046-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R3K1R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 218,
+    "case": "1-1-046-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN2K1R1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 219,
+    "case": "1-1-046-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R3K1R1 w A - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 220,
+    "case": "1-1-047-base",
+    "fen": "1k6/8/8/8/8/8/8/R3K2R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 221,
+    "case": "1-1-047-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R3K2R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 222,
+    "case": "1-1-047-attaque-tour-3",
+    "fen": "1k6/8/8/8/3r4/8/8/R3K2R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 223,
+    "case": "1-1-047-attaque-tour-4",
+    "fen": "1k6/8/8/8/4r3/8/8/R3K2R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 224,
+    "case": "1-1-047-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R3K2R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 225,
+    "case": "1-1-047-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN2K2R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 226,
+    "case": "1-1-047-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R3K2R w A - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 227,
+    "case": "1-1-145-base",
+    "fen": "k7/8/8/8/8/8/8/1R2KR2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 228,
+    "case": "1-1-145-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R2KR2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 229,
+    "case": "1-1-145-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/1R2KR2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 230,
+    "case": "1-1-145-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R2KR2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 231,
+    "case": "1-1-145-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR2KR2 w FB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 232,
+    "case": "1-1-145-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R2KR2 w B - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 233,
+    "case": "1-1-146-base",
+    "fen": "k7/8/8/8/8/8/8/1R2K1R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 234,
+    "case": "1-1-146-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R2K1R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 235,
+    "case": "1-1-146-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/1R2K1R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 236,
+    "case": "1-1-146-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/1R2K1R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 237,
+    "case": "1-1-146-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R2K1R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 238,
+    "case": "1-1-146-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR2K1R1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 239,
+    "case": "1-1-146-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R2K1R1 w B - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 240,
+    "case": "1-1-147-base",
+    "fen": "k7/8/8/8/8/8/8/1R2K2R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 241,
+    "case": "1-1-147-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R2K2R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 242,
+    "case": "1-1-147-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/1R2K2R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 243,
+    "case": "1-1-147-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R2K2R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 244,
+    "case": "1-1-147-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR2K2R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 245,
+    "case": "1-1-147-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R2K2R w B - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 246,
+    "case": "1-1-245-base",
+    "fen": "k7/8/8/8/8/8/8/2R1KR2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 247,
+    "case": "1-1-245-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2R1KR2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 248,
+    "case": "1-1-245-attaque-tour-3",
+    "fen": "k7/8/8/8/3r4/8/8/2R1KR2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 249,
+    "case": "1-1-245-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/2R1KR2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 250,
+    "case": "1-1-245-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2R1KR2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 251,
+    "case": "1-1-245-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1R1KR2 w FC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 252,
+    "case": "1-1-245-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2R1KR2 w C - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 253,
+    "case": "1-1-246-base",
+    "fen": "k7/8/8/8/8/8/8/2R1K1R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 254,
+    "case": "1-1-246-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2R1K1R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 255,
+    "case": "1-1-246-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/2R1K1R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 256,
+    "case": "1-1-246-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2R1K1R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 257,
+    "case": "1-1-246-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1R1K1R1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 258,
+    "case": "1-1-246-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2R1K1R1 w C - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 259,
+    "case": "1-1-247-base",
+    "fen": "k7/8/8/8/8/8/8/2R1K2R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 260,
+    "case": "1-1-247-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2R1K2R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 261,
+    "case": "1-1-247-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/2R1K2R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 262,
+    "case": "1-1-247-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/2R1K2R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 263,
+    "case": "1-1-247-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2R1K2R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 264,
+    "case": "1-1-247-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1R1K2R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 265,
+    "case": "1-1-247-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2R1K2R w C - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 266,
+    "case": "1-1-345-base",
+    "fen": "k7/8/8/8/8/8/8/3RKR2 w FD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 267,
+    "case": "1-1-345-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/3RKR2 w FD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 268,
+    "case": "1-1-345-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/3RKR2 w FD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 269,
+    "case": "1-1-345-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/3RKR2 w FD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 270,
+    "case": "1-1-345-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N2RKR2 w FD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 271,
+    "case": "1-1-345-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/3RKR2 w D - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 272,
+    "case": "1-1-346-base",
+    "fen": "k7/8/8/8/8/8/8/3RK1R1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 273,
+    "case": "1-1-346-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/3RK1R1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 274,
+    "case": "1-1-346-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/3RK1R1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 275,
+    "case": "1-1-346-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/3RK1R1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 276,
+    "case": "1-1-346-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/3RK1R1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 277,
+    "case": "1-1-346-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N2RK1R1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 278,
+    "case": "1-1-346-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/3RK1R1 w D - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 279,
+    "case": "1-1-347-base",
+    "fen": "k7/8/8/8/8/8/8/3RK2R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 280,
+    "case": "1-1-347-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/3RK2R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 281,
+    "case": "1-1-347-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/3RK2R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 282,
+    "case": "1-1-347-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/3RK2R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 283,
+    "case": "1-1-347-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N2RK2R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 284,
+    "case": "1-1-347-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/3RK2R w D - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 285,
+    "case": "1-1-056-base",
+    "fen": "1k6/8/8/8/8/8/8/R4KR1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 286,
+    "case": "1-1-056-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R4KR1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 287,
+    "case": "1-1-056-attaque-tour-3",
+    "fen": "1k6/8/8/8/3r4/8/8/R4KR1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 288,
+    "case": "1-1-056-attaque-tour-5",
+    "fen": "1k6/8/8/8/5r2/8/8/R4KR1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 289,
+    "case": "1-1-056-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R4KR1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 290,
+    "case": "1-1-056-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN3KR1 w GA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 291,
+    "case": "1-1-056-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R4KR1 w A - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 292,
+    "case": "1-1-057-base",
+    "fen": "1k6/8/8/8/8/8/8/R4K1R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 293,
+    "case": "1-1-057-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R4K1R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 294,
+    "case": "1-1-057-attaque-tour-4",
+    "fen": "1k6/8/8/8/4r3/8/8/R4K1R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 295,
+    "case": "1-1-057-attaque-tour-5",
+    "fen": "1k6/8/8/8/5r2/8/8/R4K1R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 296,
+    "case": "1-1-057-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R4K1R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 297,
+    "case": "1-1-057-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN3K1R w HA - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 298,
+    "case": "1-1-057-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R4K1R w A - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 299,
+    "case": "1-1-156-base",
+    "fen": "k7/8/8/8/8/8/8/1R3KR1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 300,
+    "case": "1-1-156-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R3KR1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 301,
+    "case": "1-1-156-attaque-tour-4",
+    "fen": "k7/8/8/8/4r3/8/8/1R3KR1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 302,
+    "case": "1-1-156-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/1R3KR1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 303,
+    "case": "1-1-156-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R3KR1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 304,
+    "case": "1-1-156-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR3KR1 w GB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 305,
+    "case": "1-1-156-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R3KR1 w B - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 306,
+    "case": "1-1-157-base",
+    "fen": "k7/8/8/8/8/8/8/1R3K1R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 307,
+    "case": "1-1-157-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R3K1R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 308,
+    "case": "1-1-157-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/1R3K1R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 309,
+    "case": "1-1-157-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R3K1R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 310,
+    "case": "1-1-157-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR3K1R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 311,
+    "case": "1-1-157-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R3K1R w B - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 312,
+    "case": "1-1-256-base",
+    "fen": "k7/8/8/8/8/8/8/2R2KR1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 313,
+    "case": "1-1-256-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2R2KR1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 314,
+    "case": "1-1-256-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/2R2KR1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 315,
+    "case": "1-1-256-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2R2KR1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 316,
+    "case": "1-1-256-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1R2KR1 w GC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 317,
+    "case": "1-1-256-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2R2KR1 w C - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 318,
+    "case": "1-1-257-base",
+    "fen": "k7/8/8/8/8/8/8/2R2K1R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 319,
+    "case": "1-1-257-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2R2K1R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 320,
+    "case": "1-1-257-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/2R2K1R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 321,
+    "case": "1-1-257-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2R2K1R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 322,
+    "case": "1-1-257-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1R2K1R w HC - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 323,
+    "case": "1-1-257-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2R2K1R w C - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 324,
+    "case": "1-1-356-base",
+    "fen": "k7/8/8/8/8/8/8/3R1KR1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 325,
+    "case": "1-1-356-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/3R1KR1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 326,
+    "case": "1-1-356-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/3R1KR1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 327,
+    "case": "1-1-356-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/3R1KR1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 328,
+    "case": "1-1-356-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N2R1KR1 w GD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 329,
+    "case": "1-1-356-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/3R1KR1 w D - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 330,
+    "case": "1-1-357-base",
+    "fen": "k7/8/8/8/8/8/8/3R1K1R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 331,
+    "case": "1-1-357-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/3R1K1R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 332,
+    "case": "1-1-357-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/3R1K1R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 333,
+    "case": "1-1-357-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/3R1K1R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 334,
+    "case": "1-1-357-attaque-tour-7",
+    "fen": "k7/8/8/8/7r/8/8/3R1K1R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 335,
+    "case": "1-1-357-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N2R1K1R w HD - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 336,
+    "case": "1-1-357-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/3R1K1R w D - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 337,
+    "case": "1-1-456-base",
+    "fen": "k7/8/8/8/8/8/8/4RKR1 w GE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 338,
+    "case": "1-1-456-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/4RKR1 w GE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 339,
+    "case": "1-1-456-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/4RKR1 w GE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 340,
+    "case": "1-1-456-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/4RKR1 w GE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 341,
+    "case": "1-1-456-attaque-tour-7",
+    "fen": "k7/8/8/8/7r/8/8/4RKR1 w GE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 342,
+    "case": "1-1-456-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N3RKR1 w GE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 343,
+    "case": "1-1-456-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/4RKR1 w E - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 344,
+    "case": "1-1-457-base",
+    "fen": "k7/8/8/8/8/8/8/4RK1R w HE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 345,
+    "case": "1-1-457-attaque-tour-0",
+    "fen": "k7/8/8/8/r7/8/8/4RK1R w HE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 346,
+    "case": "1-1-457-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/4RK1R w HE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 347,
+    "case": "1-1-457-attaque-tour-5",
+    "fen": "k7/8/8/8/5r2/8/8/4RK1R w HE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 348,
+    "case": "1-1-457-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/4RK1R w HE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 349,
+    "case": "1-1-457-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N3RK1R w HE - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 350,
+    "case": "1-1-457-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/4RK1R w E - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 351,
+    "case": "1-1-067-base",
+    "fen": "1k6/8/8/8/8/8/8/R5KR w HA - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 352,
+    "case": "1-1-067-attaque-tour-2",
+    "fen": "1k6/8/8/8/2r5/8/8/R5KR w HA - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 353,
+    "case": "1-1-067-attaque-tour-5",
+    "fen": "1k6/8/8/8/5r2/8/8/R5KR w HA - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 354,
+    "case": "1-1-067-attaque-tour-6",
+    "fen": "1k6/8/8/8/6r1/8/8/R5KR w HA - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 355,
+    "case": "1-1-067-obstacle-1",
+    "fen": "1k6/8/8/8/8/8/8/RN4KR w HA - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 356,
+    "case": "1-1-067-droit-perdu",
+    "fen": "1k6/8/8/8/8/8/8/R5KR w A - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 357,
+    "case": "1-1-167-base",
+    "fen": "k7/8/8/8/8/8/8/1R4KR w HB - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 358,
+    "case": "1-1-167-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/1R4KR w HB - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 359,
+    "case": "1-1-167-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/1R4KR w HB - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 360,
+    "case": "1-1-167-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/NR4KR w HB - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 361,
+    "case": "1-1-167-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/1R4KR w B - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 362,
+    "case": "1-1-267-base",
+    "fen": "k7/8/8/8/8/8/8/2R3KR w HC - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 363,
+    "case": "1-1-267-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/2R3KR w HC - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 364,
+    "case": "1-1-267-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/2R3KR w HC - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 365,
+    "case": "1-1-267-attaque-tour-7",
+    "fen": "k7/8/8/8/7r/8/8/2R3KR w HC - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 366,
+    "case": "1-1-267-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N1R3KR w HC - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 367,
+    "case": "1-1-267-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/2R3KR w C - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 368,
+    "case": "1-1-367-base",
+    "fen": "k7/8/8/8/8/8/8/3R2KR w HD - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 369,
+    "case": "1-1-367-attaque-tour-0",
+    "fen": "k7/8/8/8/r7/8/8/3R2KR w HD - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 370,
+    "case": "1-1-367-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/3R2KR w HD - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 371,
+    "case": "1-1-367-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/3R2KR w HD - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 372,
+    "case": "1-1-367-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N2R2KR w HD - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 373,
+    "case": "1-1-367-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/3R2KR w D - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 374,
+    "case": "1-1-467-base",
+    "fen": "k7/8/8/8/8/8/8/4R1KR w HE - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 375,
+    "case": "1-1-467-attaque-tour-1",
+    "fen": "k7/8/8/8/1r6/8/8/4R1KR w HE - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 376,
+    "case": "1-1-467-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/4R1KR w HE - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 377,
+    "case": "1-1-467-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/4R1KR w HE - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 378,
+    "case": "1-1-467-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N3R1KR w HE - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 379,
+    "case": "1-1-467-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/4R1KR w E - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 380,
+    "case": "1-1-567-base",
+    "fen": "k7/8/8/8/8/8/8/5RKR w HF - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 381,
+    "case": "1-1-567-attaque-tour-2",
+    "fen": "k7/8/8/8/2r5/8/8/5RKR w HF - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 382,
+    "case": "1-1-567-attaque-tour-6",
+    "fen": "k7/8/8/8/6r1/8/8/5RKR w HF - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 383,
+    "case": "1-1-567-obstacle-0",
+    "fen": "k7/8/8/8/8/8/8/N4RKR w HF - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 384,
+    "case": "1-1-567-droit-perdu",
+    "fen": "k7/8/8/8/8/8/8/5RKR w F - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 385,
+    "case": "1-0-012-base",
+    "fen": "rkr5/8/8/8/8/8/8/1K6 b ca - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 386,
+    "case": "1-0-012-attaque-tour-1",
+    "fen": "rkr5/8/8/1R6/8/8/8/1K6 b ca - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 387,
+    "case": "1-0-012-attaque-tour-2",
+    "fen": "rkr5/8/8/2R5/8/8/8/1K6 b ca - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 388,
+    "case": "1-0-012-attaque-tour-3",
+    "fen": "rkr5/8/8/3R4/8/8/8/1K6 b ca - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 389,
+    "case": "1-0-012-attaque-tour-6",
+    "fen": "rkr5/8/8/6R1/8/8/8/1K6 b ca - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 390,
+    "case": "1-0-012-obstacle-3",
+    "fen": "rkrn4/8/8/8/8/8/8/1K6 b ca - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 391,
+    "case": "1-0-012-droit-perdu",
+    "fen": "rkr5/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      2
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 392,
+    "case": "1-0-013-base",
+    "fen": "rk1r4/8/8/8/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 393,
+    "case": "1-0-013-attaque-tour-1",
+    "fen": "rk1r4/8/8/1R6/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 394,
+    "case": "1-0-013-attaque-tour-2",
+    "fen": "rk1r4/8/8/2R5/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 395,
+    "case": "1-0-013-attaque-tour-4",
+    "fen": "rk1r4/8/8/4R3/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 396,
+    "case": "1-0-013-attaque-tour-6",
+    "fen": "rk1r4/8/8/6R1/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 397,
+    "case": "1-0-013-obstacle-2",
+    "fen": "rknr4/8/8/8/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 398,
+    "case": "1-0-013-droit-perdu",
+    "fen": "rk1r4/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 399,
+    "case": "1-0-014-base",
+    "fen": "rk2r3/8/8/8/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 400,
+    "case": "1-0-014-attaque-tour-1",
+    "fen": "rk2r3/8/8/1R6/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 401,
+    "case": "1-0-014-attaque-tour-2",
+    "fen": "rk2r3/8/8/2R5/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 402,
+    "case": "1-0-014-attaque-tour-5",
+    "fen": "rk2r3/8/8/5R2/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 403,
+    "case": "1-0-014-attaque-tour-6",
+    "fen": "rk2r3/8/8/6R1/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 404,
+    "case": "1-0-014-obstacle-2",
+    "fen": "rkn1r3/8/8/8/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 405,
+    "case": "1-0-014-droit-perdu",
+    "fen": "rk2r3/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 406,
+    "case": "1-0-015-base",
+    "fen": "rk3r2/8/8/8/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 407,
+    "case": "1-0-015-attaque-tour-1",
+    "fen": "rk3r2/8/8/1R6/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 408,
+    "case": "1-0-015-attaque-tour-2",
+    "fen": "rk3r2/8/8/2R5/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 409,
+    "case": "1-0-015-attaque-tour-6",
+    "fen": "rk3r2/8/8/6R1/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 410,
+    "case": "1-0-015-obstacle-2",
+    "fen": "rkn2r2/8/8/8/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 411,
+    "case": "1-0-015-droit-perdu",
+    "fen": "rk3r2/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 412,
+    "case": "1-0-016-base",
+    "fen": "rk4r1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 413,
+    "case": "1-0-016-attaque-tour-1",
+    "fen": "rk4r1/8/8/1R6/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 414,
+    "case": "1-0-016-attaque-tour-2",
+    "fen": "rk4r1/8/8/2R5/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 415,
+    "case": "1-0-016-attaque-tour-6",
+    "fen": "rk4r1/8/8/6R1/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 416,
+    "case": "1-0-016-attaque-tour-7",
+    "fen": "rk4r1/8/8/7R/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 417,
+    "case": "1-0-016-obstacle-2",
+    "fen": "rkn3r1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 418,
+    "case": "1-0-016-droit-perdu",
+    "fen": "rk4r1/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 419,
+    "case": "1-0-017-base",
+    "fen": "rk5r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 420,
+    "case": "1-0-017-attaque-tour-0",
+    "fen": "rk5r/8/8/R7/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 421,
+    "case": "1-0-017-attaque-tour-1",
+    "fen": "rk5r/8/8/1R6/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 422,
+    "case": "1-0-017-attaque-tour-2",
+    "fen": "rk5r/8/8/2R5/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 423,
+    "case": "1-0-017-attaque-tour-6",
+    "fen": "rk5r/8/8/6R1/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 424,
+    "case": "1-0-017-obstacle-2",
+    "fen": "rkn4r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 425,
+    "case": "1-0-017-droit-perdu",
+    "fen": "rk5r/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      1,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 426,
+    "case": "1-0-023-base",
+    "fen": "r1kr4/8/8/8/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 427,
+    "case": "1-0-023-attaque-tour-2",
+    "fen": "r1kr4/8/8/2R5/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 428,
+    "case": "1-0-023-attaque-tour-5",
+    "fen": "r1kr4/8/8/5R2/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 429,
+    "case": "1-0-023-attaque-tour-6",
+    "fen": "r1kr4/8/8/6R1/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 430,
+    "case": "1-0-023-obstacle-1",
+    "fen": "rnkr4/8/8/8/8/8/8/1K6 b da - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 431,
+    "case": "1-0-023-droit-perdu",
+    "fen": "r1kr4/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 432,
+    "case": "1-0-024-base",
+    "fen": "r1k1r3/8/8/8/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 433,
+    "case": "1-0-024-attaque-tour-2",
+    "fen": "r1k1r3/8/8/2R5/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 434,
+    "case": "1-0-024-attaque-tour-6",
+    "fen": "r1k1r3/8/8/6R1/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 435,
+    "case": "1-0-024-obstacle-1",
+    "fen": "rnk1r3/8/8/8/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 436,
+    "case": "1-0-024-droit-perdu",
+    "fen": "r1k1r3/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 437,
+    "case": "1-0-025-base",
+    "fen": "r1k2r2/8/8/8/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 438,
+    "case": "1-0-025-attaque-tour-2",
+    "fen": "r1k2r2/8/8/2R5/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 439,
+    "case": "1-0-025-attaque-tour-6",
+    "fen": "r1k2r2/8/8/6R1/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 440,
+    "case": "1-0-025-attaque-tour-7",
+    "fen": "r1k2r2/8/8/7R/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 441,
+    "case": "1-0-025-obstacle-1",
+    "fen": "rnk2r2/8/8/8/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 442,
+    "case": "1-0-025-droit-perdu",
+    "fen": "r1k2r2/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 443,
+    "case": "1-0-026-base",
+    "fen": "r1k3r1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 444,
+    "case": "1-0-026-attaque-tour-0",
+    "fen": "r1k3r1/8/8/R7/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 445,
+    "case": "1-0-026-attaque-tour-2",
+    "fen": "r1k3r1/8/8/2R5/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 446,
+    "case": "1-0-026-attaque-tour-6",
+    "fen": "r1k3r1/8/8/6R1/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 447,
+    "case": "1-0-026-obstacle-1",
+    "fen": "rnk3r1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 448,
+    "case": "1-0-026-droit-perdu",
+    "fen": "r1k3r1/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 449,
+    "case": "1-0-027-base",
+    "fen": "r1k4r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 450,
+    "case": "1-0-027-attaque-tour-1",
+    "fen": "r1k4r/8/8/1R6/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 451,
+    "case": "1-0-027-attaque-tour-2",
+    "fen": "r1k4r/8/8/2R5/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 452,
+    "case": "1-0-027-attaque-tour-6",
+    "fen": "r1k4r/8/8/6R1/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 453,
+    "case": "1-0-027-obstacle-1",
+    "fen": "rnk4r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 454,
+    "case": "1-0-027-droit-perdu",
+    "fen": "r1k4r/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 455,
+    "case": "1-0-123-base",
+    "fen": "1rkr4/8/8/8/8/8/8/K7 b db - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 456,
+    "case": "1-0-123-attaque-tour-2",
+    "fen": "1rkr4/8/8/2R5/8/8/8/K7 b db - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 457,
+    "case": "1-0-123-attaque-tour-6",
+    "fen": "1rkr4/8/8/6R1/8/8/8/K7 b db - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 458,
+    "case": "1-0-123-obstacle-0",
+    "fen": "nrkr4/8/8/8/8/8/8/K7 b db - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 459,
+    "case": "1-0-123-droit-perdu",
+    "fen": "1rkr4/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      3
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 460,
+    "case": "1-0-124-base",
+    "fen": "1rk1r3/8/8/8/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 461,
+    "case": "1-0-124-attaque-tour-2",
+    "fen": "1rk1r3/8/8/2R5/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 462,
+    "case": "1-0-124-attaque-tour-6",
+    "fen": "1rk1r3/8/8/6R1/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 463,
+    "case": "1-0-124-attaque-tour-7",
+    "fen": "1rk1r3/8/8/7R/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 464,
+    "case": "1-0-124-obstacle-0",
+    "fen": "nrk1r3/8/8/8/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 465,
+    "case": "1-0-124-droit-perdu",
+    "fen": "1rk1r3/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 466,
+    "case": "1-0-125-base",
+    "fen": "1rk2r2/8/8/8/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 467,
+    "case": "1-0-125-attaque-tour-0",
+    "fen": "1rk2r2/8/8/R7/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 468,
+    "case": "1-0-125-attaque-tour-2",
+    "fen": "1rk2r2/8/8/2R5/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 469,
+    "case": "1-0-125-attaque-tour-6",
+    "fen": "1rk2r2/8/8/6R1/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 470,
+    "case": "1-0-125-obstacle-0",
+    "fen": "nrk2r2/8/8/8/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 471,
+    "case": "1-0-125-droit-perdu",
+    "fen": "1rk2r2/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 472,
+    "case": "1-0-126-base",
+    "fen": "1rk3r1/8/8/8/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 473,
+    "case": "1-0-126-attaque-tour-1",
+    "fen": "1rk3r1/8/8/1R6/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 474,
+    "case": "1-0-126-attaque-tour-2",
+    "fen": "1rk3r1/8/8/2R5/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 475,
+    "case": "1-0-126-attaque-tour-6",
+    "fen": "1rk3r1/8/8/6R1/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 476,
+    "case": "1-0-126-obstacle-0",
+    "fen": "nrk3r1/8/8/8/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 477,
+    "case": "1-0-126-droit-perdu",
+    "fen": "1rk3r1/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 478,
+    "case": "1-0-127-base",
+    "fen": "1rk4r/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 479,
+    "case": "1-0-127-attaque-tour-2",
+    "fen": "1rk4r/8/8/2R5/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 480,
+    "case": "1-0-127-attaque-tour-6",
+    "fen": "1rk4r/8/8/6R1/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 481,
+    "case": "1-0-127-obstacle-0",
+    "fen": "nrk4r/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 482,
+    "case": "1-0-127-droit-perdu",
+    "fen": "1rk4r/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 483,
+    "case": "1-0-034-base",
+    "fen": "r2kr3/8/8/8/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 484,
+    "case": "1-0-034-attaque-tour-2",
+    "fen": "r2kr3/8/8/2R5/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 485,
+    "case": "1-0-034-attaque-tour-3",
+    "fen": "r2kr3/8/8/3R4/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 486,
+    "case": "1-0-034-attaque-tour-6",
+    "fen": "r2kr3/8/8/6R1/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 487,
+    "case": "1-0-034-attaque-tour-7",
+    "fen": "r2kr3/8/8/7R/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 488,
+    "case": "1-0-034-obstacle-1",
+    "fen": "rn1kr3/8/8/8/8/8/8/1K6 b ea - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 489,
+    "case": "1-0-034-droit-perdu",
+    "fen": "r2kr3/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 490,
+    "case": "1-0-035-base",
+    "fen": "r2k1r2/8/8/8/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 491,
+    "case": "1-0-035-attaque-tour-0",
+    "fen": "r2k1r2/8/8/R7/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 492,
+    "case": "1-0-035-attaque-tour-2",
+    "fen": "r2k1r2/8/8/2R5/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 493,
+    "case": "1-0-035-attaque-tour-3",
+    "fen": "r2k1r2/8/8/3R4/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 494,
+    "case": "1-0-035-attaque-tour-6",
+    "fen": "r2k1r2/8/8/6R1/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 495,
+    "case": "1-0-035-obstacle-1",
+    "fen": "rn1k1r2/8/8/8/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 496,
+    "case": "1-0-035-droit-perdu",
+    "fen": "r2k1r2/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 497,
+    "case": "1-0-036-base",
+    "fen": "r2k2r1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 498,
+    "case": "1-0-036-attaque-tour-1",
+    "fen": "r2k2r1/8/8/1R6/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 499,
+    "case": "1-0-036-attaque-tour-2",
+    "fen": "r2k2r1/8/8/2R5/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 500,
+    "case": "1-0-036-attaque-tour-3",
+    "fen": "r2k2r1/8/8/3R4/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 501,
+    "case": "1-0-036-attaque-tour-6",
+    "fen": "r2k2r1/8/8/6R1/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 502,
+    "case": "1-0-036-obstacle-1",
+    "fen": "rn1k2r1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 503,
+    "case": "1-0-036-droit-perdu",
+    "fen": "r2k2r1/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 504,
+    "case": "1-0-037-base",
+    "fen": "r2k3r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 505,
+    "case": "1-0-037-attaque-tour-2",
+    "fen": "r2k3r/8/8/2R5/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 506,
+    "case": "1-0-037-attaque-tour-3",
+    "fen": "r2k3r/8/8/3R4/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 507,
+    "case": "1-0-037-attaque-tour-6",
+    "fen": "r2k3r/8/8/6R1/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 508,
+    "case": "1-0-037-obstacle-1",
+    "fen": "rn1k3r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 509,
+    "case": "1-0-037-droit-perdu",
+    "fen": "r2k3r/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 510,
+    "case": "1-0-134-base",
+    "fen": "1r1kr3/8/8/8/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 511,
+    "case": "1-0-134-attaque-tour-0",
+    "fen": "1r1kr3/8/8/R7/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 512,
+    "case": "1-0-134-attaque-tour-2",
+    "fen": "1r1kr3/8/8/2R5/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 513,
+    "case": "1-0-134-attaque-tour-3",
+    "fen": "1r1kr3/8/8/3R4/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 514,
+    "case": "1-0-134-attaque-tour-6",
+    "fen": "1r1kr3/8/8/6R1/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 515,
+    "case": "1-0-134-obstacle-0",
+    "fen": "nr1kr3/8/8/8/8/8/8/K7 b eb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 516,
+    "case": "1-0-134-droit-perdu",
+    "fen": "1r1kr3/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 517,
+    "case": "1-0-135-base",
+    "fen": "1r1k1r2/8/8/8/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 518,
+    "case": "1-0-135-attaque-tour-1",
+    "fen": "1r1k1r2/8/8/1R6/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 519,
+    "case": "1-0-135-attaque-tour-2",
+    "fen": "1r1k1r2/8/8/2R5/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 520,
+    "case": "1-0-135-attaque-tour-3",
+    "fen": "1r1k1r2/8/8/3R4/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 521,
+    "case": "1-0-135-attaque-tour-6",
+    "fen": "1r1k1r2/8/8/6R1/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 522,
+    "case": "1-0-135-obstacle-0",
+    "fen": "nr1k1r2/8/8/8/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 523,
+    "case": "1-0-135-droit-perdu",
+    "fen": "1r1k1r2/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 524,
+    "case": "1-0-136-base",
+    "fen": "1r1k2r1/8/8/8/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 525,
+    "case": "1-0-136-attaque-tour-2",
+    "fen": "1r1k2r1/8/8/2R5/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 526,
+    "case": "1-0-136-attaque-tour-3",
+    "fen": "1r1k2r1/8/8/3R4/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 527,
+    "case": "1-0-136-attaque-tour-6",
+    "fen": "1r1k2r1/8/8/6R1/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 528,
+    "case": "1-0-136-obstacle-0",
+    "fen": "nr1k2r1/8/8/8/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 529,
+    "case": "1-0-136-droit-perdu",
+    "fen": "1r1k2r1/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 530,
+    "case": "1-0-137-base",
+    "fen": "1r1k3r/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 531,
+    "case": "1-0-137-attaque-tour-2",
+    "fen": "1r1k3r/8/8/2R5/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 532,
+    "case": "1-0-137-attaque-tour-3",
+    "fen": "1r1k3r/8/8/3R4/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 533,
+    "case": "1-0-137-attaque-tour-6",
+    "fen": "1r1k3r/8/8/6R1/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 534,
+    "case": "1-0-137-obstacle-0",
+    "fen": "nr1k3r/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 535,
+    "case": "1-0-137-droit-perdu",
+    "fen": "1r1k3r/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 536,
+    "case": "1-0-234-base",
+    "fen": "2rkr3/8/8/8/8/8/8/K7 b ec - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 537,
+    "case": "1-0-234-attaque-tour-1",
+    "fen": "2rkr3/8/8/1R6/8/8/8/K7 b ec - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 538,
+    "case": "1-0-234-attaque-tour-2",
+    "fen": "2rkr3/8/8/2R5/8/8/8/K7 b ec - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 539,
+    "case": "1-0-234-attaque-tour-3",
+    "fen": "2rkr3/8/8/3R4/8/8/8/K7 b ec - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 540,
+    "case": "1-0-234-attaque-tour-6",
+    "fen": "2rkr3/8/8/6R1/8/8/8/K7 b ec - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 541,
+    "case": "1-0-234-obstacle-0",
+    "fen": "n1rkr3/8/8/8/8/8/8/K7 b ec - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 542,
+    "case": "1-0-234-droit-perdu",
+    "fen": "2rkr3/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      4
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 543,
+    "case": "1-0-235-base",
+    "fen": "2rk1r2/8/8/8/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 544,
+    "case": "1-0-235-attaque-tour-2",
+    "fen": "2rk1r2/8/8/2R5/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 545,
+    "case": "1-0-235-attaque-tour-3",
+    "fen": "2rk1r2/8/8/3R4/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 546,
+    "case": "1-0-235-attaque-tour-6",
+    "fen": "2rk1r2/8/8/6R1/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 547,
+    "case": "1-0-235-obstacle-0",
+    "fen": "n1rk1r2/8/8/8/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 548,
+    "case": "1-0-235-droit-perdu",
+    "fen": "2rk1r2/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 549,
+    "case": "1-0-236-base",
+    "fen": "2rk2r1/8/8/8/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 550,
+    "case": "1-0-236-attaque-tour-2",
+    "fen": "2rk2r1/8/8/2R5/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 551,
+    "case": "1-0-236-attaque-tour-3",
+    "fen": "2rk2r1/8/8/3R4/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 552,
+    "case": "1-0-236-attaque-tour-6",
+    "fen": "2rk2r1/8/8/6R1/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 553,
+    "case": "1-0-236-obstacle-0",
+    "fen": "n1rk2r1/8/8/8/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 554,
+    "case": "1-0-236-droit-perdu",
+    "fen": "2rk2r1/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 555,
+    "case": "1-0-237-base",
+    "fen": "2rk3r/8/8/8/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 556,
+    "case": "1-0-237-attaque-tour-2",
+    "fen": "2rk3r/8/8/2R5/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 557,
+    "case": "1-0-237-attaque-tour-3",
+    "fen": "2rk3r/8/8/3R4/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 558,
+    "case": "1-0-237-attaque-tour-4",
+    "fen": "2rk3r/8/8/4R3/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 559,
+    "case": "1-0-237-attaque-tour-6",
+    "fen": "2rk3r/8/8/6R1/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 560,
+    "case": "1-0-237-obstacle-0",
+    "fen": "n1rk3r/8/8/8/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 561,
+    "case": "1-0-237-droit-perdu",
+    "fen": "2rk3r/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      3,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 562,
+    "case": "1-0-045-base",
+    "fen": "r3kr2/8/8/8/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 563,
+    "case": "1-0-045-attaque-tour-1",
+    "fen": "r3kr2/8/8/1R6/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 564,
+    "case": "1-0-045-attaque-tour-2",
+    "fen": "r3kr2/8/8/2R5/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 565,
+    "case": "1-0-045-attaque-tour-4",
+    "fen": "r3kr2/8/8/4R3/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 566,
+    "case": "1-0-045-attaque-tour-6",
+    "fen": "r3kr2/8/8/6R1/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 567,
+    "case": "1-0-045-obstacle-1",
+    "fen": "rn2kr2/8/8/8/8/8/8/1K6 b fa - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 568,
+    "case": "1-0-045-droit-perdu",
+    "fen": "r3kr2/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 569,
+    "case": "1-0-046-base",
+    "fen": "r3k1r1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 570,
+    "case": "1-0-046-attaque-tour-2",
+    "fen": "r3k1r1/8/8/2R5/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 571,
+    "case": "1-0-046-attaque-tour-4",
+    "fen": "r3k1r1/8/8/4R3/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 572,
+    "case": "1-0-046-attaque-tour-6",
+    "fen": "r3k1r1/8/8/6R1/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 573,
+    "case": "1-0-046-obstacle-1",
+    "fen": "rn2k1r1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 574,
+    "case": "1-0-046-droit-perdu",
+    "fen": "r3k1r1/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 575,
+    "case": "1-0-047-base",
+    "fen": "r3k2r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 576,
+    "case": "1-0-047-attaque-tour-2",
+    "fen": "r3k2r/8/8/2R5/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 577,
+    "case": "1-0-047-attaque-tour-3",
+    "fen": "r3k2r/8/8/3R4/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 578,
+    "case": "1-0-047-attaque-tour-4",
+    "fen": "r3k2r/8/8/4R3/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 579,
+    "case": "1-0-047-attaque-tour-6",
+    "fen": "r3k2r/8/8/6R1/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 580,
+    "case": "1-0-047-obstacle-1",
+    "fen": "rn2k2r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 581,
+    "case": "1-0-047-droit-perdu",
+    "fen": "r3k2r/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 582,
+    "case": "1-0-145-base",
+    "fen": "1r2kr2/8/8/8/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 583,
+    "case": "1-0-145-attaque-tour-2",
+    "fen": "1r2kr2/8/8/2R5/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 584,
+    "case": "1-0-145-attaque-tour-4",
+    "fen": "1r2kr2/8/8/4R3/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 585,
+    "case": "1-0-145-attaque-tour-6",
+    "fen": "1r2kr2/8/8/6R1/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 586,
+    "case": "1-0-145-obstacle-0",
+    "fen": "nr2kr2/8/8/8/8/8/8/K7 b fb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 587,
+    "case": "1-0-145-droit-perdu",
+    "fen": "1r2kr2/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 588,
+    "case": "1-0-146-base",
+    "fen": "1r2k1r1/8/8/8/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 589,
+    "case": "1-0-146-attaque-tour-2",
+    "fen": "1r2k1r1/8/8/2R5/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 590,
+    "case": "1-0-146-attaque-tour-3",
+    "fen": "1r2k1r1/8/8/3R4/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 591,
+    "case": "1-0-146-attaque-tour-4",
+    "fen": "1r2k1r1/8/8/4R3/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 592,
+    "case": "1-0-146-attaque-tour-6",
+    "fen": "1r2k1r1/8/8/6R1/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 593,
+    "case": "1-0-146-obstacle-0",
+    "fen": "nr2k1r1/8/8/8/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 594,
+    "case": "1-0-146-droit-perdu",
+    "fen": "1r2k1r1/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 595,
+    "case": "1-0-147-base",
+    "fen": "1r2k2r/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 596,
+    "case": "1-0-147-attaque-tour-2",
+    "fen": "1r2k2r/8/8/2R5/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 597,
+    "case": "1-0-147-attaque-tour-4",
+    "fen": "1r2k2r/8/8/4R3/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 598,
+    "case": "1-0-147-attaque-tour-6",
+    "fen": "1r2k2r/8/8/6R1/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 599,
+    "case": "1-0-147-obstacle-0",
+    "fen": "nr2k2r/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 600,
+    "case": "1-0-147-droit-perdu",
+    "fen": "1r2k2r/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 601,
+    "case": "1-0-245-base",
+    "fen": "2r1kr2/8/8/8/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 602,
+    "case": "1-0-245-attaque-tour-2",
+    "fen": "2r1kr2/8/8/2R5/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 603,
+    "case": "1-0-245-attaque-tour-3",
+    "fen": "2r1kr2/8/8/3R4/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 604,
+    "case": "1-0-245-attaque-tour-4",
+    "fen": "2r1kr2/8/8/4R3/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 605,
+    "case": "1-0-245-attaque-tour-6",
+    "fen": "2r1kr2/8/8/6R1/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 606,
+    "case": "1-0-245-obstacle-0",
+    "fen": "n1r1kr2/8/8/8/8/8/8/K7 b fc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 607,
+    "case": "1-0-245-droit-perdu",
+    "fen": "2r1kr2/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 608,
+    "case": "1-0-246-base",
+    "fen": "2r1k1r1/8/8/8/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 609,
+    "case": "1-0-246-attaque-tour-2",
+    "fen": "2r1k1r1/8/8/2R5/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 610,
+    "case": "1-0-246-attaque-tour-4",
+    "fen": "2r1k1r1/8/8/4R3/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 611,
+    "case": "1-0-246-attaque-tour-6",
+    "fen": "2r1k1r1/8/8/6R1/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 612,
+    "case": "1-0-246-obstacle-0",
+    "fen": "n1r1k1r1/8/8/8/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 613,
+    "case": "1-0-246-droit-perdu",
+    "fen": "2r1k1r1/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 614,
+    "case": "1-0-247-base",
+    "fen": "2r1k2r/8/8/8/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 615,
+    "case": "1-0-247-attaque-tour-2",
+    "fen": "2r1k2r/8/8/2R5/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 616,
+    "case": "1-0-247-attaque-tour-4",
+    "fen": "2r1k2r/8/8/4R3/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 617,
+    "case": "1-0-247-attaque-tour-5",
+    "fen": "2r1k2r/8/8/5R2/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 618,
+    "case": "1-0-247-attaque-tour-6",
+    "fen": "2r1k2r/8/8/6R1/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 619,
+    "case": "1-0-247-obstacle-0",
+    "fen": "n1r1k2r/8/8/8/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 620,
+    "case": "1-0-247-droit-perdu",
+    "fen": "2r1k2r/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 621,
+    "case": "1-0-345-base",
+    "fen": "3rkr2/8/8/8/8/8/8/K7 b fd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 622,
+    "case": "1-0-345-attaque-tour-2",
+    "fen": "3rkr2/8/8/2R5/8/8/8/K7 b fd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 623,
+    "case": "1-0-345-attaque-tour-4",
+    "fen": "3rkr2/8/8/4R3/8/8/8/K7 b fd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 624,
+    "case": "1-0-345-attaque-tour-6",
+    "fen": "3rkr2/8/8/6R1/8/8/8/K7 b fd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 625,
+    "case": "1-0-345-obstacle-0",
+    "fen": "n2rkr2/8/8/8/8/8/8/K7 b fd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 626,
+    "case": "1-0-345-droit-perdu",
+    "fen": "3rkr2/8/8/8/8/8/8/K7 b d - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      5
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 627,
+    "case": "1-0-346-base",
+    "fen": "3rk1r1/8/8/8/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 628,
+    "case": "1-0-346-attaque-tour-2",
+    "fen": "3rk1r1/8/8/2R5/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 629,
+    "case": "1-0-346-attaque-tour-4",
+    "fen": "3rk1r1/8/8/4R3/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 630,
+    "case": "1-0-346-attaque-tour-5",
+    "fen": "3rk1r1/8/8/5R2/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 631,
+    "case": "1-0-346-attaque-tour-6",
+    "fen": "3rk1r1/8/8/6R1/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 632,
+    "case": "1-0-346-obstacle-0",
+    "fen": "n2rk1r1/8/8/8/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 633,
+    "case": "1-0-346-droit-perdu",
+    "fen": "3rk1r1/8/8/8/8/8/8/K7 b d - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 634,
+    "case": "1-0-347-base",
+    "fen": "3rk2r/8/8/8/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 635,
+    "case": "1-0-347-attaque-tour-2",
+    "fen": "3rk2r/8/8/2R5/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 636,
+    "case": "1-0-347-attaque-tour-4",
+    "fen": "3rk2r/8/8/4R3/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 637,
+    "case": "1-0-347-attaque-tour-6",
+    "fen": "3rk2r/8/8/6R1/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 638,
+    "case": "1-0-347-obstacle-0",
+    "fen": "n2rk2r/8/8/8/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 639,
+    "case": "1-0-347-droit-perdu",
+    "fen": "3rk2r/8/8/8/8/8/8/K7 b d - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 640,
+    "case": "1-0-056-base",
+    "fen": "r4kr1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 641,
+    "case": "1-0-056-attaque-tour-2",
+    "fen": "r4kr1/8/8/2R5/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 642,
+    "case": "1-0-056-attaque-tour-3",
+    "fen": "r4kr1/8/8/3R4/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 643,
+    "case": "1-0-056-attaque-tour-5",
+    "fen": "r4kr1/8/8/5R2/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 644,
+    "case": "1-0-056-attaque-tour-6",
+    "fen": "r4kr1/8/8/6R1/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 645,
+    "case": "1-0-056-obstacle-1",
+    "fen": "rn3kr1/8/8/8/8/8/8/1K6 b ga - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 646,
+    "case": "1-0-056-droit-perdu",
+    "fen": "r4kr1/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 647,
+    "case": "1-0-057-base",
+    "fen": "r4k1r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 648,
+    "case": "1-0-057-attaque-tour-2",
+    "fen": "r4k1r/8/8/2R5/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 649,
+    "case": "1-0-057-attaque-tour-4",
+    "fen": "r4k1r/8/8/4R3/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 650,
+    "case": "1-0-057-attaque-tour-5",
+    "fen": "r4k1r/8/8/5R2/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 651,
+    "case": "1-0-057-attaque-tour-6",
+    "fen": "r4k1r/8/8/6R1/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 652,
+    "case": "1-0-057-obstacle-1",
+    "fen": "rn3k1r/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 653,
+    "case": "1-0-057-droit-perdu",
+    "fen": "r4k1r/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 654,
+    "case": "1-0-156-base",
+    "fen": "1r3kr1/8/8/8/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 655,
+    "case": "1-0-156-attaque-tour-2",
+    "fen": "1r3kr1/8/8/2R5/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 656,
+    "case": "1-0-156-attaque-tour-4",
+    "fen": "1r3kr1/8/8/4R3/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 657,
+    "case": "1-0-156-attaque-tour-5",
+    "fen": "1r3kr1/8/8/5R2/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 658,
+    "case": "1-0-156-attaque-tour-6",
+    "fen": "1r3kr1/8/8/6R1/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 659,
+    "case": "1-0-156-obstacle-0",
+    "fen": "nr3kr1/8/8/8/8/8/8/K7 b gb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 660,
+    "case": "1-0-156-droit-perdu",
+    "fen": "1r3kr1/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 661,
+    "case": "1-0-157-base",
+    "fen": "1r3k1r/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 662,
+    "case": "1-0-157-attaque-tour-2",
+    "fen": "1r3k1r/8/8/2R5/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 663,
+    "case": "1-0-157-attaque-tour-5",
+    "fen": "1r3k1r/8/8/5R2/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 664,
+    "case": "1-0-157-attaque-tour-6",
+    "fen": "1r3k1r/8/8/6R1/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 665,
+    "case": "1-0-157-obstacle-0",
+    "fen": "nr3k1r/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 666,
+    "case": "1-0-157-droit-perdu",
+    "fen": "1r3k1r/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 667,
+    "case": "1-0-256-base",
+    "fen": "2r2kr1/8/8/8/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 668,
+    "case": "1-0-256-attaque-tour-2",
+    "fen": "2r2kr1/8/8/2R5/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 669,
+    "case": "1-0-256-attaque-tour-5",
+    "fen": "2r2kr1/8/8/5R2/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 670,
+    "case": "1-0-256-attaque-tour-6",
+    "fen": "2r2kr1/8/8/6R1/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 671,
+    "case": "1-0-256-obstacle-0",
+    "fen": "n1r2kr1/8/8/8/8/8/8/K7 b gc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 672,
+    "case": "1-0-256-droit-perdu",
+    "fen": "2r2kr1/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 673,
+    "case": "1-0-257-base",
+    "fen": "2r2k1r/8/8/8/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 674,
+    "case": "1-0-257-attaque-tour-2",
+    "fen": "2r2k1r/8/8/2R5/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 675,
+    "case": "1-0-257-attaque-tour-5",
+    "fen": "2r2k1r/8/8/5R2/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 676,
+    "case": "1-0-257-attaque-tour-6",
+    "fen": "2r2k1r/8/8/6R1/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 677,
+    "case": "1-0-257-obstacle-0",
+    "fen": "n1r2k1r/8/8/8/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 678,
+    "case": "1-0-257-droit-perdu",
+    "fen": "2r2k1r/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 679,
+    "case": "1-0-356-base",
+    "fen": "3r1kr1/8/8/8/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 680,
+    "case": "1-0-356-attaque-tour-2",
+    "fen": "3r1kr1/8/8/2R5/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 681,
+    "case": "1-0-356-attaque-tour-5",
+    "fen": "3r1kr1/8/8/5R2/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 682,
+    "case": "1-0-356-attaque-tour-6",
+    "fen": "3r1kr1/8/8/6R1/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 683,
+    "case": "1-0-356-obstacle-0",
+    "fen": "n2r1kr1/8/8/8/8/8/8/K7 b gd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 684,
+    "case": "1-0-356-droit-perdu",
+    "fen": "3r1kr1/8/8/8/8/8/8/K7 b d - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 685,
+    "case": "1-0-357-base",
+    "fen": "3r1k1r/8/8/8/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 686,
+    "case": "1-0-357-attaque-tour-2",
+    "fen": "3r1k1r/8/8/2R5/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 687,
+    "case": "1-0-357-attaque-tour-5",
+    "fen": "3r1k1r/8/8/5R2/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 688,
+    "case": "1-0-357-attaque-tour-6",
+    "fen": "3r1k1r/8/8/6R1/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 689,
+    "case": "1-0-357-attaque-tour-7",
+    "fen": "3r1k1r/8/8/7R/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 690,
+    "case": "1-0-357-obstacle-0",
+    "fen": "n2r1k1r/8/8/8/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 691,
+    "case": "1-0-357-droit-perdu",
+    "fen": "3r1k1r/8/8/8/8/8/8/K7 b d - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 692,
+    "case": "1-0-456-base",
+    "fen": "4rkr1/8/8/8/8/8/8/K7 b ge - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 693,
+    "case": "1-0-456-attaque-tour-2",
+    "fen": "4rkr1/8/8/2R5/8/8/8/K7 b ge - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 694,
+    "case": "1-0-456-attaque-tour-5",
+    "fen": "4rkr1/8/8/5R2/8/8/8/K7 b ge - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 695,
+    "case": "1-0-456-attaque-tour-6",
+    "fen": "4rkr1/8/8/6R1/8/8/8/K7 b ge - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 696,
+    "case": "1-0-456-attaque-tour-7",
+    "fen": "4rkr1/8/8/7R/8/8/8/K7 b ge - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 697,
+    "case": "1-0-456-obstacle-0",
+    "fen": "n3rkr1/8/8/8/8/8/8/K7 b ge - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 698,
+    "case": "1-0-456-droit-perdu",
+    "fen": "4rkr1/8/8/8/8/8/8/K7 b e - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      6
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 699,
+    "case": "1-0-457-base",
+    "fen": "4rk1r/8/8/8/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 700,
+    "case": "1-0-457-attaque-tour-0",
+    "fen": "4rk1r/8/8/R7/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 701,
+    "case": "1-0-457-attaque-tour-2",
+    "fen": "4rk1r/8/8/2R5/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 702,
+    "case": "1-0-457-attaque-tour-5",
+    "fen": "4rk1r/8/8/5R2/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 703,
+    "case": "1-0-457-attaque-tour-6",
+    "fen": "4rk1r/8/8/6R1/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 704,
+    "case": "1-0-457-obstacle-0",
+    "fen": "n3rk1r/8/8/8/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 705,
+    "case": "1-0-457-droit-perdu",
+    "fen": "4rk1r/8/8/8/8/8/8/K7 b e - 0 1",
+    "variant": true,
+    "origin": [
+      5,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 706,
+    "case": "1-0-067-base",
+    "fen": "r5kr/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 707,
+    "case": "1-0-067-attaque-tour-2",
+    "fen": "r5kr/8/8/2R5/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 708,
+    "case": "1-0-067-attaque-tour-5",
+    "fen": "r5kr/8/8/5R2/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 709,
+    "case": "1-0-067-attaque-tour-6",
+    "fen": "r5kr/8/8/6R1/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 710,
+    "case": "1-0-067-obstacle-1",
+    "fen": "rn4kr/8/8/8/8/8/8/1K6 b ha - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 711,
+    "case": "1-0-067-droit-perdu",
+    "fen": "r5kr/8/8/8/8/8/8/1K6 b a - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      0,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 712,
+    "case": "1-0-167-base",
+    "fen": "1r4kr/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 713,
+    "case": "1-0-167-attaque-tour-2",
+    "fen": "1r4kr/8/8/2R5/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 714,
+    "case": "1-0-167-attaque-tour-6",
+    "fen": "1r4kr/8/8/6R1/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 715,
+    "case": "1-0-167-obstacle-0",
+    "fen": "nr4kr/8/8/8/8/8/8/K7 b hb - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 716,
+    "case": "1-0-167-droit-perdu",
+    "fen": "1r4kr/8/8/8/8/8/8/K7 b b - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      1,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 717,
+    "case": "1-0-267-base",
+    "fen": "2r3kr/8/8/8/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 718,
+    "case": "1-0-267-attaque-tour-2",
+    "fen": "2r3kr/8/8/2R5/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 719,
+    "case": "1-0-267-attaque-tour-6",
+    "fen": "2r3kr/8/8/6R1/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 720,
+    "case": "1-0-267-attaque-tour-7",
+    "fen": "2r3kr/8/8/7R/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 721,
+    "case": "1-0-267-obstacle-0",
+    "fen": "n1r3kr/8/8/8/8/8/8/K7 b hc - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 722,
+    "case": "1-0-267-droit-perdu",
+    "fen": "2r3kr/8/8/8/8/8/8/K7 b c - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      2,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 723,
+    "case": "1-0-367-base",
+    "fen": "3r2kr/8/8/8/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 724,
+    "case": "1-0-367-attaque-tour-0",
+    "fen": "3r2kr/8/8/R7/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 725,
+    "case": "1-0-367-attaque-tour-2",
+    "fen": "3r2kr/8/8/2R5/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 726,
+    "case": "1-0-367-attaque-tour-6",
+    "fen": "3r2kr/8/8/6R1/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 727,
+    "case": "1-0-367-obstacle-0",
+    "fen": "n2r2kr/8/8/8/8/8/8/K7 b hd - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 728,
+    "case": "1-0-367-droit-perdu",
+    "fen": "3r2kr/8/8/8/8/8/8/K7 b d - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      3,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 729,
+    "case": "1-0-467-base",
+    "fen": "4r1kr/8/8/8/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 730,
+    "case": "1-0-467-attaque-tour-1",
+    "fen": "4r1kr/8/8/1R6/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 731,
+    "case": "1-0-467-attaque-tour-2",
+    "fen": "4r1kr/8/8/2R5/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 732,
+    "case": "1-0-467-attaque-tour-6",
+    "fen": "4r1kr/8/8/6R1/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 733,
+    "case": "1-0-467-obstacle-0",
+    "fen": "n3r1kr/8/8/8/8/8/8/K7 b he - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      true,
+      true
+    ]
+  },
+  {
+    "id": 734,
+    "case": "1-0-467-droit-perdu",
+    "fen": "4r1kr/8/8/8/8/8/8/K7 b e - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      4,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 735,
+    "case": "1-0-567-base",
+    "fen": "5rkr/8/8/8/8/8/8/K7 b hf - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 736,
+    "case": "1-0-567-attaque-tour-2",
+    "fen": "5rkr/8/8/2R5/8/8/8/K7 b hf - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 737,
+    "case": "1-0-567-attaque-tour-6",
+    "fen": "5rkr/8/8/6R1/8/8/8/K7 b hf - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      false
+    ]
+  },
+  {
+    "id": 738,
+    "case": "1-0-567-obstacle-0",
+    "fen": "n4rkr/8/8/8/8/8/8/K7 b hf - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 739,
+    "case": "1-0-567-droit-perdu",
+    "fen": "5rkr/8/8/8/8/8/8/K7 b f - 0 1",
+    "variant": true,
+    "origin": [
+      6,
+      5,
+      7
+    ],
+    "expected": [
+      false,
+      true
+    ]
+  },
+  {
+    "id": 740,
+    "case": "masque-tour",
+    "fen": "3k4/8/8/8/8/8/8/rR2K2R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      4,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  },
+  {
+    "id": 741,
+    "case": "roi-immobile-masque",
+    "fen": "3k4/8/8/8/8/8/8/rRK4R w HB - 0 1",
+    "variant": true,
+    "origin": [
+      2,
+      1,
+      7
+    ],
+    "expected": [
+      true,
+      false
+    ]
+  }
+]

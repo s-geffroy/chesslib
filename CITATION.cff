@@ -7,13 +7,14 @@ abstract: >-
   the FIDE Laws of Chess 2023: geometry, legal moves, castling, en passant, promotion,
   game histories, repetitions, 50/75-move counters and intrinsic game endings. Executable
   move generators are proved equivalent to the rule relations; PGN/FEN games and
-  Stockfish-proposed mating lines are validated by the Lean kernel. Release candidate,
-  not certified against the FIDE Laws.
+  Stockfish-proposed mating lines are validated by the Lean kernel. Usable as a Lake
+  dependency; a command-line executable with JSON output serves programs in other
+  languages. Release candidate, not certified against the FIDE Laws.
 authors:
   - family-names: Geffroy
     given-names: Sylvain
-version: 1.0.0-rc2
-date-released: "2026-12-07"
+version: 1.0.0-rc3
+date-released: "2026-12-11"
 doi: 10.5281/zenodo.24920025
 identifiers:
   - type: doi

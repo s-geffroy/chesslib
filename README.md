@@ -7,7 +7,7 @@
 A Lean 4 formalization of the mechanical rules of chess, orthodox and Chess960,
 following the FIDE Laws of Chess 2023: board geometry, legal moves, castling, en passant,
 promotion, game histories, repetitions, the 50/75-move counters, and intrinsic game
-endings (checkmate, stalemate, dead position). Version `1.0.0-rc2`, for Lean 4.35.0 and
+endings (checkmate, stalemate, dead position). Version `1.0.0-rc3`, for Lean 4.35.0 and
 Mathlib. It succeeds Chesslib Mechanics `1.0.0-rc1.1`.
 
 **Status: release candidate, not certified against the FIDE Laws.** The formal proofs are
@@ -48,7 +48,7 @@ Add Chesslib as a Lake dependency. In `lakefile.toml`:
 [[require]]
 name = "Chesslib"
 git = "https://github.com/s-geffroy/chesslib"
-rev = "v1.0.0-rc2"
+rev = "v1.0.0-rc3"
 ```
 
 Then:

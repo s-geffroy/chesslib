@@ -1,8 +1,10 @@
 # Changelog
 
-## Unreleased
+## 1.0.0-rc3 — release candidate (2026-12-11)
 
-No statement changed: the modules imported by `Chesslib` are untouched.
+Not certified against the FIDE Laws: the independent normative review (A2) is still open.
+This release makes Chesslib reusable by other projects. No statement changed: the modules
+imported by `Chesslib` are untouched.
 
 ### Added
 
@@ -27,6 +29,8 @@ No statement changed: the modules imported by `Chesslib` are untouched.
   `validation/cli/cli_expected.py`) and 27 (`tools` group: differential test against
   python-chess on random standard and Chess960 games,
   `validation/cli/cli_differential.py`). The script now runs 24 numbered controls.
+- The package version in `lakefile.toml` is now `1.0.0-rc3`. The downstream example and the
+  README use `rev = "v1.0.0-rc3"`.
 
 ## 1.0.0-rc2 — release candidate (2026-12-07)
 
