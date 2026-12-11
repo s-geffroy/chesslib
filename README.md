@@ -98,6 +98,43 @@ pages show the declarations; they do not check anything.
 If you build on Chesslib, please cite it (see [Citing](#citing)) and keep in mind that its
 fidelity to the FIDE Laws is not certified (see [Limitations](#limitations)).
 
+## Use Chesslib from other languages
+
+The `chesslib` executable gives programs written in Python, JavaScript or any other
+language access to the move generator and end-of-game tests of the library. It reads
+a FEN and prints JSON.
+
+```bash
+lake build chesslib                       # builds .lake/build/bin/chesslib
+chesslib legal  [--960] "<FEN>"           # JSON array of the legal moves
+chesslib status [--960] "<FEN>"           # check, checkmate, stalemate, legal moves, …
+chesslib play   [--960] "<FEN>" e2e4 ...  # plays the moves, then as status
+```
+
+Moves are written `e2e4`, `e7e8q` (promotion), `O-O` and `O-O-O` (castling, also in
+Chess960). UCI castling (`e1g1`) is not accepted. With `--960`, castling rights are read in
+Shredder-FEN or X-FEN. Errors print `{"error": …}` and exit with code 1.
+
+```python
+import json, subprocess
+
+def chesslib(*args):
+    return json.loads(subprocess.run(["chesslib", *args], capture_output=True, text=True).stdout)
+
+start = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+print(chesslib("play", start, "f2f3", "e7e5", "g2g4", "d8h4")["checkmate"])  # True
+```
+
+What to trust: the executable calls the library functions that are proved equivalent to
+the rules (`legalMoves`, `GameCheck.step`, `mateBool`, …), but its output relies on the
+Lean compiler and runtime, not on the kernel. The FEN reader and the JSON output are not
+proved. `play` applies Article 3 only: it has no game history, so it does not stop at a
+repetition, the 75-move rule or a dead position. `deadInsufficientMaterial: true` is
+proved to imply a dead position; `false` does not mean the position is not dead. For a
+kernel-checked result, use the Lean theorems (see [Formally validate a
+game](#formally-validate-a-game)). The executable is tested against fixed outputs and
+against python-chess on random games (controls 26 and 27).
+
 ## Formally validate a game
 
 ```bash
@@ -153,16 +190,17 @@ namespace `Chesslib.Vendor.Chess`. Shared decidability instances are enabled wit
 bash validation/revalidate.sh "$PWD/<log-dir>" [all|lean|tools]
 ```
 
-The script runs 22 numbered controls and exits with code 1 if any of them fails.
+The script runs 24 numbered controls and exits with code 1 if any of them fails.
 - The `lean` group needs only Lean. It covers:
   - build, axiom audit and source scan;
   - comparison with the RC1.1 sources;
   - replay of the RC1.1 tests;
-  - public API, declaration fingerprints, every game in `validation/games/`, and the
-    downstream example `examples/downstream/`.
+  - public API, declaration fingerprints, every game in `validation/games/`, the
+    downstream example `examples/downstream/`, and the fixed outputs of the `chesslib`
+    executable.
 - The `tools` group needs python-chess 1.11.2 and Stockfish 19. It covers:
   - the python-chess oracles, whose outputs must be byte-identical to the RC1.1 references;
-  - the differential tests;
+  - the differential tests, including the `chesslib` executable against python-chess;
   - regeneration of the game files, which must reproduce them exactly.
 
 Validation reports are written in French and kept in `Validation_Claude_Code_RC1.1/`

@@ -179,9 +179,10 @@ jamais `native_decide`, qui ferait confiance à du code compilé plutôt qu'au n
 bash validation/revalidate.sh "$PWD/ma-verification" lean    # environ 30 minutes
 ```
 
-Ce script exécute les 22 contrôles numérotés du projet : compilation, audit des axiomes,
-recherche de mots interdits, comparaison avec les sources RC1.1, rejeu des tests RC1.1,
-empreintes des déclarations, toutes les parties d'exemple et l'exemple de projet tiers. Il
+Ce script exécute les 14 contrôles du groupe `lean` (le projet compte 24 contrôles
+numérotés) : compilation, audit des axiomes, recherche de mots interdits, comparaison avec
+les sources RC1.1, rejeu des tests RC1.1, empreintes des déclarations, toutes les parties
+d'exemple, l'exemple de projet tiers et les sorties figées de l'exécutable `chesslib`. Il
 se termine par `REVALIDATION_OK`, ou par `REVALIDATION_FAILED` avec un code de sortie non
 nul. Le groupe `tools` (`… tools`) demande en plus python-chess 1.11.2 et Stockfish 19.
 

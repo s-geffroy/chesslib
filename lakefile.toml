@@ -9,3 +9,9 @@ rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
 
 [[lean_lib]]
 name = "Chesslib"
+
+# Command-line tool for applications written in other languages (README, "Use Chesslib
+# from other languages"). Not a default target: `lake build chesslib`.
+[[lean_exe]]
+name = "chesslib"
+root = "Chesslib.Cli"

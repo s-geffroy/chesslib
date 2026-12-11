@@ -65,6 +65,10 @@ tools_g && run 24_chess960_differential lake env python3 -I -B validation/games/
 # élaboré contre la bibliothèque locale ; seuls les axiomes standards sont admis.
 # La résolution Lake depuis GitHub est testée par .github/workflows/downstream.yml.
 lean_g && run 25_downstream_example bash -c 'out=$(lake env lean examples/downstream/Downstream.lean) || exit 1; echo "$out"; [ "$(echo "$out" | grep -c "depends on axioms: \[propext, Classical.choice, Quot.sound\]")" = 3 ] && [ "$(echo "$out" | grep -c "depends on axioms")" = 3 ]'
+# 2026-12-10 : exécutable `chesslib` (Chesslib/Cli.lean, applications non-Lean) : sorties
+# figées (Python sans paquet), puis différentiel avec python-chess (réduit).
+lean_g && run 26_cli_expected bash -c 'lake build chesslib && python3 -I -B validation/cli/cli_expected.py'
+tools_g && run 27_cli_differential bash -c 'lake build chesslib && python3 -I -B validation/cli/cli_differential.py --games 10 --plies 60'
 echo REVALIDATION_DONE | tee -a $L/00_summary.txt
 # Verdict global : tout contrôle en échec, un module non élaboré (02) ou une comparaison
 # d'oracle non identique (21) fait échouer le script.

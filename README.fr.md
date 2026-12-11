@@ -92,6 +92,45 @@ elle ne vérifie rien.
 Si vous utilisez Chesslib, merci de la citer (voir [Citer](#citer)). Sa fidélité aux
 Règles de la FIDE n'est pas certifiée.
 
+## Utiliser Chesslib depuis d'autres langages
+
+L'exécutable `chesslib` donne aux programmes écrits en Python, JavaScript ou tout autre
+langage l'accès au générateur de coups et aux tests de fin de partie de la bibliothèque.
+Il lit une FEN et répond en JSON.
+
+```bash
+lake build chesslib                       # produit .lake/build/bin/chesslib
+chesslib legal  [--960] "<FEN>"           # tableau JSON des coups légaux
+chesslib status [--960] "<FEN>"           # échec, mat, pat, coups légaux, …
+chesslib play   [--960] "<FEN>" e2e4 ...  # joue les coups, puis comme status
+```
+
+Les coups s'écrivent `e2e4`, `e7e8q` (promotion), `O-O` et `O-O-O` (roque, y compris en
+Chess960). Le roque UCI (`e1g1`) n'est pas accepté. Avec `--960`, les droits de roque se
+lisent en Shredder-FEN ou X-FEN. En cas d'erreur, la sortie est `{"error": …}` avec le
+code 1.
+
+```python
+import json, subprocess
+
+def chesslib(*args):
+    return json.loads(subprocess.run(["chesslib", *args], capture_output=True, text=True).stdout)
+
+start = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"
+print(chesslib("play", start, "f2f3", "e7e5", "g2g4", "d8h4")["checkmate"])  # True
+```
+
+À quoi se fier : l'exécutable appelle les fonctions de la bibliothèque prouvées
+équivalentes aux règles (`legalMoves`, `GameCheck.step`, `mateBool`, …), mais sa sortie
+dépend du compilateur Lean et de son environnement d'exécution, pas du noyau. La lecture
+FEN et la sortie JSON ne sont pas prouvées. `play` applique l'article 3 seulement : sans
+historique de partie, il ne s'arrête ni sur une répétition, ni sur la règle des 75 coups,
+ni sur une position morte. `deadInsufficientMaterial: true` implique (preuve à l'appui)
+une position morte ; `false` ne signifie pas que la position n'est pas morte. Pour un
+résultat vérifié par le noyau, utilisez les théorèmes Lean (voir [Valider formellement
+une partie](#valider-formellement-une-partie)). L'exécutable est testé sur des sorties
+figées et contre python-chess sur des parties aléatoires (contrôles 26 et 27).
+
 ## Valider formellement une partie
 
 ```bash
