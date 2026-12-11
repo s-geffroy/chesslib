@@ -237,8 +237,9 @@ details.
 ## Citing
 
 The software is archived on Zenodo:
-[doi:10.5281/zenodo.24920025](https://doi.org/10.5281/zenodo.24920025) (all versions;
-version `1.0.0-rc2`: [doi:10.5281/zenodo.24920026](https://doi.org/10.5281/zenodo.24920026)).
+[doi:10.5281/zenodo.24920025](https://doi.org/10.5281/zenodo.24920025) (all versions).
+Version `1.0.0-rc3`: [doi:10.5281/zenodo.25088596](https://doi.org/10.5281/zenodo.25088596);
+version `1.0.0-rc2`: [doi:10.5281/zenodo.24920026](https://doi.org/10.5281/zenodo.24920026).
 Citation metadata: [`CITATION.cff`](CITATION.cff).
 
 ## License

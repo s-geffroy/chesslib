@@ -21,8 +21,8 @@ identifiers:
     value: 10.5281/zenodo.24920025
     description: "Concept DOI (all versions), Zenodo"
   - type: doi
-    value: 10.5281/zenodo.24920026
-    description: "Version 1.0.0-rc2, Zenodo"
+    value: 10.5281/zenodo.25088596
+    description: "Version 1.0.0-rc3, Zenodo"
 license:
   - Apache-2.0
   - CC-BY-4.0
