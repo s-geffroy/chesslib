@@ -192,6 +192,8 @@ Le logiciel est archivé sur Zenodo :
 [doi:10.5281/zenodo.24920025](https://doi.org/10.5281/zenodo.24920025) (toutes versions).
 Version `1.0.0-rc3` : [doi:10.5281/zenodo.25088596](https://doi.org/10.5281/zenodo.25088596) ;
 version `1.0.0-rc2` : [doi:10.5281/zenodo.24920026](https://doi.org/10.5281/zenodo.24920026).
+Rapport technique décrivant la version `1.0.0-rc3` (en anglais) :
+[doi:10.5281/zenodo.25089097](https://doi.org/10.5281/zenodo.25089097).
 Métadonnées de citation : [`CITATION.cff`](CITATION.cff).
 
 ## Licence

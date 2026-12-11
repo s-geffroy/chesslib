@@ -240,6 +240,8 @@ The software is archived on Zenodo:
 [doi:10.5281/zenodo.24920025](https://doi.org/10.5281/zenodo.24920025) (all versions).
 Version `1.0.0-rc3`: [doi:10.5281/zenodo.25088596](https://doi.org/10.5281/zenodo.25088596);
 version `1.0.0-rc2`: [doi:10.5281/zenodo.24920026](https://doi.org/10.5281/zenodo.24920026).
+Technical report describing release `1.0.0-rc3`:
+[doi:10.5281/zenodo.25089097](https://doi.org/10.5281/zenodo.25089097).
 Citation metadata: [`CITATION.cff`](CITATION.cff).
 
 ## License

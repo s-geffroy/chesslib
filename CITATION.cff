@@ -35,6 +35,14 @@ keywords:
   - FIDE Laws of Chess
   - Mathlib
 references:
+  - type: report
+    title: "Chesslib: a Lean 4 formalization of the mechanical rules of chess, with kernel-checked validation of games. Technical report for release 1.0.0-rc3"
+    authors:
+      - family-names: Geffroy
+        given-names: Sylvain
+    year: 2026
+    doi: 10.5281/zenodo.25089097
+    url: "https://doi.org/10.5281/zenodo.25089097"
   - type: standard
     title: "FIDE Laws of Chess (taking effect from 1 January 2023)"
     authors:
